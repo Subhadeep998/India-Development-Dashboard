@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-28%20Nov%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-29%20Nov%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 28 Nov 2026, 15:46 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 29 Nov 2026, 07:54 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-11-28 · [DRI seizes suspected two litres of King Cobra venom and 3 big cat skins, firearms in Maharashtra; six poachers apprehen…](https://news.google.com/rss/articles/CBMia0FVX3lxTE9YeWdJNFRucFFibWJmam5fekc2cjFiRnpYSm1zaXVUMUphNFNkRHVydFNCVHZzOFVvTjFkcDBmQlRkMnNqYkVxNmd1b20zNElFeVoxVU5BQ18wOEJKSHJRQVdadFZtZmFHYlAw?oc=5) — _www.pib.gov.in_
-- 2026-11-28 · [Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)](https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYWdOcUNsbW9xV0ZWRF9MOXJ2Q29yeEtTakwyODVNbXZQQ0czU0dXLXpJUmo3TEVzQ21YejlUZ0JMams3UnU5Z0xfTmFzdjR3WEg0ZzJiNDZ1V21uY1AxUnNXcUNZMWU2YkFZ?oc=5) — _pib.gov.in_
-- 2026-11-28 · [President Murmu to visit Mizoram, Nagaland; attend varsity convocation and Hornbill Festival](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1IxMGtpOXJwZnozMFBISnJLYmtSSkNOSmxwRXBJdkZSZ0pCOUZhTE9HaHM1U2QwNU5XU1NhVlF5ck52WXViMkJtd2JxRWtWWFR5LTM3YWVHcy16Z1JqY0hTTXd6N19zcjZFRXR0WHVReVl1dHNBTGNOU2NqbHNkcWczX0JYaEluRHgxVmZNQkJ6dFh0TTdILWV2LWJuQmhYazNROUJCRWNwcTJON05OZnVRbUNnelE?oc=5) — _DD News_
-- 2026-11-28 · [Retail Inflation Rises to 6.09 percent in October, Food Inflation at 8.94 percent: Goverment Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEdTT2Y1Ukdubnl3MndIVEJGN2tjanpjNVBwTEFNbkx5SnlTVG5DaXo4aWhtcmxmNmNmdmFLUmdOcEUwN0tQVURHYjdVSUFDZktSeElqMXdEaEhYYms4cHpuNW1COV90UURuc3p1aHBJenJVczB5Q09aWjhCZGJnUG4xOE1zWnZoVjRubHQ3LVVyLTZXaVozRm51MXl0OVJscUROM0NHSW03NTh1cjFMV0ttdm50RWFWRWJkVDJn?oc=5) — _DD News_
+- 2026-11-28 · [Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar](https://news.google.com/rss/articles/CBMia0FVX3lxTE1NR2NSZTI2ck9tOUl5VG1zdkZoSVo3NFdxOXd0TDNvR28xTGEya3BpY0pLcm5oLUczR29La0pXc1RMS1lLVWpUeE5lYTNERnhFT09PWWM1LW0zZGN2UTlKVzVSWkthdXVDaU5r?oc=5) — _www.pib.gov.in_
+- 2026-11-28 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTE1xX2FBM3RESW50aE5FeTA4SVpOdFVscDFPX1lPekJuUEtLNnc4YlhCWXcyNDNmbV9JNDhNMUotMm56Mi1kckluTkZ5UkVQS1lJLW5IeXdFYTlsOUxCdDctNVh0SFpzLVBobV9OT2xaME1nc3kwNC0w?oc=5) — _pib.gov.in_
+- 2026-11-29 · [Government Revises Mutual Credit Guarantee Scheme to Support MSME Manufacturers, Exporters \| Akashvani News](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHRjOE9uOTMxQ3JuXzctRUtHQ1dtaXJxZ2h4WV9aS2JCMUhoaVJWSXRGbFY5bXlZTTc4V2ZfbTBDeEpvNWdaSzJYVWdMbmZTQVBpRHFhMlJoSDB0VXRaUV9Fal8ySmw0VzROc3k0eWtXbnI4ZXdLNS01N2hLRjJGV3pOZXVnVVpmbEZFaDFtQ3pocUdNR2FNLXh0anBrT3M3WHRYYlRxb1hKeUhLeFJMV1NJQWJiZw?oc=5) — _News On AIR_
+- 2026-11-29 · [Global leaders praise BRICS Summit under India’s chairmanship](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5) — _News On AIR_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-11-28 · [India's Defence Strength Powering National Security through Self-Reliance](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5) — _pib.gov.in_
-- 2026-11-28 · [Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)](https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYWdOcUNsbW9xV0ZWRF9MOXJ2Q29yeEtTakwyODVNbXZQQ0czU0dXLXpJUmo3TEVzQ21YejlUZ0JMams3UnU5Z0xfTmFzdjR3WEg0ZzJiNDZ1V21uY1AxUnNXcUNZMWU2YkFZ?oc=5) — _pib.gov.in_
-- 2026-11-28 · [India’s Agricultural Exports Gain Momentum, Led by Basmati Rice, Processed Potatoes and Corn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTFpbVlxQ2YwaGU0WTgtNlBfVG8tRWZvS3dycExRRDgwUWR4dnl2OWE4bnYyYU5BeDJLaE5SVlRZOGttaW0xVHpHMFlZR0tCSkxZYTFSazNCRlllTDJNQU9SVWowdWtzM0J0T0ZUdTN0RHJqYXNJNlE4QnR4Rlh0YUlBdWtmcDVBS3FjLU1VYmZNanVvVFJLMUpiUk9uamhveldzUVlWbjQ4bk9MdDQ0aFdCeEM3dw?oc=5) — _DD News_
-- 2026-11-28 · [Centre proposes amendments to drugs rules to ensure qualified personnel authorise drug batch release](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnJXdTF5NWppeXBGMUFwRUxmUE9jeEZ0QzNfdjNUMFl0dEx6RzJ0aEN6REdKN2RZQjhvbWI3dnNVS0lEMWRFQnFIcFdyVFlTOTBqM01lUGRURW53bU5oTFNaQkI1Vm12Mm93OUx5SFdsZGVpcU1sYUZUcmpZNFljckdEaUU5ZVB6WkRQMzhtRWd0UzR2bDF3T255SEtkNnVrUTVaNFpybEdMWmVneEg4WFZZR1lwUnhWRk5mMnctY093MnFK?oc=5) — _DD News_
+- 2026-11-28 · [Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar](https://news.google.com/rss/articles/CBMia0FVX3lxTE1NR2NSZTI2ck9tOUl5VG1zdkZoSVo3NFdxOXd0TDNvR28xTGEya3BpY0pLcm5oLUczR29La0pXc1RMS1lLVWpUeE5lYTNERnhFT09PWWM1LW0zZGN2UTlKVzVSWkthdXVDaU5r?oc=5) — _www.pib.gov.in_
+- 2026-11-28 · [Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1UDhKbURLeUxKV19BNGpsc2lGa1BFM2NycHJFWUFVLU1sNkg5YzBIdHdYcUhQLVdFeWFYd09ULXFaaXNERlRoaWctVEFkNk5KbWVqc2FUQ0FKbjRab0NjVFplZGRUREN4dXlhWVcyU2dabGJDX1ROMUVSMmU?oc=5) — _www.pib.gov.in_
+- 2026-11-29 · [India’s Exports Rise 13.17% to $80.45 Billion in January 2026](https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2ZNVURiM0ZfTnpucDc0S1RRUWJiMTNCWnZkXzJsaXlDNjFKV2RkR2RJVFJsVllPT2FXQWJvX0RVUjEzR0RFN2FmUmxRTmxmckhrSTRGb0ZPYmVQNXhDSGtiRHZQNjRMR3VfX3pDdjg2cmZ3NnJEbFNvM0VVeDRnTUFyLVdqWl9kZ05YQQ?oc=5) — _News On AIR_
+- 2026-11-29 · [Government Revises Mutual Credit Guarantee Scheme to Support MSME Manufacturers, Exporters \| Akashvani News](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHRjOE9uOTMxQ3JuXzctRUtHQ1dtaXJxZ2h4WV9aS2JCMUhoaVJWSXRGbFY5bXlZTTc4V2ZfbTBDeEpvNWdaSzJYVWdMbmZTQVBpRHFhMlJoSDB0VXRaUV9Fal8ySmw0VzROc3k0eWtXbnI4ZXdLNS01N2hLRjJGV3pOZXVnVVpmbEZFaDFtQ3pocUdNR2FNLXh0anBrT3M3WHRYYlRxb1hKeUhLeFJMV1NJQWJiZw?oc=5) — _News On AIR_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -91,9 +91,9 @@
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
 - 2026-11-28 · [Strategies to Protect Farmers from Climate Change](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejRjQ0wxQWNxTUN1a05aTnlteW5ZVEthd19nUGY1SlVFd1NJUUpmcUF6TWlHNXRublFHLVM2NlNtcnRDLUwyTHZFYTBkUVVfSXNPaDBJRzZkNTJUdEdvTFZkTEFTbVBqQ1FkUzgzMDlJUE1raXJ1Z0QtQjh6NVppTVRR?oc=5) — _www.pib.gov.in_
-- 2026-11-28 · [Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)](https://news.google.com/rss/articles/CBMifkFVX3lxTE1VVlhlTVpPcnRTcmhxcTc4YXU5OG1Ea3NxQU9vMkhCd3VtZDk4aXQzOG9rb0dsNWNYNVpMMEtGNnVFVUIxM2doNmdjdXkyUlVfOUFmOG9wckNxekg0emM5WDB5S19HazI2dFUwVm00Nnh5VW5QSC1VZERiZmZ6UQ?oc=5) — _pib.gov.in_
-- 2026-11-28 · [President Murmu to visit Mizoram, Nagaland; attend varsity convocation and Hornbill Festival](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1IxMGtpOXJwZnozMFBISnJLYmtSSkNOSmxwRXBJdkZSZ0pCOUZhTE9HaHM1U2QwNU5XU1NhVlF5ck52WXViMkJtd2JxRWtWWFR5LTM3YWVHcy16Z1JqY0hTTXd6N19zcjZFRXR0WHVReVl1dHNBTGNOU2NqbHNkcWczX0JYaEluRHgxVmZNQkJ6dFh0TTdILWV2LWJuQmhYazNROUJCRWNwcTJON05OZnVRbUNnelE?oc=5) — _DD News_
-- 2026-11-28 · [“Very salient”: UN climate chief backs PM Modi’s remarks on clean energy cushioning India against oil price shock](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSkt6dnJ1cWlqd1QyWGZSNmtjOWNMWkdHVFJWLTFvNVBUXy1HUUhGMDN1VF9oM0FSR3d5OTdVbDYtSTdLVXlPWGRSbno5bVRqcU5yanpIZ3lkVjFHMmRSRWl4bVF4d25KLXMtdFNjbzgxSkV5UlFFc1FYQ1NqS3VDeGp2YW52QUtueGJYQ3RZcW41QVA3OHZhVVdDNENMWmZzcWh5LXZjbVRuUUdwcFJlUE9CZzBWU2NUZVFPY1lmY2JYbFVfLVBKUDlkTDBzZklt?oc=5) — _DD News_
+- 2026-11-28 · [Union Environment Minister and CM (West Bengal) release 1st Tigress in Buxa Tiger Reserve under Tiger Reintroduction Pr…](https://news.google.com/rss/articles/CBMicEFVX3lxTFBNRGhuOG91Y2F3b1E2UGl6Y1F1S25uTGhsZ2dZbnJzQWtoOWk1eUVYV1ZnNEVaTGw3OUlpWHhwOGxUcXptNzE1U0REa2J2V3ozRkRYcm0yS1hnMmNkYWlhY3JUTFM3NzA2RDRnamk5dzk?oc=5) — _www.pib.gov.in_
+- 2026-11-29 · [Frontline staff & local communities are backbone of India’s wildlife conservation efforts: Union Minister Bhupender Yad…](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWnM3NUNaT2tkZnQ1UUY5RVFtLTV0ektXRHJuTWJEOGRYcmZlclJTTkU2c3VJaGJlc0RrWnZkNzdvN3puYmUzNVBBUDNtRzdGN2lUYUVXSnE3ZWZ6UXhBckhpeVFLdy05bFhsT25MY3NiYVdRWWVVTDgtLTZKSDVPS2M5WEpvbkJOdnRoX21UekZSMmpxZ0ZqdDkyRGd0aERXMHRxM3lqUDkwdVlSWnlnRE1RUTdUalI1SlFudVlnQlUzUjZFTzFGUnRkenhmZUwxdFpOUlpSUTVLZUE?oc=5) — _News On AIR_
+- 2026-11-29 · [Iranian film ‘Poultry Farm’ explores challenges faced by undocumented children at 57th IFFI](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNk5ZcHJpbnBxeTZSeTNnbzdrYVMyMENkbXp6elZMaktuVE1pcGJVRlV5ZmJHZ1lDOXJfMlRzeG9FY0dpb0VZdGlCZkx4aHNKdlN2c2dUcEJvVWxFRHVUVjVMRGZ3LVdTZjg4VVdhRzFyWEE1VEpIaDlWR3VQZ08zMkpGUnUyc1M2Uk1ENHNSNjNQcFVtR1hZVGhsUEtJcGNaUDZHdzNWU3RLdlo4ZTVBbWVGUW93QQ?oc=5) — _News On AIR_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-11-27 · [Vice-President Shri C. P. Radhakrishnan to inaugurate the fifth edition of Kashi Tamil Sangamam 5.0](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVC1POFQyR09MU0dBUFpja2JoQUx0cDI1bTNiZFAxZV94R2hZSVAwaDMzeVNlckhxaUFMR0JyWndtUW1kOGNOd0JFMkRtRHdRdmJ0R3lXZXJNbzc3SVlsUFlLaVRiMkxJazZQcjZqSHVOcTJJNUxGeVJaR01nSHp4VmtB?oc=5) — _www.pib.gov.in_
-- 2026-11-27 · [National Overseas Scholarship Scheme for Scheduled Tribe Students](https://news.google.com/rss/articles/CBMifEFVX3lxTE1hcjJCR0tySUt1a0dCejVzazJOeXRVWHRPcXdVUC1QV24ybVljd2NNbUNQWmxOdVhsRTdiR1ZhN3g0b1owUHV6UzJMR0NsdkRydU5tTXhzT0FiWjMycDNvTTdiOUNYLXQ4X2JkT2lja3VuSlowcDlGR3NZVl8?oc=5) — _pib.gov.in_
-- 2026-11-28 · [President Murmu to visit Mizoram, Nagaland; attend varsity convocation and Hornbill Festival](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1IxMGtpOXJwZnozMFBISnJLYmtSSkNOSmxwRXBJdkZSZ0pCOUZhTE9HaHM1U2QwNU5XU1NhVlF5ck52WXViMkJtd2JxRWtWWFR5LTM3YWVHcy16Z1JqY0hTTXd6N19zcjZFRXR0WHVReVl1dHNBTGNOU2NqbHNkcWczX0JYaEluRHgxVmZNQkJ6dFh0TTdILWV2LWJuQmhYazNROUJCRWNwcTJON05OZnVRbUNnelE?oc=5) — _DD News_
-- 2026-11-28 · [India, UAE Discuss Expanding Cooperation in Education, Skills and Research](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUNLZ2VxT2oyLXdSNTBwUUU2N1lvamhJOGpQRlF0VExzQ2tpcnRPREw4My00MkZFeGtmVXhYcnppUWoxdG1IUW1GNWN0Tmc5UjByS3FVYV9xLTNTVlRtcTVIaDcwV2l5REI0U19YcGNvRHhaMEdrb2tKUTJ6WkxBZUJjN0VyS2p3MWU2VmhCUGktaVRqdElSUV94bmctbE0?oc=5) — _DD News_
+- 2026-11-29 · [Parliament Question: Availability of Special Educators in Schools](https://news.google.com/rss/articles/CBMicEFVX3lxTFBQUEllcjVKa3hKOG5DM2w1TWwySGxTNVZxWmY2OEItM01pV3hldUVDS2ZvWDhfdXlqRE9rbUJ4dUltVzlGUm9iRlhIaHFHVThVSWJ4dWdRVDdNZ19YTXlEUzlYWTZWV1JsLXo3VTNpSmw?oc=5) — _www.pib.gov.in_
+- 2026-11-29 · [Academic Bank of Credits and APAAR](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yY2tLWnVGRERHQk5jcWlfb3BzQnk2YUcwQnJCUWhkLXBaQlNRR0lZel85Rk5yNnoxLTJxTzVyMGMxOEZ6TTUxYWtMbDAzbk5vcV9EcVl3NG1vNTkyT1NfaXdkMkM?oc=5) — _pib.gov.in_
+- 2026-11-29 · [Education Ministry extends NMMSS application deadline to 15 November](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkRFNzJzSk5fN0JFcXh0TjRNZWFIZmkxUm02eE1Ecks5TUNkTUstaE0tU1VUWC1hcmU4Y3htYjVXOWhDdWhlTXk0bGxydnFuNU5SMFhIZUpqODlrV3FmQlowOHdnQTVOTHVwUW1IX2l5VEZDVTU2TFJld2o0dWE5X2RLTFNnc184MGoybFk3Q2JJRm1uOGk3X1Zn?oc=5) — _News On AIR_
+- 2026-11-29 · [Education Minister Pralhad Joshi reaffirms govt’s commitment to strengthen education ecosystem](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk9ISHVmcU44MWsydUxUV09pR282UEFyOUZXcTlLQk5MblFab1pNTjJkeUk2bXlOdUZZOGlZX3IzN0dzY0JDMGVZMk5WWlFoOHQyQV9Qc2dYY1hPSUhqclhYWHpVV1lEUjR6OW5leGc5X0NTS1RiNzNDY0JQV01qODNMV2ZwbFhSUGwzYVJPMUgtTVNFUFpkSEFsQ0JxSmpnMWdtTHo2UnAtU3NNWXRKUVRaSFJONFNQeTVj?oc=5) — _News On AIR_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-11-28 · [PM to participate in Closing Ceremony of Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika on 29 November](https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMjM0VGJWbDlXMXFocnU5WEJJcDd4MDZxWnBZdWxkQXRlS3hnR1RJd05QVzV4X09JTmJaRlhkSjV6WVJab2J1OWdjTUxxTGdUMmx2b1h5aGRjam5sLS1icWJCWnlzWW40UGsw?oc=5) — _www.pib.gov.in_
-- 2026-11-27 · [Vice-President Shri C. P. Radhakrishnan to inaugurate the fifth edition of Kashi Tamil Sangamam 5.0](https://news.google.com/rss/articles/CBMiggFBVV95cUxOVC1POFQyR09MU0dBUFpja2JoQUx0cDI1bTNiZFAxZV94R2hZSVAwaDMzeVNlckhxaUFMR0JyWndtUW1kOGNOd0JFMkRtRHdRdmJ0R3lXZXJNbzc3SVlsUFlLaVRiMkxJazZQcjZqSHVOcTJJNUxGeVJaR01nSHp4VmtB?oc=5) — _www.pib.gov.in_
-- 2026-11-28 · [President Murmu to visit Mizoram, Nagaland; attend varsity convocation and Hornbill Festival](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1IxMGtpOXJwZnozMFBISnJLYmtSSkNOSmxwRXBJdkZSZ0pCOUZhTE9HaHM1U2QwNU5XU1NhVlF5ck52WXViMkJtd2JxRWtWWFR5LTM3YWVHcy16Z1JqY0hTTXd6N19zcjZFRXR0WHVReVl1dHNBTGNOU2NqbHNkcWczX0JYaEluRHgxVmZNQkJ6dFh0TTdILWV2LWJuQmhYazNROUJCRWNwcTJON05OZnVRbUNnelE?oc=5) — _DD News_
-- 2026-11-28 · [Jitendra Singh launches curtain raiser for IISF 2026, calls for taking science beyond laboratories](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0xIMktRQURMUWJCVHBPUUZ4TUNvTDNSTHh1elNNeS1YUVlLZnVVZkZRcGJmaUZUQ0NCTDIwYTB2cUx6UjM2bGhrdW5aUGRhNHlRaDcyaFUtUlVaTlg0ZEZyWXFEbnZfRlJ3NGMybmI5ejRORjJYeG1EY3ZmM3BIcUpHd0dpWDQya0FNQ1RCblVaT0IzX3BoZnNaTDllNWJkVjIwRUxJNUFEUTBhT3NaMHNNQVZNNHV4ZmxydDlpN0g?oc=5) — _DD News_
+- 2026-11-28 · [Vice-President inaugurates the fifth edition of Kashi Tamil Sangamam in Varanasi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XeXE5dkNGZ3VDenVJMXdYYmNkR2toWDJ4aFktc3hmSndsQzRNTjZoaE1STEJyd0ZBRkNzNHQ4b1JubFUtaE5VWjJTQnlKWVluODhGTF82WjlDNXkxTmQzb0lZQnVlZ05uV05v?oc=5) — _www.pib.gov.in_
+- 2026-11-28 · [Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLVhEcXp6cTdZY0xWdkM4REoxVjJlOTlNeWNjVjNtOVhmeGlQVGM1b3VaLVI4dG9rLWFSdG1jeWZlcDJVNXhqSHEtMmhCcGlsT0toMmZ0R0FLeGlIM1lKV0xzUUJNc21W?oc=5) — _www.pib.gov.in_
+- 2026-11-29 · [Adieu IFFI: Nine-day gala film festival comes to an end](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFl2WWZUcWQ1RWlDQzlhLVNJYzg1RUpReHlLVmxMaXhnand3MFBNb2hHY1ExNDFkNGNNR0lkZDRwZE9EQ01vdV9TRENRZmFtOHR1T2txakhjUzE3TnJaVGJBVDVjVDZBODhlVVpXTnpaVlR5U2FKMVpwWEFEdDFaYnRuUEVOMDg?oc=5) — _News On AIR_
+- 2026-11-29 · [India wins Best National Pavilion award at Venice Art Biennale](https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVV1cnpNQkk5MWdVbVpjc2dYTmhUZmdVN1JsZXpGeEFHU0xJS0RFZTR2aDZ0VTZ5NkhzbVdQWGhOUUExODJBTkJXenlyY3E0ME5Ia1g1a3N1dDhSYVNNQ3lXR0N4U2N0TlVoR0VsSXhLbk5CSnBHVVk3VkFlSUFRT184MzVGcWRPczdJS2pUSkdodw?oc=5) — _News On AIR_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
+- 2026-11-28 · [Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar](https://news.google.com/rss/articles/CBMia0FVX3lxTE1NR2NSZTI2ck9tOUl5VG1zdkZoSVo3NFdxOXd0TDNvR28xTGEya3BpY0pLcm5oLUczR29La0pXc1RMS1lLVWpUeE5lYTNERnhFT09PWWM1LW0zZGN2UTlKVzVSWkthdXVDaU5r?oc=5) — _www.pib.gov.in_
 - 2026-11-28 · [Strategies to Protect Farmers from Climate Change](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejRjQ0wxQWNxTUN1a05aTnlteW5ZVEthd19nUGY1SlVFd1NJUUpmcUF6TWlHNXRublFHLVM2NlNtcnRDLUwyTHZFYTBkUVVfSXNPaDBJRzZkNTJUdEdvTFZkTEFTbVBqQ1FkUzgzMDlJUE1raXJ1Z0QtQjh6NVppTVRR?oc=5) — _www.pib.gov.in_
-- 2026-11-27 · [Secretary, DoLR Reviews Implementation of WDC-PMKSY 2.0 and World Bank-Assisted REWARD Programme in Odisha](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRa2w0T2ZvR3o3RFJTMkFuYXRRN0ZPRmgyeHRNN0NNZjN0ZnJZMGxrV0lBM3N1YjFzUE9GRW5wcnY0akkzVmNqVG5HRlg4Qm5yRlpGUE0yRVJncnQ5cUdYMkhtclhyUnBj?oc=5) — _www.pib.gov.in_
-- 2026-11-28 · [FSSAI clears second prosecution against Bisleri in a week after bacteria found in Bengal unit sample](https://news.google.com/rss/articles/CBMixAFBVV95cUxPSDBsQkdpcmhTRENUS0JkT0FOSXQtUEtERUFCMVc3RFhzYkZ3MGlobk0wNm9tX2pNZ2tuaERPWjRsTnlhckNfV3g0VE14Tm9LYUFILXJxelVVTjVpcVhpdXV5WFNoRzZWUDhEU3ZYakJrUFg1X3FfS3dCMnpaa3NTZ2lTX0F4MWk4bDZsTGtFaWJXZVpmNlR5anh5M1ZGcWN6LW9VeF9BRjUwTnlYNjJiRkU0a3pGdkYtaTRPOS1rRzdTbGI4?oc=5) — _DD News_
-- 2026-11-28 · [Shivraj Singh Chouhan to lead ‘Sapt Dhara of Shakti’ pledge on August 18](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXRIYkQxUVFUMjd0ci1leHp3bE9sd3J4V1RuNHJaR182aHh6WHlONFlHR0hOZ1dhTUF0dEtVTk1xemI3ZWpla2dnWm4wMGxtNDBpaW0wZWNfcE5IcG9WUGtPWWxzYzdXWnRpMlIzZndnRUt3eW1Eb2EtYkFwNlpZX1RvZHJIUkVrS2ctTFFkaEJKTmV4cGdjRnBqT3E?oc=5) — _DD News_
+- 2026-11-29 · [PM Modi to release 22nd instalment of PM Kisan scheme from Guwahati tomorrow](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlpuUHd4bVhQS25Jazl0bVl6SmIwNUhWZ3JwWkJkUEU2eHNDZUN3MnVuMDVRZ2ZncmQtX2tWUFg0M1RUX1puZFNvUVl6Y3lzUkFkRzRyRlpGRUtSaERVYVFoTzNOUWhsWmwxdV92d2ltMU5oaS03NDhORmRCZU0zWklqZzR5ZlI0eVZMbTRHMXY5SEFmd0ZvcF9yaGxIQQ?oc=5) — _News On AIR_
+- 2026-11-29 · [Sri Lanka: Minister Wasantha Samarasinghe Warns of Rise in Food Prices Amid West Asia Crisis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGxmbC1WYVp6XzItenNpWFVWelo4bldDYXlFM01OanBjVEFYVmlUYVJZb3lrZ205dVQya1J5R2JlYkhsTjU4Z1I1cjJCVkdWVWlRSGkwYVdNTUROSDFub0djRDRGaGw0Mm50eVA0cl80TUxUUDdOc04zUnBNWDdOdGpXSGkyYy1mUmNtWVBXRnpxTWZsZnBNQXdDMlhBWkdTOTJ2LTJLUUx5ZXFIcjdLYVZ5Z0p1Q1Aw?oc=5) — _News On AIR_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
