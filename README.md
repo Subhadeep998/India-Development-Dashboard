@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-30%20Nov%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-01%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 30 Nov 2026, 16:58 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 01 Dec 2026, 15:33 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-11-30 · [QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27](https://news.google.com/rss/articles/CBMia0FVX3lxTE8xWGU3aHhfOHdtRHJjVVduUjJoNlhQMVZvclhKRWVCVXA4d1doNmxFOGJzYzI0TkhlVWx1d2ZocDRtMDE1WC1zTF9Xajl5Z2N0WUFkZzdkZndBcGdPdDJ0OHd0QUZUUjF3Yi1J?oc=5) — _pib.gov.in_
-- 2026-11-30 · [Manufacturing Momentum:Building a Self-Reliant India](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [PM Modi pays tribute to Bhupen Hazarika, says his songs gave voice to India’s emotions and dreams](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzd2YlhJSWUwZm5EbkwyMWFRQUtNVndBZm9EMThZd1pvN050ZWduR0s1dTcwOU5vdzNBOVEzd1hFVDQycnFGNmhWWFlzV1E5ZFVrMTFqSDdYZGJTd1J6dF9DSU5vRkt6R1RJNW8zbUdvbzF6SkVHZUdoU3l1QVlpdnJsM3RaR2FIenBZRXFLUU91OExDdXRxT083MWVueUpDaW1wV3BBWi1CNTljUzNKVU1xRDlhblNSVnpyVzBn?oc=5) — _DD News_
-- 2026-11-30 · [Lok Sabha adjourned till noon as Centre moves Women’s Reservation and Delimitation Bills](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVotdG9ySGc5ZE5PWS1BN1QzbExjMzQxLWdfUFFDWmNzdndTTGlselVZMlVxXzN4NmhCaGZPWHh0LTg4d2pET21fT25SYUVFUEUyY01pTHdLTHJSWWRsVG0zcjZqeFlpZ1Rwc0hFQy1DTFZLMWIyaE1UVmdRVUk1TU9zZ0N1eG02dE0xZU1NMXFmc2VUdkp3enlXbXRUUU84VHcwQlNyR2xuUEdBN1VBOElHQQ?oc=5) — _DD News_
+- 2026-12-01 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMieEFVX3lxTFBlM1RfUm90SE1QZ3hzRHVEOWYzYWZzaUx4NnBvQjdkUnBHWWp4aFYweXZ5Zkl4SHFWTm9QZ2xPd0VIR0RURVdUcTRUa3lzZ3hJTmN5SnBOSmN1TlNMNUhERnVmV3d1SVc0NDBTSHd0SmhGb1o5eUhQMQ?oc=5) — _pib.gov.in_
+- 2026-12-01 · [Prime Minister Shri Narendra Modi inaugurates and lays foundation stone of Pune Metro projects worth around ₹21,800 Cro…](https://news.google.com/rss/articles/CBMigwFBVV95cUxNN09FbTlNRlVQNk9yakdid1V5VEgwV0dweWR1TjRCRmpjelpDWUtobDVIc0ZGTDBhZ1VlbDlMdGxOOV9taWJqMWlvR3ZSUjVwWlFwOFdIblAwaUFUT0JnNUtrQXRweVprY1pOdTVqRVZ0djJuV2p5Q0ZaZnZaVklzSWUxWQ?oc=5) — _www.pib.gov.in_
+- 2026-12-01 · [‘Deeply Pained’: PM Modi Expresses Grief Over Demise of Tamluk MP Abhijit Gangopadhyay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXl5UVB0NFBoNkg2ZGFRZllxaHNDR0VZNlV0anR3VGctNDE0T05Pa21CR2RpMTFRNTI0TnFWYk42U2ZyTHhhbWVzRGdsdjYtMVRzNXVFTDdKVUY4QU1Tc1lGUnRsdS1UTm9zXzZlcVFLWHpXLTFOLVVNV3Uxbk81d1FDakFMMWI3SmotbFpQRmZ2OVEyZ001X0tJLXVaS1RLRE1oaVZMSWJfanVXcUE?oc=5) — _DD News_
+- 2026-12-01 · [Amit Shah welcomes DMK, YSRCP, BRS, NCP-SP’s support for Delimitation, Women’s Reservation Bill](https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRjb29wbjhqbWJBdVNxaEZhNmtMSm5yNmItYWNIT0JPT1lBeEdLdTdMU1RkbTlsUFN2VVJhc3NMNUtVUmV0T2hPV0tkbkJIYlRWQV9WMExoZXcxY2pZcDg1UllLZWFrM2tZeS1rOHBRbXNnZUdkUEkxQ3NfZW9QWGlkUmFnT2V2WkhhZi10MWloUTRIR0h5QmM2Y1lQaV9kSGRDblRnTUhvSHNiSWt1RGl0VzlXdw?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-11-30 · [Manufacturing Momentum:Building a Self-Reliant India](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [India's Defence Strength Powering National Security through Self-Reliance](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5) — _pib.gov.in_
-- 2026-11-30 · [India targets Rs 3 lakh crore defence production, Rs 50,000 crore exports by 2029: Rajnath Singh](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmdCOHF6d1dxY0xyM3N0Rko5akhuWFlibHp1N0h2Z29sdzljakhhRDlfTks5d0hIY2oxUEJnemtNQ1pqcW52U18wNlUwekcta0ZkWmFIbk13dG9qRll4SFd1WjlSMjlsc01ZMEx2Q0xtQzhTampMMlRka1k4SEpYTE40b09KWHRsQ3lYRk5lekNDUFgzX1FFUlczM2FROUlXWDM0Zm9wQ292ODJ0OGhMVmZQbW9SOGk3VUFv?oc=5) — _DD News_
-- 2026-11-30 · [Indian steel industry records strong growth in FY 2025-26, faces emerging challenges](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHV1S090dUdkczk4RXZCN1hDbzFrYUpxdjBMRVJRazNFSFBHS05mVUJkSUVUbUtENFEtaW84anR5RlhUOVdBTDY1WEZraTZDUmg5Z3MzNjJCSHY0N0FzUlVubXZkcWJ5ZVZ1WjF6NElaMXhhZUE4TWJRX2dLQWNrMkQtRmMtY2tpZ3B5SjY0OUVhRkd6WUxDeDdhZHUxT3d4ZWVQRlBDaEZyb0FKS1E?oc=5) — _DD News_
+- 2026-12-01 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMieEFVX3lxTFBlM1RfUm90SE1QZ3hzRHVEOWYzYWZzaUx4NnBvQjdkUnBHWWp4aFYweXZ5Zkl4SHFWTm9QZ2xPd0VIR0RURVdUcTRUa3lzZ3hJTmN5SnBOSmN1TlNMNUhERnVmV3d1SVc0NDBTSHd0SmhGb1o5eUhQMQ?oc=5) — _pib.gov.in_
+- 2026-12-01 · [Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing…](https://news.google.com/rss/articles/CBMi_gJBVV95cUxPNTVKeGVFNGNoZGNIZ2dUejBrQ0tpZHF5TkdCZEo3ZnNyN09VLUlZTkVFck1WcXlRZ3dCb2w1MklzY3QxbXhuaHp3UVZqM2lpczRjRVJ3Q0E2c2Q2UlRHUGhoZVBaYWxnM3ZuR1U1S3paOXd5LTQtZFdOQk5DeElRSjVEWG5qSnBRUTlOWkFINjFFZUczZHl2NDIwVGdlSGt0UkJ3NUFJeUg0OVRsWE9LNjdoYVVsX3N3MGZ2M1BIQmlUcUZPYW00b1VfVlQ0OXlmTnl1YlN1REJ2aXFyaWxRYkpTTElXODVMaGVwTjRzOWhIemdiekNCekNWNUx2cVNXQU1TX1BabklpX1BrOVNzRDM0OU55X3NjNTV2NHdDY0xZN3VxMEFJOFNPWnMtWU14ZkZvcXJNNTNReWc1ZGgydVFSMEFqWm9nREtSUENrYXhzWjMwSU5aTi1iVjZwNF9mUHYyLWlWdVlRYm5TdVljX0gwd2dtUU13ZHp5c0J3?oc=5) — _pib.gov.in_
+- 2026-12-01 · [India’s Manufacturing PMI Climbs to 55.7 in November as Factory Output Hits Six-Month High](https://news.google.com/rss/articles/CBMitgFBVV95cUxOYm5yb0Fwc3c5T0FwTHd1OTNQREowdGFSdXBxdUFDeTcyemtIYmJNY0lfaFE5Ry1YVDI0TERPVUJEdGRHNHQ5RDV2bFFYUUxUM0Iza0RBa29BejVkTGM0aGFXM2d2TWNERkZLcHpxaC1kMWk0YWlCeWl2NEhjRkxnYmItUjNWZ0FxQUFzbzc1dFJSOFQ3bEZsdDJ2LXozTklGYWV3MmZjMG43cU9Gd1gtb0g1cU5IUQ?oc=5) — _DD News_
+- 2026-12-01 · [India’s economy explained: Stronger fundamentals, faster growth](https://news.google.com/rss/articles/CBMijwFBVV95cUxONHJwbExfMHhEUkM1dDNjTl9RUGVOeUt1NTJsSF9tR19RTXBJUzBYT3o2TU1aek1UME0yN2RaMlF4RUc5S0E0bTRFTXZfMExSRXlMbkNKWFVyaW5ueVJ4TFhtM1ppVzNFT0Jsb2JGemstREVwZFBNd3dsakoteDZ0YXNid3FKZ0d0YV8wZGF4OA?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-11-30 · [Prime Minister shares an article highlighting that climate action must go hand in hand with climate justice](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDdWZwMTVUbl9jbzg4RVljZ09PZFZfX1NsWUJPdmpFSXRhLVpfUVluaGtXMnZ3Q29oWFdXZ2t5LWR4YnVaem9RTjBoRjhjZkpTclZfUktyZnRYMTdZR0ViN3M1UnBmWTY5OVZCaGZSM1VNbG51Wm9LbHdzWQ?oc=5) — _pib.gov.in_
-- 2026-11-29 · [Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms](https://news.google.com/rss/articles/CBMie0FVX3lxTE9scV91ci1YU1psby1wa3E1MlVZMzdTdV9nZXFMZ3I5WU92U1I2YW9VWWJoc1NnV1dQUVJBbU1ZcThUOGZkSDR3cDBmcDB0N3ktTW9SUGZUdWg4VmVGdnBtTkRtOUtwS0lxMENFamlFMFRkOGd4SDZzZWVuVQ?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [Lok Sabha adjourned till noon as Centre moves Women’s Reservation and Delimitation Bills](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVotdG9ySGc5ZE5PWS1BN1QzbExjMzQxLWdfUFFDWmNzdndTTGlselVZMlVxXzN4NmhCaGZPWHh0LTg4d2pET21fT25SYUVFUEUyY01pTHdLTHJSWWRsVG0zcjZqeFlpZ1Rwc0hFQy1DTFZLMWIyaE1UVmdRVUk1TU9zZ0N1eG02dE0xZU1NMXFmc2VUdkp3enlXbXRUUU84VHcwQlNyR2xuUEdBN1VBOElHQQ?oc=5) — _DD News_
-- 2026-11-30 · [PM Modi pays tribute to Bhupen Hazarika, says his songs gave voice to India’s emotions and dreams](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzd2YlhJSWUwZm5EbkwyMWFRQUtNVndBZm9EMThZd1pvN050ZWduR0s1dTcwOU5vdzNBOVEzd1hFVDQycnFGNmhWWFlzV1E5ZFVrMTFqSDdYZGJTd1J6dF9DSU5vRkt6R1RJNW8zbUdvbzF6SkVHZUdoU3l1QVlpdnJsM3RaR2FIenBZRXFLUU91OExDdXRxT083MWVueUpDaW1wV3BBWi1CNTljUzNKVU1xRDlhblNSVnpyVzBn?oc=5) — _DD News_
+- 2026-12-01 · [Union Environment Minister reviews Coordinated Efforts by NCR States to tackle Air Pollution](https://news.google.com/rss/articles/CBMiekFVX3lxTE5LN2ZNdzJ1Q01CbGxaRWtzbmJWUWRGemxhV0VTeWsyQV84T3FGZTdab0U2d2ZYODYzYzRnQWVUSjZCWWVUcWMxNlhqV01WWmRUWkwxTzA1ZTd4aVVmWU5mZ2tqLXlVbmNXbjk3MHdYVDhsclZJY2o0VUNn?oc=5) — _www.pib.gov.in_
+- 2026-12-01 · [Shri Pralhad Joshi Reaffirms Commitment towards Global Solar Cooperation During BRE Summit & Expo 2026](https://news.google.com/rss/articles/CBMiekFVX3lxTE96UkIyYXNiMHNOUWVCS2JUUVlwT0FlVDhiQW1uTTVCYk1mY3VIM0NvcllYSS1kRHRJNkowcE1ucXpEOWJ5dHltQUx6clVwYno4Szc5eVpjZ0paTFdSYzYxQzNVMmgtRzVwdThyQWx0S1l1dzJHc3BOQzB3?oc=5) — _www.pib.gov.in_
+- 2026-12-01 · [‘Deeply Pained’: PM Modi Expresses Grief Over Demise of Tamluk MP Abhijit Gangopadhyay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXl5UVB0NFBoNkg2ZGFRZllxaHNDR0VZNlV0anR3VGctNDE0T05Pa21CR2RpMTFRNTI0TnFWYk42U2ZyTHhhbWVzRGdsdjYtMVRzNXVFTDdKVUY4QU1Tc1lGUnRsdS1UTm9zXzZlcVFLWHpXLTFOLVVNV3Uxbk81d1FDakFMMWI3SmotbFpQRmZ2OVEyZ001X0tJLXVaS1RLRE1oaVZMSWJfanVXcUE?oc=5) — _DD News_
+- 2026-12-01 · [Amit Shah welcomes DMK, YSRCP, BRS, NCP-SP’s support for Delimitation, Women’s Reservation Bill](https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRjb29wbjhqbWJBdVNxaEZhNmtMSm5yNmItYWNIT0JPT1lBeEdLdTdMU1RkbTlsUFN2VVJhc3NMNUtVUmV0T2hPV0tkbkJIYlRWQV9WMExoZXcxY2pZcDg1UllLZWFrM2tZeS1rOHBRbXNnZUdkUEkxQ3NfZW9QWGlkUmFnT2V2WkhhZi10MWloUTRIR0h5QmM2Y1lQaV9kSGRDblRnTUhvSHNiSWt1RGl0VzlXdw?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-11-30 · [A Journey of Academic Empowerment](https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNGtWTUFwVWhGYnkwWGlhS2U4Y3NLbUNIcGg5YWh2WS0wbnNuQkpGSFl1SEpSdmkta00wRVVCV3JmM0UwMC03TEJPZUFQaTRaQm1RNWRiOE1wcE1IaVFtQUNLUVhYWk1HdWJV?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [PRESIDENT OF INDIA GRACES CONVOCATION CEREMONY OF MIZORAM UNIVERSITY AND THE CLOSING CEREMONY OF ITS SILVER JUBILEE CEL…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STUZUS2tpREotenduR0hINnpMUU11MnZwaXVfa0dQeGUtbEhkcC1zeXUzNVZ5M0hfRlBKeDZKYU5CMnRwODFURE00NGs1ZGM3c25hNWZydnNWeWswRnVpTEdXdHZqN09C?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [Lok Sabha adjourned till noon as Centre moves Women’s Reservation and Delimitation Bills](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVotdG9ySGc5ZE5PWS1BN1QzbExjMzQxLWdfUFFDWmNzdndTTGlselVZMlVxXzN4NmhCaGZPWHh0LTg4d2pET21fT25SYUVFUEUyY01pTHdLTHJSWWRsVG0zcjZqeFlpZ1Rwc0hFQy1DTFZLMWIyaE1UVmdRVUk1TU9zZ0N1eG02dE0xZU1NMXFmc2VUdkp3enlXbXRUUU84VHcwQlNyR2xuUEdBN1VBOElHQQ?oc=5) — _DD News_
-- 2026-11-30 · [PM Modi pays tribute to Bhupen Hazarika, says his songs gave voice to India’s emotions and dreams](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzd2YlhJSWUwZm5EbkwyMWFRQUtNVndBZm9EMThZd1pvN050ZWduR0s1dTcwOU5vdzNBOVEzd1hFVDQycnFGNmhWWFlzV1E5ZFVrMTFqSDdYZGJTd1J6dF9DSU5vRkt6R1RJNW8zbUdvbzF6SkVHZUdoU3l1QVlpdnJsM3RaR2FIenBZRXFLUU91OExDdXRxT083MWVueUpDaW1wV3BBWi1CNTljUzNKVU1xRDlhblNSVnpyVzBn?oc=5) — _DD News_
+- 2026-12-01 · [Academic Bank of Credits and APAAR](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yY2tLWnVGRERHQk5jcWlfb3BzQnk2YUcwQnJCUWhkLXBaQlNRR0lZel85Rk5yNnoxLTJxTzVyMGMxOEZ6TTUxYWtMbDAzbk5vcV9EcVl3NG1vNTkyT1NfaXdkMkM?oc=5) — _pib.gov.in_
+- 2026-12-01 · [CCRAS Organises Nationwide Open House ‘Abhyudaya Darshan 2026’ on 58th Foundation Day](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HS2ZHUnQyOEVWTk1DY2stZFhQZFdpMkRpcEpZSE1kV1ZOSTAwODRlcWxMeUc0bmdxcWVUczBnMVM1LU5XVlB4RjBTM1VDc0psaE5NamVXdUE3NzdsbDlwRFYtTkdaTmF5cVNn?oc=5) — _www.pib.gov.in_
+- 2026-12-01 · [‘Deeply Pained’: PM Modi Expresses Grief Over Demise of Tamluk MP Abhijit Gangopadhyay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXl5UVB0NFBoNkg2ZGFRZllxaHNDR0VZNlV0anR3VGctNDE0T05Pa21CR2RpMTFRNTI0TnFWYk42U2ZyTHhhbWVzRGdsdjYtMVRzNXVFTDdKVUY4QU1Tc1lGUnRsdS1UTm9zXzZlcVFLWHpXLTFOLVVNV3Uxbk81d1FDakFMMWI3SmotbFpQRmZ2OVEyZ001X0tJLXVaS1RLRE1oaVZMSWJfanVXcUE?oc=5) — _DD News_
+- 2026-12-01 · [Amit Shah welcomes DMK, YSRCP, BRS, NCP-SP’s support for Delimitation, Women’s Reservation Bill](https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRjb29wbjhqbWJBdVNxaEZhNmtMSm5yNmItYWNIT0JPT1lBeEdLdTdMU1RkbTlsUFN2VVJhc3NMNUtVUmV0T2hPV0tkbkJIYlRWQV9WMExoZXcxY2pZcDg1UllLZWFrM2tZeS1rOHBRbXNnZUdkUEkxQ3NfZW9QWGlkUmFnT2V2WkhhZi10MWloUTRIR0h5QmM2Y1lQaV9kSGRDblRnTUhvSHNiSWt1RGl0VzlXdw?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-11-30 · [PRESIDENT OF INDIA GRACES CONVOCATION CEREMONY OF MIZORAM UNIVERSITY AND THE CLOSING CEREMONY OF ITS SILVER JUBILEE CEL…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STUZUS2tpREotenduR0hINnpMUU11MnZwaXVfa0dQeGUtbEhkcC1zeXUzNVZ5M0hfRlBKeDZKYU5CMnRwODFURE00NGs1ZGM3c25hNWZydnNWeWswRnVpTEdXdHZqN09C?oc=5) — _www.pib.gov.in_
-- 2026-11-29 · [Raksha Mantri reviews Passing Out Parade of 151st Course, Autumn Term 2026 at NDA, Khadakwasla](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KVGhfR1Q0bUFrakhwZDZXVjJNa2pkWnlEeEtHMldvT1laUmxBeHBvYkRKU08tRXpJZ2FBVERBWHlMZWRzbmgtZGYtVVJjZDEzbjlaOTQ2UXZmN0FxMENSemVrZGF1dzhq?oc=5) — _www.pib.gov.in_
-- 2026-11-30 · [PM Modi pays tribute to Bhupen Hazarika, says his songs gave voice to India’s emotions and dreams](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzd2YlhJSWUwZm5EbkwyMWFRQUtNVndBZm9EMThZd1pvN050ZWduR0s1dTcwOU5vdzNBOVEzd1hFVDQycnFGNmhWWFlzV1E5ZFVrMTFqSDdYZGJTd1J6dF9DSU5vRkt6R1RJNW8zbUdvbzF6SkVHZUdoU3l1QVlpdnJsM3RaR2FIenBZRXFLUU91OExDdXRxT083MWVueUpDaW1wV3BBWi1CNTljUzNKVU1xRDlhblNSVnpyVzBn?oc=5) — _DD News_
-- 2026-11-30 · [5 new sites added to India’s UNESCO Tentative List for World Heritage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOE5JYTR6MGFGd1NqT2ZJNlQxT3ktamhIcFkwM1V3UWtVN3loRmR6azdWX24tS2ZuZFFFMWVQeWoybXFFQzVtOFJXYW1ucFpiZDNBLThObmxVQWU5bFpPY29aVnZSSkhTQXoyVWc0N0NiU09ZUnN2OVFTbTd6SzU2UDE2SVJBRUNHSWZnV2Rncld4WU1UOFlGYS1B?oc=5) — _DD News_
+- 2026-12-01 · [PRESIDENT OF INDIA PRESENTS LALIT KALA AKADEMI AWARDS TO SELECTED ARTISTS OF THE 65TH NATIONAL EXHIBITION OF ART](https://news.google.com/rss/articles/CBMia0FVX3lxTE1JbUZuVmJBWUFOZTZXOVI5WVY0NzZBbkVwb1RGYV92aW1WVTFlWFB2MnA0a01heXUyM1FJYkFZdC1hemVibHRydU5YNTQ2aXBsdlpMNkJnU1NjZlZlbkgtZ012V1JGOWQ4UHBn?oc=5) — _pib.gov.in_
+- 2026-12-01 · [Sacred Relics of Shakyamuni Buddha Arrive at Thubchog Gatsel Ling (TGL) Monastery, Bomdila, on 8th November](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWRoN29xdGZFalRrYjZnZEl4aVk5OVFWR3JKdWtLQ0pEbVdxa2xJZHBtNS1PRmNBZkFEZkItWWlHLVZWSnFVUTZTa3VRTThTWFpZcW4tWHd3cE9qTHltcXVGWmxOZl9aaGt1Zkg3a3dNUExfSlpXajB6cThuM0xKSQ?oc=5) — _pib.gov.in_
+- 2026-12-01 · [Dancing Girl, Nizam’s jewels among prized objects to move to Yuge Yugeen, National Museum to stay](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWYyaGZ2aFhjQ2lIS2pqd2M0dV9udldjcUI0UUo4Y0NvOHNiQ3l4cDZzSENjY2ZXSktBaDdxTW02WkhMWlBzcXE3YzQzdW05LWNETHFGTTVLRzNnekdUeEw0QnRhREliblcxOU14aXJOeFRqY1c4RjVwclpTaVlCUjE0ZUlGeGwzZEIxanhOaFRLdUpneVZOcEpabXpEd2ZyRGNHUmR5d09wclZ0Y09IeTlhdUJ1X28zT3o2eg?oc=5) — _DD News_
+- 2026-12-01 · [16th International Sand Art Festival begins at Odisha’s Chandrabhaga Beach; 141 artists from India and abroad participa…](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaGdndmRGS3JwODlLSy1nWTVZZW5rRlFwN3NlNU5fYmJ3RngybEZBWXdYcnU5ZXpVeldsZFlnUlRoTWpBTWc2RWtMRlJfN3VDNjhsVWR6Y3l5cXZuVWU0X003ZFlKaTNxNEdNNUwyVHNQelg4VkRsRXRaTkpyNm9taUFMWHczV3N4cG1hLUxGM2piZzdqLTFRcE1PZWhvVXg2Uk4yRUhTenA5M3hvWGFHbTkyS1ZVaDRMWEp4OEktY3poT21ZR24tclc0VGcxeUdHVXZaOFpOSmVIcHhyVnc?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-11-30 · [Prime Minister interacts with women MPs at the Parliament canteen, highlights shared enthusiasm for greater women’s rep…](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZHR0X05yM1hGUnJuQnR0T3VXLUJtMXdrWEJ6QkdoMlFzZER2ZExMVm80dHZ5eHVUczBKYndYZ19BMjZmRm04WERFMGpsT3FGelBycElIVldCZmM1RkxRc3V0UlBSQTIzRVZz?oc=5) — _www.pib.gov.in_
-- 2026-11-29 · [India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo](https://news.google.com/rss/articles/CBMifEFVX3lxTE14dk5mWFk2SW5TSG1lUWwzajhBVmgyc0t2WEMzUEt4VDM5NThzSVBrUDA3WjV2R1BzLW55M2JZRUtDalVMc0xTYm1XRjg1V1loalk4WXNTWl9Kb1dNaUZoeXY4Y0NNdWNiQmFzYV9Ob2RiTXNXN1VmdWxqYkk?oc=5) — _pib.gov.in_
-- 2026-11-30 · [Agri Welfare Portal Launched to Provide Farmers Single-Window Access to Schemes, Subsidies and Services](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTRaY3J2OWpiYkk0eGVjcWVreDN6Q3poYU9Ob0cyZkhOS2pXVUdyUWhCU2pUSktVLUM1TW9CMEVUMGVwb0hnU09RWFVGYVBFdWpxMU50VmJ6QmcwdkZjMzRoQTJTekdma1Z0OXdxZllVV01IdzNUZ3hCZ01QZ2F5empBN2c2Y0xYcXptMTFTRzczTGZTQUN0ZlZIa0YxZDBfcDZIVndMdFNHN184b09kY0lmUGQ1RzBCWkFieHRJTjZjWmdWS2hj?oc=5) — _DD News_
-- 2026-11-30 · [Cabinet approves higher MSP for 14 Kharif crops for 2026-27 marketing season](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGJSNkRGOEd6ZmVOUUlDTGxPdl9xaFIzUHZYN0pRcnc4Y1JraTRKeGliWGtyMHRpN0pWS1BCMUJwZ1RkUEpndkRwNFNqMlRJSkRqaHE4WTJnSlNnZHBUVFhfZ3BhY1o3VU1MX2NlM2l4ZFd5Y043VXRrU0JvWUNkRU43RjNpOFBodzFLdG9DeDJKTU5QRWFyUzFSZ2NGMFZJLThXQg?oc=5) — _DD News_
+- 2026-12-01 · [India to Host ICAR- CGIAR Science and Partnership Week 2027 in New Delhi from April 12–17; Over 5,000 Delegates Expecte…](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iU3pwX1FpVWxDTzl6UXFOSXQ3WVNwcWRtbzU0S01aX09famNtWTFDRk95VW1ldEtDUFc3aWRmam11WXVtVDhBVWJJdDZmUUFDWmI5UndpVUlJZUllSk02YnJoV2d3RHJYd0FN?oc=5) — _pib.gov.in_
+- 2026-12-01 · [FSSAI Moves to Strengthen Infant Nutrition Standards by Restricting Addition of Sucrose and Fructose in Products for In…](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEtnWnhLRkNhTERvMnI3eWpCM2hjRW9YY040dkJwYjNGRS0tZjJiVkt2UVo5WnlRTUZGQ2hXLTlLamRMX1ZXb0FUZTNjSmxxbGRSV0l3cGRmODZyVGdxX0xXc2FsVGc3dlRscmwtZi1mY1VGbXFQZWM5RmRTY2l2X09WazRVckxaT3J2TkpBTFkwQ3Yz?oc=5) — _www.pib.gov.in_
+- 2026-12-01 · [UP plans to bolster rural economy through wetland conservation, cow produce](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFNmTmJNS3U0Zjd0Q0tuYnJvYkVGNmhIa2NNUmN4Y3N0NGhOczdXSGF1bndPX3VFaUpDSzFVdjVxVjR1cGRQeVk2SHpqWEhVQVQzRnRIRjNyM2JCaHNPVXJEeDhTQ0VpeG53b0s0UkZKX1pmMjY2V0dGRFpCWnNWWjVjcFZ3TW82OWctNVltRThJcGg3Z3daemlpd2lsLWl0Rmc?oc=5) — _DD News_
+- 2026-12-01 · [India’s horticulture output seen rising 4.4 percent to record 386.9 million ton in 2025-26](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ2lULUl6SHJjMWhNejg1RXJ0LU82NkEzVGNMWXoydFNrY3BnTXNNbklFX2ljSW4tMGVjQ0tHZUFlNWNCVEFrNWpnUFVZa0xXczMzUk0ya1JTZVE2TTBzSmRsdGhOUG1RcGpseUExdHctWHo3SElVc2Z2amVqSHlhcExRTy1lelZKMmhOQlBwVV81cnNOeXl6WUYyc1JDMG5NMm1ZV1RZMGRTUll5YzZmekk0aXNKQQ?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
