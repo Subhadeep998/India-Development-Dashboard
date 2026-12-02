@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 02 Dec 2026, 00:37 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 02 Dec 2026, 22:26 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-01 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEZPTDlfQV8yWS1SLXhPMDY2eUhMSG5CQ0ZTd18xSmFmcjBhNDVhM3dhZGdFazNuOHVDNE1BWFJGb21sak9sSmxmbkhYUVVhSkR6UmZzMnRSRXVVYloycVlaSzV6OW1iZnFRRklGRlFKSV9FdEh2aS0wd1dtV1dNTjQxcTRyVDZOWW9OdDViMTliZw?oc=5) — _pib.gov.in_
-- 2026-12-01 · [India’s Economy: Stronger Fundamentals, Faster Growth](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zOXB1QU8wTng4amRmUWRGQThiWGJ0LU5rQnFqQVByZzZRamZRUkZjdVIzYThHR1NXMXo4NzBSVFNybHJySmdfVWV1cjdWQmRLOWJUWmlxSllvWnI2ekxIeE5MUk1yTG5hbS1VcVJINXdjdTNaR2JvUm5OenA?oc=5) — _www.pib.gov.in_
-- 2026-12-02 · [US President Trump praises PM Modi, calls him a great leader; says Indian economy is doing well](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREo2c3FPX3N6QXFXSjhxVWpVaEYxRkFFRVplVHlLTWpUUC02aTdhNThob1dtNnlyUDNoakJkYmFsdi1mT2JoVlZLSmZiV1luODlFNFd2MDBveUUzUGs4OWx5ZEdhUDQ1eWluTTczSlU5Z2VOT3dGMG8wWnZKNUxXQTFVMG9LN0JmWS0xamdzT0lUUlJIRmdfdEV4V19RSVhIT0FzM1V6aFVwQU9qWGQyWXVMTi1qVk5vZXZJ?oc=5) — _News On AIR_
-- 2026-12-01 · [‘Deeply Pained’: PM Modi Expresses Grief Over Demise of Tamluk MP Abhijit Gangopadhyay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYXl5UVB0NFBoNkg2ZGFRZllxaHNDR0VZNlV0anR3VGctNDE0T05Pa21CR2RpMTFRNTI0TnFWYk42U2ZyTHhhbWVzRGdsdjYtMVRzNXVFTDdKVUY4QU1Tc1lGUnRsdS1UTm9zXzZlcVFLWHpXLTFOLVVNV3Uxbk81d1FDakFMMWI3SmotbFpQRmZ2OVEyZ001X0tJLXVaS1RLRE1oaVZMSWJfanVXcUE?oc=5) — _DD News_
+- 2026-12-02 · [NEW CORPORATE AVERAGE FUEL ECONOMY (CAFE) NORMS NOTIFIED](https://news.google.com/rss/articles/CBMiekFVX3lxTE02Y0RPSHJhQWdGVGZ1UjhGdGN6MlFiLUxfLURSalZCNk40bl9TR2Q5Q1R2ZlVoQmMtcTNmVGU2bUFTVkRzamdYWXpaSGoxQVp5MUtoblRHbXhzSlkzNG1TSzFlREQxd1NXRHoxYTJvVm14Z291dGpua1dR?oc=5) — _www.pib.gov.in_
+- 2026-12-02 · [Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FLW44MWhhZ1RxZ3c2QjdjZ0tGX1BaVGJiY2NDRDV1dUN6elQxenJ3UFdYdFNSWnY5SF9yVWtoamluZ19qSTY1dFN3NUxIRExSbUY4WVl3TDlyTktzNGlCWXA2bjVwek1BdkdJ?oc=5) — _www.pib.gov.in_
+- 2026-12-02 · [India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmRKejU1TUczdFFJbW9LbDdTa0dKbE1rdVhyazJqbm55TUMxZnZLTWVrdTRjaGh1ZjB6SjMtazJxaTBrS1Vmc2tYVzZqdU5wQlFqcjduUVpSdzNBOVRzTlpmR2gzT3FpUFlUWGNHMl9vUGdzSjdCQWpuZ2s0eE5EY0lYUlVRQ05NbTNteGNfTE9MRDVzZzhNVlZZMjBXam1S?oc=5) — _DD News_
+- 2026-12-02 · [Kerala under 5-day lightning alert; heavy rain likely on Dec 4, 5](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0lxU2JCLWhsZVlCSFBTVTRrTE1fMVpEelFmZXpHc0JkLXA3dUs5SXpwVENKNWswRVB6OXFwVkZqRldwRGZTTndoZkp3TVB0ZkduYnVXdncxYUl4Znhvd19UczBjMDZmLXlUUTJxYjh3czFZRFhtZXBFdUMzZEJ1VEE5ektMRW03SXFrSlJ1XzRKNFk?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-01 · [THE HUB AND SPOKE MODEL UNDER THE PM-SETU](https://news.google.com/rss/articles/CBMia0FVX3lxTFAxalZUaC15QktyTjhmZWRfUzdXSldjdXgwS05YMWVYZUt0eDMwU3oySTM1clVFZTVhWmlMdTczaDRaaDl6RmlqaTd3cUFuRzhoalJZWmctQi1yM0hqczVXdkd2ODBQNkxoMWZB?oc=5) — _pib.gov.in_
-- 2026-12-01 · [Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing…](https://news.google.com/rss/articles/CBMi_gJBVV95cUxPNTVKeGVFNGNoZGNIZ2dUejBrQ0tpZHF5TkdCZEo3ZnNyN09VLUlZTkVFck1WcXlRZ3dCb2w1MklzY3QxbXhuaHp3UVZqM2lpczRjRVJ3Q0E2c2Q2UlRHUGhoZVBaYWxnM3ZuR1U1S3paOXd5LTQtZFdOQk5DeElRSjVEWG5qSnBRUTlOWkFINjFFZUczZHl2NDIwVGdlSGt0UkJ3NUFJeUg0OVRsWE9LNjdoYVVsX3N3MGZ2M1BIQmlUcUZPYW00b1VfVlQ0OXlmTnl1YlN1REJ2aXFyaWxRYkpTTElXODVMaGVwTjRzOWhIemdiekNCekNWNUx2cVNXQU1TX1BabklpX1BrOVNzRDM0OU55X3NjNTV2NHdDY0xZN3VxMEFJOFNPWnMtWU14ZkZvcXJNNTNReWc1ZGgydVFSMEFqWm9nREtSUENrYXhzWjMwSU5aTi1iVjZwNF9mUHYyLWlWdVlRYm5TdVljX0gwd2dtUU13ZHp5c0J3?oc=5) — _pib.gov.in_
-- 2026-12-02 · [US President Trump praises PM Modi, calls him a great leader; says Indian economy is doing well](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREo2c3FPX3N6QXFXSjhxVWpVaEYxRkFFRVplVHlLTWpUUC02aTdhNThob1dtNnlyUDNoakJkYmFsdi1mT2JoVlZLSmZiV1luODlFNFd2MDBveUUzUGs4OWx5ZEdhUDQ1eWluTTczSlU5Z2VOT3dGMG8wWnZKNUxXQTFVMG9LN0JmWS0xamdzT0lUUlJIRmdfdEV4V19RSVhIT0FzM1V6aFVwQU9qWGQyWXVMTi1qVk5vZXZJ?oc=5) — _News On AIR_
-- 2026-12-01 · [India’s economy explained: Stronger fundamentals, faster growth](https://news.google.com/rss/articles/CBMijwFBVV95cUxONHJwbExfMHhEUkM1dDNjTl9RUGVOeUt1NTJsSF9tR19RTXBJUzBYT3o2TU1aek1UME0yN2RaMlF4RUc5S0E0bTRFTXZfMExSRXlMbkNKWFVyaW5ueVJ4TFhtM1ppVzNFT0Jsb2JGemstREVwZFBNd3dsakoteDZ0YXNid3FKZ0d0YV8wZGF4OA?oc=5) — _DD News_
+- 2026-12-02 · [BEML Commences Prototype Train Manufacturing for Chennai Metro Phase II, Advancing Next-Generation Urban Mobility](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zdUw3OXZFd0RDUUZXREgyM01XYll2ZEtTc3FOVEpXWkVfZ1owNV9uSDZHNnNRc3NiUnUwdENla1VBaEJUUjZReGN3N1g1Um9rdTN4ZV9sU2VMOUxDUHFFSW5fMA?oc=5) — _pib.gov.in_
+- 2026-12-02 · [Manipur Holds State-Level Outreach Workshop on Leveraging Free Trade Agreements to Boost Exports and Expand Global Mark…](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XOWV3Q2ZET3FsRXZpUkd1dzNNeW5LdUVpcW9jSXV4X2kwNmVLaENSRlNoVHJFeEdpUGtVTVctRjM5NzBXQW8xTF82eHp3aDgxaEQwZDZTYmVOYWlXakx2NHVqbw?oc=5) — _pib.gov.in_
+- 2026-12-02 · [India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmRKejU1TUczdFFJbW9LbDdTa0dKbE1rdVhyazJqbm55TUMxZnZLTWVrdTRjaGh1ZjB6SjMtazJxaTBrS1Vmc2tYVzZqdU5wQlFqcjduUVpSdzNBOVRzTlpmR2gzT3FpUFlUWGNHMl9vUGdzSjdCQWpuZ2s0eE5EY0lYUlVRQ05NbTNteGNfTE9MRDVzZzhNVlZZMjBXam1S?oc=5) — _DD News_
+- 2026-12-02 · [Bhupender Yadav Holds Talks with LeadIT Industry Members, Project Partners Ahead of COP31](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYmxSdmUtOGlld1I2NkZrT3p0eWh5bHo0Rl9yQnlFak05UGVaVjJ1Y2RXUm05Z29udEJESmhwejZ5czdhSXo0ZmQ0QkFIT2VyUUl5YVRWMXZjMU1IVXhGREdOUXo5U1ZzTHZiak5FeW9kLURsdTRGZlEybEE2X2J3TlEtYkR0Y19VM1JETlFYYmt0TUJlMjg2eE1MUWxia0FfZ1NaalA4TC1ORk1qLS1Fa3EwSFY?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-01 · [Union Environment Minister reviews Coordinated Efforts by NCR States to tackle Air Pollution](https://news.google.com/rss/articles/CBMiekFVX3lxTE5LN2ZNdzJ1Q01CbGxaRWtzbmJWUWRGemxhV0VTeWsyQV84T3FGZTdab0U2d2ZYODYzYzRnQWVUSjZCWWVUcWMxNlhqV01WWmRUWkwxTzA1ZTd4aVVmWU5mZ2tqLXlVbmNXbjk3MHdYVDhsclZJY2o0VUNn?oc=5) — _www.pib.gov.in_
-- 2026-12-01 · [Union Environment Minister releases two male Great Indian Bustards into the wild at Desert National Park, Jaisalmer](https://news.google.com/rss/articles/CBMicEFVX3lxTE9lZ3FDc3BuN19Qb3hpMngxd2VFM3FZSGI4LUxIWUhGNzB4SG5fMW1DZy13OG15cGloQThfbWFqdnZ1azlPbVZ6eHB0dGFDN0lTZ2FVMm5vUmQxakEtd0MyVjFmN3VZZXEzeGZMeF9yWnI?oc=5) — _www.pib.gov.in_
-- 2026-12-02 · [CAQM reviews enforcement actions, compliance status across NCR at 144th task force meeting](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHdYV2ZLdnE3YzY3cWlyT0NwMHZtQndsaHBWLTNtbVd0WllvR2dCV1VHbGVNbjhSUDZkRVFzN1NTbjJJdWZtdVFIbXlaUmE3d0phdGZvc1lrRVJHQUFKbEk5RTdZeXBKZTFjTkV3LWE3aHQzUnNDMkpIaHhBT21uOEVJVDlqVzFISElTbG5BT0pJanJFeU5reGZWVTdnM0UtVGk1X25mYkpVSEVHWjBrUzRQRWJaUQ?oc=5) — _DD News_
-- 2026-12-02 · [Arunachal CM Pema Khandu congratulates six officers on completing NCC course](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEJNUW95NkVIcHJKeXhwdTA5TTU5LTRVU3U5VTZsS25MUnNJY2NxdE84aHNpOUNDU2hUZ2pLZGlTRFpzY1F6aHVva3VQdF9UcTF3QUhRRzh3dGF2VUVaUEV2TWRTYzF6ZDMtRTZvaEg4QVNmbGJjS2NDelFxWGtKdU9scTQ4ZVBsRWlFZWV2WllSMlFhc3RLbTc0OWIwYlZfQ3ZMUg?oc=5) — _News On AIR_
+- 2026-12-02 · [Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden](https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5) — _pib.gov.in_
+- 2026-12-02 · [Union Environment Minister releases two male Great Indian Bustards into the wild at Desert National Park, Jaisalmer](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwSmNXTS1CSm1aTnNNQU5iTlpJUEVReXRTalpMdm1JR0RpSC1hNTdQNmpscUNHV1JWWC1DRkFFVGhUcjVaTWladmdFTmlGWjdtMEQ2d0VwdkZrUmhvMHBRTURMWkl2aTVyNGZLd29PbjVFR2Q0?oc=5) — _pib.gov.in_
+- 2026-12-02 · [India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmRKejU1TUczdFFJbW9LbDdTa0dKbE1rdVhyazJqbm55TUMxZnZLTWVrdTRjaGh1ZjB6SjMtazJxaTBrS1Vmc2tYVzZqdU5wQlFqcjduUVpSdzNBOVRzTlpmR2gzT3FpUFlUWGNHMl9vUGdzSjdCQWpuZ2s0eE5EY0lYUlVRQ05NbTNteGNfTE9MRDVzZzhNVlZZMjBXam1S?oc=5) — _DD News_
+- 2026-12-02 · [Kerala under 5-day lightning alert; heavy rain likely on Dec 4, 5](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0lxU2JCLWhsZVlCSFBTVTRrTE1fMVpEelFmZXpHc0JkLXA3dUs5SXpwVENKNWswRVB6OXFwVkZqRldwRGZTTndoZkp3TVB0ZkduYnVXdncxYUl4Znhvd19UczBjMDZmLXlUUTJxYjh3czFZRFhtZXBFdUMzZEJ1VEE5ektMRW03SXFrSlJ1XzRKNFk?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-01 · [Over 100 students participate in Thirukkural based competitions at Namo Ghat](https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LUFROVVtRTJ0NHRUamdtTHp2Z2NzcFZZUUEtNVRkUzMtNmdaOTJTVzdiU3hwMmJmVHRBa2szTzY0NWJMRUIzbDRQTXFxLVFWeVdLTnFHdlhudmVJMzJUVi1MNkdCVDJzTjVPYU1EaURfV2Rpd2Iwc3JpZnY?oc=5) — _pib.gov.in_
-- 2026-12-01 · [From Financial Barriers To Global Innovation: A Journey Of Ambition And Opportunity](https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNWx2UmlpM1B5RkE2eGhHdUJrRkhYZzB6U1FpWXBlWU01TGZ0N19QbXgzNWFTZnMxaVkwa1BYNE1iVTVHbFVycTAta2tPY2JBV3d3VDc2cEkzcndISVRGVW5ONF9nakNrUTlF?oc=5) — _pib.gov.in_
-- 2026-12-01 · [India set to host prestigious ‘ITU Plenipotentiary Conference 2030’](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3dPNlVTcW5kNVh3bXBSUmZFWUVlVjViR1dvV3VkdFR4VFdDcHVEdlBDemlvblRBdlhTWTJ5ZUVudkl6WDI3akhfeUJuTXNKVUVwOGQ5YjFfaHgtdmhkejIwZWZxMl9EbXdaWlVDV1VTVnFOV09vUWpzcWdTMWkxdTR1WlcwNndlcnd0VURZTWVWTzllZFE?oc=5) — _DD News_
-- 2026-12-01 · [President Murmu to visit Mizoram, Nagaland; attend varsity convocation and Hornbill Festival](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1IxMGtpOXJwZnozMFBISnJLYmtSSkNOSmxwRXBJdkZSZ0pCOUZhTE9HaHM1U2QwNU5XU1NhVlF5ck52WXViMkJtd2JxRWtWWFR5LTM3YWVHcy16Z1JqY0hTTXd6N19zcjZFRXR0WHVReVl1dHNBTGNOU2NqbHNkcWczX0JYaEluRHgxVmZNQkJ6dFh0TTdILWV2LWJuQmhYazNROUJCRWNwcTJON05OZnVRbUNnelE?oc=5) — _DD News_
+- 2026-12-02 · [Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden](https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5) — _pib.gov.in_
+- 2026-12-02 · [From Financial Assistance to Academic Excellence](https://news.google.com/rss/articles/CBMiekFVX3lxTFB1eGc2RlBld0RzMDhwT3Z1ZjlZSXczaU9JcmNiVWxkZVNtT1M1eEE4ZmdRc01GRlhPSTZyT0I4REthZmsyUDJ0aTBzTFp4cGdxeW1SbVZyc2NFRjNyTHNjWENuWjNuY3ZpOWFCQ084cWlta25fYi1iZ3h3?oc=5) — _www.pib.gov.in_
+- 2026-12-02 · [India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmRKejU1TUczdFFJbW9LbDdTa0dKbE1rdVhyazJqbm55TUMxZnZLTWVrdTRjaGh1ZjB6SjMtazJxaTBrS1Vmc2tYVzZqdU5wQlFqcjduUVpSdzNBOVRzTlpmR2gzT3FpUFlUWGNHMl9vUGdzSjdCQWpuZ2s0eE5EY0lYUlVRQ05NbTNteGNfTE9MRDVzZzhNVlZZMjBXam1S?oc=5) — _DD News_
+- 2026-12-02 · [Kerala under 5-day lightning alert; heavy rain likely on Dec 4, 5](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0lxU2JCLWhsZVlCSFBTVTRrTE1fMVpEelFmZXpHc0JkLXA3dUs5SXpwVENKNWswRVB6OXFwVkZqRldwRGZTTndoZkp3TVB0ZkduYnVXdncxYUl4Znhvd19UczBjMDZmLXlUUTJxYjh3czFZRFhtZXBFdUMzZEJ1VEE5ektMRW03SXFrSlJ1XzRKNFk?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-01 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlhta3U5eWs3Q2lIZzlkUUVIeGxYcC1UT0RnV0ZTWnVnOGhBcDV3aThGbEE1VkszWC1sRWxXUHd5cDhkNVBNel9Wa1labDVxak5wZmlZdHdCZEV5bWc1a0ZvUTExQ1FVLURTallzVTNuM3lQdnltQkJzcGJLVjMxaE1SNnA4bEJNclhzTQ?oc=5) — _pib.gov.in_
-- 2026-12-01 · [Union Home Minister and Minister of Cooperation Shri Amit Shah, along with President Smt. Droupadi Murmu, interacts wit…](https://news.google.com/rss/articles/CBMia0FVX3lxTE9rVEhrajdSbnRPbXZ2X240cDVxUGpJSXJxZ2lkVzU1Smw3eVM0NmU0TlhsQm4tMlRnTXNYa09nbUZtd3NmWUNDek94X0x3X29IZ1Z0ZElzSlRqVFlaaDJNT1FWUzRsbFZ5VUJV?oc=5) — _pib.gov.in_
-- 2026-12-02 · [Arunachal CM Pema Khandu congratulates six officers on completing NCC course](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEJNUW95NkVIcHJKeXhwdTA5TTU5LTRVU3U5VTZsS25MUnNJY2NxdE84aHNpOUNDU2hUZ2pLZGlTRFpzY1F6aHVva3VQdF9UcTF3QUhRRzh3dGF2VUVaUEV2TWRTYzF6ZDMtRTZvaEg4QVNmbGJjS2NDelFxWGtKdU9scTQ4ZVBsRWlFZWV2WllSMlFhc3RLbTc0OWIwYlZfQ3ZMUg?oc=5) — _News On AIR_
-- 2026-12-02 · [US President Trump praises PM Modi, calls him a great leader; says Indian economy is doing well](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREo2c3FPX3N6QXFXSjhxVWpVaEYxRkFFRVplVHlLTWpUUC02aTdhNThob1dtNnlyUDNoakJkYmFsdi1mT2JoVlZLSmZiV1luODlFNFd2MDBveUUzUGs4OWx5ZEdhUDQ1eWluTTczSlU5Z2VOT3dGMG8wWnZKNUxXQTFVMG9LN0JmWS0xamdzT0lUUlJIRmdfdEV4V19RSVhIT0FzM1V6aFVwQU9qWGQyWXVMTi1qVk5vZXZJ?oc=5) — _News On AIR_
+- 2026-12-02 · [Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden](https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5) — _pib.gov.in_
+- 2026-12-02 · [Prime Minister greets people of Goa on Goa Statehood Day](https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRWwzLS1tT1g4TmJYeWtldUpFUzFPdW1Rbk82MzluU0d3ajRLeTFRMWxPV2hVQ3o1TkRtcGE2WHN2OEZxSjkzd3J6Mll6a0EzT192b1dQS0lqYzR5Y0Q4dGtuLTF2TmtfTEVR?oc=5) — _pib.gov.in_
+- 2026-12-02 · [PM Modi greets people of Assam on Asom Diwas, highlights Sukapha’s legacy and Tai-Ahom culture](https://news.google.com/rss/articles/CBMiugFBVV95cUxQeDE2Y2tlTjdkc1RNQUxlRzRBc1lEV3dhd3Q5LWcyZHNkdlR5cThLdGp5Mm5HNmZJLXVuaVNnU0RxbzBDLTh5dk5RdzhEU0Q2dkxjanZ1Mk5sN0oySzZDSXM2cFYzR1Q1Y1FJYVhWdDFLWGRsOVNZOXE5TjJvNkR0cXhFMWZUS2JQNFVYZjFlM3VYdmEya3FpMzZPQ1BlSU5YZ1VOeU9CX0VQb1lmRTIxSUFMNFk3UUNKaUE?oc=5) — _DD News_
+- 2026-12-02 · [Dancing Girl, Nizam’s jewels among prized objects to move to Yuge Yugeen, National Museum to stay](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWYyaGZ2aFhjQ2lIS2pqd2M0dV9udldjcUI0UUo4Y0NvOHNiQ3l4cDZzSENjY2ZXSktBaDdxTW02WkhMWlBzcXE3YzQzdW05LWNETHFGTTVLRzNnekdUeEw0QnRhREliblcxOU14aXJOeFRqY1c4RjVwclpTaVlCUjE0ZUlGeGwzZEIxanhOaFRLdUpneVZOcEpabXpEd2ZyRGNHUmR5d09wclZ0Y09IeTlhdUJ1X28zT3o2eg?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-01 · [The New Era of Indian Agriculture and Allied Sectors](https://news.google.com/rss/articles/CBMid0FVX3lxTFBWeXNKcnJCd20zczh0NTNrLVJFUlEtUVMtNHR2TXIwdENsbzVod09ncWVkSl93bVYtQmxuQ3FXUmN6NFEzanNMdHRKXzdZamg4YUNmR1BfRHd3MGFTVkMxMmN6X3pyVFN2U3F0di01bUZYMm80UzM4?oc=5) — _www.pib.gov.in_
-- 2026-12-01 · [India to Host ICAR- CGIAR Science and Partnership Week 2027 in New Delhi from April 12–17; Over 5,000 Delegates Expecte…](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iU3pwX1FpVWxDTzl6UXFOSXQ3WVNwcWRtbzU0S01aX09famNtWTFDRk95VW1ldEtDUFc3aWRmam11WXVtVDhBVWJJdDZmUUFDWmI5UndpVUlJZUllSk02YnJoV2d3RHJYd0FN?oc=5) — _pib.gov.in_
-- 2026-12-01 · [UP plans to bolster rural economy through wetland conservation, cow produce](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFNmTmJNS3U0Zjd0Q0tuYnJvYkVGNmhIa2NNUmN4Y3N0NGhOczdXSGF1bndPX3VFaUpDSzFVdjVxVjR1cGRQeVk2SHpqWEhVQVQzRnRIRjNyM2JCaHNPVXJEeDhTQ0VpeG53b0s0UkZKX1pmMjY2V0dGRFpCWnNWWjVjcFZ3TW82OWctNVltRThJcGg3Z3daemlpd2lsLWl0Rmc?oc=5) — _DD News_
-- 2026-12-01 · [India’s economy explained: Stronger fundamentals, faster growth](https://news.google.com/rss/articles/CBMijwFBVV95cUxONHJwbExfMHhEUkM1dDNjTl9RUGVOeUt1NTJsSF9tR19RTXBJUzBYT3o2TU1aek1UME0yN2RaMlF4RUc5S0E0bTRFTXZfMExSRXlMbkNKWFVyaW5ueVJ4TFhtM1ppVzNFT0Jsb2JGemstREVwZFBNd3dsakoteDZ0YXNid3FKZ0d0YV8wZGF4OA?oc=5) — _DD News_
+- 2026-12-02 · [Prime Minister congratulates H.E. Ulf Kristersson on his re-election as Prime Minister of Sweden](https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRndfQXoza0NDdkhZQUhFQVhWbnhtcExkd1dhUHAtcDhWaU9rWFpHbmpiNDk3QTd6UmNKdHM2eU0td05PQncxcDFOWlNqWUN2RHFBVzBIUUtQWXkyUUtVT1JJVlg4a0NLMzdkc3V6a2hYUFVCWGV3Y0l4enlpQQ?oc=5) — _pib.gov.in_
+- 2026-12-02 · [NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ES0ZISzVqVXE0QkUtR01DVHFsdXFZbU5FU1dqTGlndkhrN1gzVFRDYXBkNkNFRG41TE5kd1JxVTdqcnFJTW00TGFrQVpCOVRzc19kV3pHRlhEOUhVdEpkcDB3LXdMaUZnSnM5dE1BQzZXMGpEdzlvRTluLXFrdw?oc=5) — _pib.gov.in_
+- 2026-12-02 · [NITI Aayog releases compendium on India’s fight against hunger, malnutrition](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDlheWlUWkRmeHVpVjNNMzJ4Y3Jpek1jM2dCb3o2X3JqR2Y5azJfbTJ2SWlaaHVuamp0MkxIQzE0TGFYOHV1X2g5OGxjZWRXbGxzYlBvVlBTQUtGcDVyamN4QmtkYWd6ZkR4X0Z2N2hITjNhWjNnRC1mNERxdWZqMko4c1Z5QS1BTVdrYTk0MEItZnlEMm9HQWRZaVJFMWU1OFE?oc=5) — _DD News_
+- 2026-12-02 · [USBRL transforms Kashmir connectivity, opens new markets for farmers and businesses: Ashwini Vaishnaw](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWpidnhfMzZWOUgweEJNRk1HYTM0djNCOTI1Z3NWdjZOeDZON0tkTXc3MGhDMk5CalZ1M3cwSzh0WHFudW1lYjhOc2kzWVAtMDhLS0x2cklDUmY1R29zRXZhU3J4eWZfd1VMWkYzc0ZBNWxjZjFJS29tTHBGTDlwcEJJblZqR0RRU1J0Wjc0NHNKelVYS2ZsNmVDWl96blJUX1BobjdWX3F4UU9KYWlNdDdUSURsNkhJTzd3M0RPYUNYTmc?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
