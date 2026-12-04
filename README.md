@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 04 Dec 2026, 02:34 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 04 Dec 2026, 08:35 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
+- 2026-12-04 · [From Diploma to Flour Mill Entrepreneur: Tamil Nadu’s Akalya’s Journey to Self-Employment](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzcnRtNHlTcVIzdm9FNS1JSkZOd0I2ajRuTmtsNXF1M3JHUHVGYTJIRmJpQ21lc1FueEREdm0xS25BSGR5eUJZN2NZSkw3djlJR1BBMWtERHcwazRuckdBMG9FcHRzRHJCU3VqT1FaaFk?oc=5) — _pib.gov.in_
 - 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-03 · [Prime Minister Shri Narendra Modi addresses Post Budget Webinar on the theme “Sabka Saath Sabka Vikas-Fulfilling Aspira…](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2N2VVRUx0Ry1aQ2gySkRiMmp3YUFjNENhMDVUQ1FLbGdpbXhIMXg4dXctU3RkVlA3NWJsWG9xWkItQ1NGWDJsYjVGQjVYU2V2dlE0VTdRTTYtNU5OenhzNlZ3bDFxSEpJbW1QR2h6c205TTQ?oc=5) — _pib.gov.in_
 - 2026-12-04 · [Rajya Sabha to Resume Debate on Delimitation Bills, Voting Scheduled Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUk3T25STGU4U3k0UVFndFZQdnYwdERfZ2xpdmpNdFI2b3kwSG1mTXdyUkIwRlhrNnNkWm5oYWJKcThVYXpxcTgyTExzOWRnYkhkeVZydWZabG1pSlJVSGVDMnUwNVVKZC12aGxtQ29BU24yMjhWNVIxMl94XzBJN3ZkNzNOQ2N0RU9wTE1uNW1wRlJBa1FFZWlvMmdrTkh3?oc=5) — _DD News_
-- 2026-12-03 · [Gukesh shows resilience as Game 7 ends in draw](https://news.google.com/rss/articles/CBMifEFVX3lxTE01OHNSajRYTGxESkVPdG0tbVduX2FGblkyb1VZVEl2Z3I2VExBc05QMWs2SU9MTjNEMlJ0S3JKU2w1SnJ1ZS1mQVhhSmlSX3M4MkRYMFRvM2F3VWJOUEVOQUlKeWdoUGxneU4yZVJFUjAyTUxBSGcxUUxWQlM?oc=5) — _DD News_
+- 2026-12-04 · [Indian Consulate in Dubai organises fitness activities to promote healthy living, inclusivity and India-UAE friendship](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLV85MjRfbko2ZzJCZ1pOWDJtYjUyaVA5bzktOERZZkRUanIwU2ZuMjA5djNYM3BRWUF2T1QySWFfYWRxTTFkSjJSMl93SzJ1ZU00ZWJmRU5XQkF0TGZwX1ZuWDNJUlJ5d0ZQV19RUG84dFM5NzNBenNiSjJ6ZUMxdGJMV1ZCNVF4UW1xcm42emgxQzl1MkdUTV9KREs3eGx0X2FRdzU5WFdVZlhET044TkhaN2RVWUc3Sk8tS0RIamRkaFM0OS1hZUFsQW5qRG40d0FtSVptWkF5R2M?oc=5) — _News On AIR_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-03 · [High-Level Committee on Banking for Viksit Bharat Holds Stakeholder Consultations in Mumbai](https://news.google.com/rss/articles/CBMie0FVX3lxTE5NcXlkRElXeGNMVlhXVTdFMjlraENkUVFIeXpmMHNvRUhBVzNTakh6c0FlWWR2MGpKRS1VUUFvVEVDN3EwT1lsRUgtaWJiTVN5bF9BTzlpMElMUmFTNVFsMmJNOGM0dFpGVVFrSWdBeFlaS01OZE5tRm9ZSQ?oc=5) — _www.pib.gov.in_
+- 2026-12-04 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTS1TRXpia3hNM3N0ODhubzBNNFBMcXBIOUFCclVpOGVVOG44cVh5c1d3bnFROU1LWHN0SDdIaXl0ZmF0R0ktZzFPWC05SHQ3b0J0bld4VWNWZE1iUnBUUXprZkMzWTZoNnN5OHdGaFlhckNla2ViblJpU2NEM09Tb0Y0WFhmRUhCTlZV?oc=5) — _pib.gov.in_
 - 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-04 · [5th India-Tanzania Joint Defence Cooperation Committee Meeting concludes in Jaipur](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVJfT0VoYkJOaEdLT3MwU2Q3OEZ3dl85b0tkbmZDeTJLZFUyaWR4NHZxX2NpbFozcXlMZFVJUzJydmRIODFuQjVoQ1lqYVhCRERLY1N4TVo4ZkoyelBuTDBGdXlHLTFFTG80ZXNOa2RIV2ZLb0xJeS1PeVMzcnBiNl9fSmwwQktEbjN0NTRMWVM0V19UR3MwUjhfdXMwMDUta3JPaGhkeDZ3bVc4?oc=5) — _DD News_
-- 2026-12-04 · [India, U.S. and eight other nations sign declaration to safeguard AI supply chains](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnlfSzQ3dTBZNTFrbHdBdzV3MGJLUEt5NjEtczh6dmsxek94ek9tS04xQWdaRHM2eXY5WTgxdHhoTGpDMkVPRUdPQXluZVBKYlUtSldnUXlTeXo5aE81bE5xS3lTN2wtakJyNFlXSDNRUk1OOGZkUmtJa0NBQk1FV2hzSWZvY3FzWXNVZkNXc2VkR0Y0eVFPWTJuRk5KSzJ1ckU3VDNmblc3QQ?oc=5) — _News On AIR_
+- 2026-12-04 · [India’s foodgrain production reached 378 million tonnes in 2025-26: Agriculture Minister Shivraj Singh Chouhan](https://news.google.com/rss/articles/CBMizwFBVV95cUxOR0ZDQWhOMUlxZkg3NU9nNWl2UzgwTUVXU3AxVVRsSmc0bW1Edm14MEtHSzFzSTJQRFhRaVptVmt0NGp0VkFfZDJ2Nlg4SFpRSGliVHktMUF3Wk92aVFRUllsQmxFcDdKT0NGTVdYZVYtQVFhV3EycTZqQjV0dU5ITnIzN0V4UHpaVi00ZjNXZ3ZYLWxURk5hRWgySkEwUEd6M2pEX2xRem9DUWgyU2Yxcmwxby1rOFJTQ3NYV3ViM21TTlRTVFFnYUJQeGlfZXM?oc=5) — _News On AIR_
+- 2026-12-04 · [57th International Film Festival of India concludes in Goa with grand closing ceremony](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFl2WWZUcWQ1RWlDQzlhLVNJYzg1RUpReHlLVmxMaXhnand3MFBNb2hHY1ExNDFkNGNNR0lkZDRwZE9EQ01vdV9TRENRZmFtOHR1T2txakhjUzE3TnJaVGJBVDVjVDZBODhlVVpXTnpaVlR5U2FKMVpwWEFEdDFaYnRuUEVOMDg?oc=5) — _News On AIR_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,8 +90,8 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-03 · [Government Focused on Employee Welfare, Ease of Working and Better Workplace Facilities: Dr. Jitendra Singh](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xQTkyM3g2T3oyOUFQalpCdlc4S3hsRjJYT0pQTXU2bkZxZ3ZmYnI3XzYxVlMzcExKWXhMRThhMlh2RmdIZ20wTkdrWFZHOVg5MTdMMjRSMkNDcHJQZ3hFVnJINA?oc=5) — _pib.gov.in_
+- 2026-12-04 · [BRE Summit & Expo 2026 Reinforces India’s Position as a Major Global Force in Renewable Energy: Union New & Renewable E…](https://news.google.com/rss/articles/CBMicEFVX3lxTE9LWklEVVZzY2xCSG9HSjR0czhuYVVvWjRtNGtXY0p4elhvYjhKcUhjeWo5WnU4SkdDUDVmanFZVlA3cndiNVJyS2xZZEFLck82WWFFckNqNlRnZnNqakxKMjNXVUpXR0NSSkR1Y2tjbS0?oc=5) — _www.pib.gov.in_
+- 2026-12-04 · [Union Minister Dr. Virendra Kumar Leads Ek Ped Maa Ke Naam Tree Plantation Drive At Babu Jagjivan Ram National Foundati…](https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVHhSYW4tZHFfbExsUXJRX0tpLWFDTDE5RDFrTnlRRXZUTUVuS3lrbDJBQ0ZyTHdZWXQ2QWk4WDE1ZUE3a2FaQ2F1WUM3bk8xMXRVcDZFZjgtRUp3X3BuekxVQlNZOUxFbFZJcFEtS1E?oc=5) — _pib.gov.in_
 - 2026-12-04 · [Rajya Sabha to Resume Debate on Delimitation Bills, Voting Scheduled Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUk3T25STGU4U3k0UVFndFZQdnYwdERfZ2xpdmpNdFI2b3kwSG1mTXdyUkIwRlhrNnNkWm5oYWJKcThVYXpxcTgyTExzOWRnYkhkeVZydWZabG1pSlJVSGVDMnUwNVVKZC12aGxtQ29BU24yMjhWNVIxMl94XzBJN3ZkNzNOQ2N0RU9wTE1uNW1wRlJBa1FFZWlvMmdrTkh3?oc=5) — _DD News_
 - 2026-12-04 · [EXPLAINER: What is a ‘super El Niño’ and how will it affect the weather?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkpEd0x1ZFZ6R05NQVJtcnBYZTJRLW91bTZTUUJTVXl6VEM0NTA5Z09uQm9lWTNCYUJIVjRKNkRVT0hFUHBBbzhOcVdKVzRRWlJpZVFMYWhmV0RrdlRlWWRTRHBRVEF3MzNFaVpfZERKV3JLcW5CVFBnVS1qT2luOExFTjN4X2lTdi1GWmJmYXhIcFYwcFdCM3N3?oc=5) — _DD News_
 
@@ -102,7 +102,7 @@
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
 - 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-03 · [From Financial Constraints to Academic Confidence](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGR29WUy1UT21rcUlnSWRTZW1KSlI1WWIyd0M0ZmdPVmxwbXpQYWtTT1R6THpneGwzR1RkeE95SVFPZGVoQVhYcU91YlNGcDJkTVpacFFPVVhBcE1aYk9PYXN5dw?oc=5) — _pib.gov.in_
+- 2026-12-03 · [From Financial Constraints to an MBA at IIM Raipur: PM-YASASVI Scholarship Supports Aitipamula Ooha’s Academic Aspirati…](https://news.google.com/rss/articles/CBMia0FVX3lxTFBJa2JCa21JeTdmWlpLeW1nVVBBSkljUmZyakY1anVpQld0VWN4aTBhZFgzN0hmRzlnMlBiNURLanJyNXdKQlFGdmZkaGF1cUkta2ZQOEZSR0xaWGlYLUlMVDU2Sk1ZMmVNRkRn?oc=5) — _pib.gov.in_
 - 2026-12-04 · [Rajya Sabha to Resume Debate on Delimitation Bills, Voting Scheduled Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUk3T25STGU4U3k0UVFndFZQdnYwdERfZ2xpdmpNdFI2b3kwSG1mTXdyUkIwRlhrNnNkWm5oYWJKcThVYXpxcTgyTExzOWRnYkhkeVZydWZabG1pSlJVSGVDMnUwNVVKZC12aGxtQ29BU24yMjhWNVIxMl94XzBJN3ZkNzNOQ2N0RU9wTE1uNW1wRlJBa1FFZWlvMmdrTkh3?oc=5) — _DD News_
 - 2026-12-04 · [National Inclusive Theatre Festival 2026 celebrates creativity and diversity through theatre](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXdBczN4SUhoXzFtbDJteTVXRW0tbnllRFNIMUlzVlRxUE1rQV9EcTlUZktnNHZhLWhXV2tibGRxY2staExTbEtMRzJTVTFiem81OGdvaG9jWmNvQXVPM2dSak1zc1dUejRINXFtNGlMSnBvT0s0TEQyVXg5djE4SXRXY1UxRlZPVDlFSFlZYnFDMGVYSF9zVWVMbXBHdlVpbjJCYjBuTEMxeW0xYVRuWnNyNUIxVjlYV0E?oc=5) — _DD News_
 
@@ -113,9 +113,9 @@
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
 - 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-03 · [Ministry of Tourism Holds First Stakeholders’ Committee Meeting for WTTC Global Summit 2027](https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTjNLS0ZPblhsSE5XLVdrQ0pGQk1fSU5aMnVqZG1rUkJSVGdBbFFDRU55TGZINXZQTmhoTmQwVThLTzE3aEltUndBVHZNRTdiaFFzSjZJdUR0V3RfMFlWYVVoeDdGNHk0djhhdDdfRlBhRS1TTmw4SmM3YnhDZw?oc=5) — _pib.gov.in_
+- 2026-12-03 · [Ministry of Tourism Holds First Stakeholders’ Committee Meeting for WTTC Global Summit 2027](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3Qlp2YmMzT0lWazRlNXRQMVhhNDNESWhXc29xdXM1OXR3RWlXSFhIY1RYaWU5b1RoQWtUTk1WTEM1N2p6U3dVYjVHTC1kcHhlVm5JTmJZLTA2YUdVWFNNWGRwN1I2enJlYk05WWt6SXU5cEwwakVnbWJZQzg?oc=5) — _www.pib.gov.in_
+- 2026-12-04 · [Rajya Sabha to Resume Debate on Delimitation Bills, Voting Scheduled Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUk3T25STGU4U3k0UVFndFZQdnYwdERfZ2xpdmpNdFI2b3kwSG1mTXdyUkIwRlhrNnNkWm5oYWJKcThVYXpxcTgyTExzOWRnYkhkeVZydWZabG1pSlJVSGVDMnUwNVVKZC12aGxtQ29BU24yMjhWNVIxMl94XzBJN3ZkNzNOQ2N0RU9wTE1uNW1wRlJBa1FFZWlvMmdrTkh3?oc=5) — _DD News_
 - 2026-12-04 · [National Inclusive Theatre Festival 2026 celebrates creativity and diversity through theatre](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXdBczN4SUhoXzFtbDJteTVXRW0tbnllRFNIMUlzVlRxUE1rQV9EcTlUZktnNHZhLWhXV2tibGRxY2staExTbEtMRzJTVTFiem81OGdvaG9jWmNvQXVPM2dSak1zc1dUejRINXFtNGlMSnBvT0s0TEQyVXg5djE4SXRXY1UxRlZPVDlFSFlZYnFDMGVYSF9zVWVMbXBHdlVpbjJCYjBuTEMxeW0xYVRuWnNyNUIxVjlYV0E?oc=5) — _DD News_
-- 2026-12-04 · [India Biennale kicks off tomorrow, PM to formally inaugurate mega show on Dec 7](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE5FYzRScFpYUVZOTDg0YWZtRDB1d3hYSWt0eFk2bjhlV0F4b0ZWYTVnYVgyN1pxUklyNFg0MFpibmpPcF9ZV2UtaEJpNnpKNDlMMkcxck5qVmo3UWlZaXVsOVVwOE9uWG9WVm5hRjZpWXlGTzdWei1IMnBaenRuamt2VGtQR1hCaHdlV0RIMjZJdExWUFVfYS1xNGhNLUlqa1lreDZTUQ?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -124,9 +124,9 @@
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
 - 2026-12-03 · [Visiting US Delegation Holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE9WYzMxandDcU9Oa3FRVThEcWhla0lxbjZKMmlyWS1Fb2U0Ym1aOHRrS0cwazlRbjNENVZwYnF5Ung0clAtd2F1V0xpNWdfbUZHSE5RcU5FNkxVQ0hRdlRrUEJoT2xnZ2dDWTNF?oc=5) — _pib.gov.in_
-- 2026-12-03 · [India to Host ICAR- CGIAR Science and Partnership Week 2027 in New Delhi from April 12–17; Over 5,000 Delegates Expecte…](https://news.google.com/rss/articles/CBMicEFVX3lxTE1hVUM0YmM1RHZ2Zk5wOHhVX1ZpcWlyMlBMaDd4RUVxT2o5cmxUc3hOLUhHUC1ia3VBYkl0bGVIVWNrek1kZ0o1cElQcFFBVDYzUGozMTJOQVBpVURQLXYwcGd0WF9MUzNCMjlTOWhCYm4?oc=5) — _www.pib.gov.in_
-- 2026-12-04 · [Angolan FM arrives in Delhi to co-chair 2nd India-Angola Joint Commission Meeting with EAM Jaishankar](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWlJYQ0ZRXzFwQ2ZPTTU0SGpPRThmNXM3d3o0c0J0OGdCbjhnWGxkZ1VNZXBRcW9xU3ZOSk92LVZpcVVZZVR5NVR0S2ZfQVU0QmNmb2diTVdFNUNNYTVkQWZpeG1fbkhQZjA2M3dOUmJfV3NtcnlaTVNGX3NRYzFYT2FWb1IwMEtDY296U2h0cExTMzh0a3UwN1E1ZDFDUGZacnNwZTUyVkpIbUE4R1RHdEVBai03ZjV4RUUzWnFaYXNsRk9MRnc?oc=5) — _DD News_
-- 2026-12-03 · [UP CM announces sugarcane price hike, early variety to fetch Rs 450 per quintal](https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0ZOQXVPbUI5QjhYSXJYRWh5bUtWSWlwNzJySDUzVFpWdVNxMFdlcFhscG9YcVM3OHBKNXJaR2xoWDlLUU5USVhDS3hEQVZfMS1kdG1YcXhmeHlXWWJ4MS1ZMFBaeWJtS3U5OHU1RHJGRTIxSFE2bjdXbklZUU83cTA1VEtjbFhjNU9yeklYTjV6M2NuYl80dGgwc1FIZ2hId3VsUHYybw?oc=5) — _DD News_
+- 2026-12-03 · [ICAR-IIHR Celebrates National Agricultural Education Day 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbUxQdW5QbWk5dzlGWkkwUG4yQnpiV0FxYW83b1U5Sk5MSzBlLUFCUG9IQXRDM2ptZXFwcmh4WTNJV3VoMGp4TzEwNmFCaW5kQkxPckJhY1N5WmRnYmFxbnNtRjBxeXo0?oc=5) — _www.pib.gov.in_
+- 2026-12-04 · [India’s foodgrain production reached 378 million tonnes in 2025-26: Agriculture Minister Shivraj Singh Chouhan](https://news.google.com/rss/articles/CBMizwFBVV95cUxOR0ZDQWhOMUlxZkg3NU9nNWl2UzgwTUVXU3AxVVRsSmc0bW1Edm14MEtHSzFzSTJQRFhRaVptVmt0NGp0VkFfZDJ2Nlg4SFpRSGliVHktMUF3Wk92aVFRUllsQmxFcDdKT0NGTVdYZVYtQVFhV3EycTZqQjV0dU5ITnIzN0V4UHpaVi00ZjNXZ3ZYLWxURk5hRWgySkEwUEd6M2pEX2xRem9DUWgyU2Yxcmwxby1rOFJTQ3NYV3ViM21TTlRTVFFnYUJQeGlfZXM?oc=5) — _News On AIR_
+- 2026-12-04 · [PM Modi to release 22nd instalment of PM Kisan scheme from Guwahati tomorrow](https://news.google.com/rss/articles/CBMingFBVV95cUxNUlpuUHd4bVhQS25Jazl0bVl6SmIwNUhWZ3JwWkJkUEU2eHNDZUN3MnVuMDVRZ2ZncmQtX2tWUFg0M1RUX1puZFNvUVl6Y3lzUkFkRzRyRlpGRUtSaERVYVFoTzNOUWhsWmwxdV92d2ltMU5oaS03NDhORmRCZU0zWklqZzR5ZlI0eVZMbTRHMXY5SEFmd0ZvcF9yaGxIQQ?oc=5) — _News On AIR_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
