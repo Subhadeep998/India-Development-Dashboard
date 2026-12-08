@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-07%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-08%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 07 Dec 2026, 16:57 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 08 Dec 2026, 12:41 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-07 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _pib.gov.in_
-- 2026-12-06 · [Prime Minister shares ‘2026 Wrapped’ highlighting key national milestones across sectors; underscores ‘India First’ as …](https://news.google.com/rss/articles/CBMifkFVX3lxTE1JUE5jeklhVG5GMTNzWldtTmhXS2I5d0tVMGFCV3QtQjRSMGVBVXE4YzZZRktieEpKUE1NQlFYc1lOZlFlcUJDUWt0djFnamNLR0Jla0RqR3JLd1NZaUhJR0VYTXFZRWZObXk3SVZrb1pZWUtUQlQyLVQyNV9VUQ?oc=5) — _pib.gov.in_
-- 2026-12-07 · [Pawan Kalyan Calls PM Modi ‘Yuga Purush’, Says His Life Is Dedicated to Service of Bharat](https://news.google.com/rss/articles/CBMisgFBVV95cUxONTE0X2pfVFBwb3YxZFNRd1FWaTM0aHZBOUdETk9mdk1VdVZFdzhDUkpxNUc0eTVPS3NUZHhBYzJpM3d0UEVuMkRYU0R2cWp1alEyeUk1a1ZnZG5tN3BKY1duRXpOTDZPM3l5aXd6UDJNVEoxbV9sTEw4R1JIay01cjg1RlF6VmFqaXQyZ2diUXMzRlZyU0pwTWdMYlRNcDVqbEM1V3R2MnMzUHR3Nlp2WUJR?oc=5) — _DD News_
-- 2026-12-07 · [Shivraj Singh Chouhan to Launch First Batch of 1,000 Soil Health Entrepreneurs in MP Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0N6MUM5dU44eUl3cVhSS1VaQ1lGRldxbEFldTJBVHctalY0OVRpR0VXNUFuR0lFX3NWVjVmY3dEdU4xY1pIRG5TR1JpSjl2MXBMSlBzQ21hUkVxQ3BIbVpOai1vSTV3aFdFVmFrTUpKelA0LW9IaVNhc3ZnVjgya1Z1cGcwZ1FVVDZWdHN2NEFPTEJrV3NoOHF2Qng2T0lRanFONFFYbHRNLVVGN2pRRnJXTnp1Zw?oc=5) — _DD News_
+- 2026-12-08 · [Empowering Governance through Digital Infrastructure](https://news.google.com/rss/articles/CBMidkFVX3lxTE1xRkxXa2VldjN4bFRCZUpfbGYwcWpDTWdlZ2l4RVlIVzdkQ3ZTNXdEZzNBM0tZY1dvTjgyOGZ3S0Q2RGUzN3pqTlFlVElORV9jZnJkWjZJMEhvcWFiNDJXd3pWdUcyeVZ2WDNFRVA1Sy1qQUF6bUE?oc=5) — _www.pib.gov.in_
+- 2026-12-08 · [India’s Progress towards Poverty Reduction and Inclusive Growth](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkF4QmhsSzhKaFlOYjk1XzJQU1VDVk5oQlA1X1Nwcms3T013M2c5Q0xUWjBKanVkN2ktOGhodUNOTDFDOGxRRzRPM2k4M3pKWDQwYUlsV1hfNGVpMXpHQ29WckNYMzJyMkFKZlJ3bG92b0dGTmFKUlR5UDBKTnNvdDl4b3p5YXc?oc=5) — _www.pib.gov.in_
+- 2026-12-08 · [Education Ministry launches ‘Exam Prep Karo’ portal offering free preparation resources for entrance and recruitment ex…](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNm9LdVRucHZ5TlJxTFFKa0dDSlo0bTk5YXdfRnNrWmpuTEJFd1dzTS1qMTZfN1I0N1o3MXFvWDlfTTk1MnEwcnRKZHZzMmd5ZlpDZG16YW5UM09ic09BUjV1b0V4SGhoejF3aG1rSk40V3VsZm9GTWpRT1J0T1FVSjdjMVR3OElDV1ZUczFpRXpCWV9HYU85SjVzTmhFOWR1OVJkdUNzLU5uX3J6MlVKeERzTUczay1UYWtubUJfcnlNZXZzZVNoR2RvVGhoNDB4d2pDVHhyclZ0b1hPZFp3?oc=5) — _DD News_
+- 2026-12-08 · [MP Government to Present Second Supplementary Budget for FY 2026-27, Four Amendment Bills in Assembly](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0xzVTVDZmVLV1RKOFVXWlhTdzFacGdjSHRla2ViU0NxeW9UeXZlM1hoNTBKckpxdWFCbnI3cnhLYTMxYXEwaWZ4NkRqaVNaVWtUWkN4Qjl0V0ZrYkZWZkZFNldQaks3TnVuRlVzc3o3NTJ4TGdJekh3T1M5VzBGaVJXV3lnNURLd1JhbTFYNWxSVWYtVTVRLUhaUDBRb1l4OEY5T3Yxb1ZweVZIZDZCTzNsdDVYQ09LY21EelZMLWZ2VzRG?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-07 · [Raksha Mantri inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad to promote indigenous innovation an…](https://news.google.com/rss/articles/CBMia0FVX3lxTE9fNzFMRDNxN1Q5dW44RGZRQUNwWl9jdHcxZks5bGJzN2kweWNOajNzTDNnejNYbzFZeFZBVDFZOUhmNGFkTkNxY3FHa3M3ZWJTUDgza1R3YVlGR0R3dmVTOUd0Nms3WXFYTllN?oc=5) — _www.pib.gov.in_
-- 2026-12-07 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _pib.gov.in_
-- 2026-12-07 · [PM Modi Invokes Gandhi’s 1930 Message of Swadeshi, Says Industry Still Affected by Bitter Experience with Previous Gove…](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ2JhMHpzMm15UTZjUlh5RkVwTTZETkVkRGxRMDhwYmJVMVFCOC0ya3B6LVcydFVKZkpkcmFIbl9HV1hsTDdpLXZOeGQxSDVmaUd4WGlWTXBkZUJCU05pS2lFS0R6SkFqTC1WNG43Q2J6Xy10cHczR2locTRWcWtNdE1vaFc3ZGJOcDB2U1haUEpWMlhCSnI3ckhfODJ5ODdNZ3d4NFlWZ0lBaHVXNXh3THpfWFI3a0YyRF9PZXNEdGFVbTJ6aWtJOGtYTExrRm9SR3BTTVFzWk1DVFNFV1NWSU9YQlo?oc=5) — _DD News_
-- 2026-12-07 · [Giriraj Singh visits Bharat Tex 2027 pavilion at India ITME 2026, calls for global investment in textile technology](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeUozaXFPUFl3RmpZdnVNWDdIcjVBcENyV3BQam9tTzA4WklxNGRNWGh3QmRjUERCbDBIRWx0aXRjYzhyN2pyMlVXMGExbFVNSDBHTmRvRzFNMVJfeE9uRW9kR1JlbzI4czVxWVdlSDE1ek9HMDZZZjVRYlBZdWFkMHkxdVZ5UWNBWm1PUTAzTm9PR0xJcHVUaVpTeDZKZUxuaUlDclhtS18xcl9SbG1TVWR0LW5taGZYSUlUQWJJT29zOUFsUE5sSUt1RUZSZExuSjlFdExoZw?oc=5) — _DD News_
+- 2026-12-08 · [TDB-DST signs agreement with ThinkMetal for ₹6.7 crore RDI support to advance next-generation metal 3D printing technol…](https://news.google.com/rss/articles/CBMia0FVX3lxTE94VHYxd1k4dU0tOVBWTlV4SzYyUkRVSkRmUjdLTlpLZmJFTE5rdkdBMHJkd2ZIM0FnYjk0VENkVTZpaEJlVVd1ay1jUjNVYWhCUnl3ajJXUFg5RkJfM1dFamtCTkNPMmNTZXRz?oc=5) — _www.pib.gov.in_
+- 2026-12-07 · [Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore R…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xZXJRUU5sRWZOckNfWUcxMk5EcG12MEp1TnZiVHlJM01MemMwZGxwSjNPeHJLZVdfUlozZnVRalVxWXVHQ0tMRHU3VTZqQmw0ZWpqZ3RKN3V0QmE4MHVGdlFJcmFOZHpP?oc=5) — _www.pib.gov.in_
+- 2026-12-08 · [Bharat Mobility Global Expo 2027 set to become world’s second-largest mobility exhibition: Piyush Goyal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPREVCLXVfSmw4NldGU1ZMdkZTM2Q1VHhTTUhnM1hDNU1zRjFXSHhxSXpld2hjN1FTUzJmVHJ1RVF4NzRNVjZ3ZXVka3JKaUxRY1NCTFN5RDJ2WEI2ZVMyVFVndC00QkRhNWEwb0x2M2JCRERjcjloVlF6VWtDbC1YLVMxSHpWanZsbjVmZ1F0RFpCUkdwNFNLR1RLMzIzdEg2REczc20xZTVyQV83MWdieHZtbDVuYU1ZMTItTVBHQ2xiRXVkVGc?oc=5) — _DD News_
+- 2026-12-08 · [Indo American Chamber of Commerce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBOOU4yWDBqR01MT2NDdW0xQUVFTU5KYzh0WWdDRV9qOUJwRDg2V2JYekl6TDd2UWh4WHJRNFM3TEN3bDFxSENDTFZWVXN6Z2Y5NldHVFpnY0NPOUtMOF9oWDYwYkhfM0ZNSEkxbjFwakw?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-07 · [From Substance Dependence To Self-Reliance Karim Nagar Telangana’s Neel’s Journey Of Recovery](https://news.google.com/rss/articles/CBMicEFVX3lxTE9pX0hTZk1sb0RGQjZ0aklIODJNRDdZVUkwTGEtQmpQRmNsamZzMm5mV3E2YUFCM1kzUUl4dkxoaG9hRVhwb2pQOXh2M1dRWEV4YXM4TWNvYmRaYzVfb0RZanlkVk1UMTlxYVYzcE9COWo?oc=5) — _pib.gov.in_
-- 2026-12-07 · [Harnessing Biochar for Sustainable Development](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RMjlRSHlBTzFPOFJDYk9zMHRWeUMyTFplaUF2LWJVcVNtNEtydVpsSW81TjlBUWFCenBYcmpMUDAxSmdQUUFaQ0dreGxHcEYwazhCZ0tDWkRvbENySWZoUWlDMl9CczdUbGpoRnc1MzFUTmJPM1NlV0QwaWY?oc=5) — _pib.gov.in_
-- 2026-12-07 · [Shivraj Singh Chouhan to Launch First Batch of 1,000 Soil Health Entrepreneurs in MP Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0N6MUM5dU44eUl3cVhSS1VaQ1lGRldxbEFldTJBVHctalY0OVRpR0VXNUFuR0lFX3NWVjVmY3dEdU4xY1pIRG5TR1JpSjl2MXBMSlBzQ21hUkVxQ3BIbVpOai1vSTV3aFdFVmFrTUpKelA0LW9IaVNhc3ZnVjgya1Z1cGcwZ1FVVDZWdHN2NEFPTEJrV3NoOHF2Qng2T0lRanFONFFYbHRNLVVGN2pRRnJXTnp1Zw?oc=5) — _DD News_
-- 2026-12-07 · [Pawan Kalyan Calls PM Modi ‘Yuga Purush’, Says His Life Is Dedicated to Service of Bharat](https://news.google.com/rss/articles/CBMisgFBVV95cUxONTE0X2pfVFBwb3YxZFNRd1FWaTM0aHZBOUdETk9mdk1VdVZFdzhDUkpxNUc0eTVPS3NUZHhBYzJpM3d0UEVuMkRYU0R2cWp1alEyeUk1a1ZnZG5tN3BKY1duRXpOTDZPM3l5aXd6UDJNVEoxbV9sTEw4R1JIay01cjg1RlF6VmFqaXQyZ2diUXMzRlZyU0pwTWdMYlRNcDVqbEM1V3R2MnMzUHR3Nlp2WUJR?oc=5) — _DD News_
+- 2026-12-07 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlJkTmVIQTRQaUFGUDVtWU5uR2NCN0hOR2VmYXV3NkY2NkhIT05ZVkwzYVRCLXp5eUtCRVZjQW1vV1F6MVpWSF9jSzRkM211LXJHVlF5S25tSUhKdVhUM3lJamhERVJfUml0NGNjMkZsQVowclhrWUFfbE8xLUVrSFRwbDZ1TUQ2T2c?oc=5) — _pib.gov.in_
+- 2026-12-07 · [Union Environment Minister honours India’s Environmental Champions at 4th Eco Warrior Awards 2026, calls Conservation a…](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Qk1QYVF2YmQ4YWliUl82cWNuX3RzbnlEVE1YSVdaM2dfa3p3eFA1anRhVTB6T2o4eVhsbnRaT1Z4TDFLV2NKZ2NlZUd1WEc2VDdMdFBibjdJMk95MXNaa2REZkRnbzBMTURBbGo3OE8yS1B2cjNRNTJR?oc=5) — _www.pib.gov.in_
+- 2026-12-08 · [Education Ministry launches ‘Exam Prep Karo’ portal offering free preparation resources for entrance and recruitment ex…](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNm9LdVRucHZ5TlJxTFFKa0dDSlo0bTk5YXdfRnNrWmpuTEJFd1dzTS1qMTZfN1I0N1o3MXFvWDlfTTk1MnEwcnRKZHZzMmd5ZlpDZG16YW5UM09ic09BUjV1b0V4SGhoejF3aG1rSk40V3VsZm9GTWpRT1J0T1FVSjdjMVR3OElDV1ZUczFpRXpCWV9HYU85SjVzTmhFOWR1OVJkdUNzLU5uX3J6MlVKeERzTUczay1UYWtubUJfcnlNZXZzZVNoR2RvVGhoNDB4d2pDVHhyclZ0b1hPZFp3?oc=5) — _DD News_
+- 2026-12-08 · [Hornbill eSports Festival opens in Dimapur; MoS Raksha Khadse highlights career prospects \| Akashvani News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTm1tcV9XVTFMT0U0THpTZEtzSTRPR0llY3dZMmt3cXpsV0plX1hxVU5RMEYyNVVuU2k5enFQM0M4cVM2MU1rY0F6aklGYmF4SHBydU0wR0FrYTJEcDhDWlotNWNOSEM0b2QtY3VqZktpZjhzQy1USzc0c1JDVzBBUlJydUl1OGowdVFabWEwcS1oQmx1bkl2dzY0Njd4QllocDVDLW5DMFphRF9UcEZtLXE2R0g?oc=5) — _News On AIR_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-06 · [Day 9 of Kashi Tamil Sangamam 5.0: Batch 4 delegates comprising farmers and agriculture students visit spiritual sites …](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11U1FDSlRkR3hydVp1RTRnc01oRGs4Zldpbk9odHNGVmRTV0otYURoRktWaXhmOWU5UXdUVVBZZDlKdXVEaXNuNm1JOW9jUmV3UFY0T094T2RkY3pWcTk0TGZ3RXpuVU01?oc=5) — _www.pib.gov.in_
-- 2026-12-06 · [Vice-President Shri C. P. Radhakrishnan Addresses Platinum Jubilee Celebrations of Gordhandas Seksaria College of Yoga …](https://news.google.com/rss/articles/CBMicEFVX3lxTE1XSFBwLXlBNGsyX1V1SVVsNWNpN1FFQnZ4NC1ZTUZKdWYzbVBPZE5oREUxWFU3bXFYc0IwTUxvdFlJelRwLXBISENwcnJvaFJXMUFBaEEtUWpZd0Ytb1lqbmFOZDc1bXhMM3pKTmFCOEU?oc=5) — _www.pib.gov.in_
-- 2026-12-07 · [India enters High Human Development Category for the first time: Understanding the UNDP report and its significance](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdDdtYlRSRGhIVzlTTmJ3RGtzMTUwYkJ2YVBQNWUxWm9wbmFObEFhZC15OUpDYTNnWVAzd1JLakx4TmVTTW01RTJzSllPTEhDRTRLSE5iN05wYUxONS1BNUJBQVVNZEd3S0tFTzJwMUtBd1FPb1FnajBLVE9zSDRPbkd1UUF4UlFDakF6QVdOLWYxY1hWaUtZSnBiMUw4aWYzdEJVYUtraVlBckxMTTNyVEgxWlQ4SlVZUzFoWlNaSngyZUljR2pyejlKUWZmNlUwRnBDdm9aRQ?oc=5) — _DD News_
-- 2026-12-07 · [Shivraj Singh Chouhan to Launch First Batch of 1,000 Soil Health Entrepreneurs in MP Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0N6MUM5dU44eUl3cVhSS1VaQ1lGRldxbEFldTJBVHctalY0OVRpR0VXNUFuR0lFX3NWVjVmY3dEdU4xY1pIRG5TR1JpSjl2MXBMSlBzQ21hUkVxQ3BIbVpOai1vSTV3aFdFVmFrTUpKelA0LW9IaVNhc3ZnVjgya1Z1cGcwZ1FVVDZWdHN2NEFPTEJrV3NoOHF2Qng2T0lRanFONFFYbHRNLVVGN2pRRnJXTnp1Zw?oc=5) — _DD News_
+- 2026-12-07 · [Day 10 of Kashi Tamil Sangamam 5.0: Over 200 students across Uttar Pradesh participate in educational and creative acti…](https://news.google.com/rss/articles/CBMiekFVX3lxTE5XXzBlVVFvbmxDSlF4bnVaaFpfVTdqc1B3MG43LTR1WDZMRWduZ0QteFBDRWdsVzFhc2dhRnVvRk5uQVU2UDlBQjd0UTVEbVF1RmtUT0wxUVJMcGx6eUY3ckFRR2c2U2kzcGNBS0I3NTNILWZzZkNybTd3?oc=5) — _www.pib.gov.in_
+- 2026-12-07 · [MoSJE Expands Access to Higher Education through Comprehensive Scholarship Schemes](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwMkMzNXd1UmxGYm9Qcm9zanRoUzB3R21hTUZ2MXFzb1JnelRSaUVXOUpLSEpiLU90TmN2cHJ2VnY4djdJWUdkTkhxRGtjUllVbzcyOGd4ZGNCYlhzT3RKbkZwekZSUmFzNWp4NG81aGF6TXdOLXhPSlVxaWI?oc=5) — _pib.gov.in_
+- 2026-12-08 · [Education Ministry launches ‘Exam Prep Karo’ portal offering free preparation resources for entrance and recruitment ex…](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNm9LdVRucHZ5TlJxTFFKa0dDSlo0bTk5YXdfRnNrWmpuTEJFd1dzTS1qMTZfN1I0N1o3MXFvWDlfTTk1MnEwcnRKZHZzMmd5ZlpDZG16YW5UM09ic09BUjV1b0V4SGhoejF3aG1rSk40V3VsZm9GTWpRT1J0T1FVSjdjMVR3OElDV1ZUczFpRXpCWV9HYU85SjVzTmhFOWR1OVJkdUNzLU5uX3J6MlVKeERzTUczay1UYWtubUJfcnlNZXZzZVNoR2RvVGhoNDB4d2pDVHhyclZ0b1hPZFp3?oc=5) — _DD News_
+- 2026-12-08 · [Kashi Tamil Sangaman 5.0: NBT engages over 200 students in literary activities](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVm0zRWV6OVY4aFhNS1JZUVZqZ3kyYzJhSDBFcXJPQVdyOFUwLWRGQXNrRDVEOUlIY2RubUJ6QlNfczhVOUc1QnoxbjVHdFlUajc5TGFOR2dMTWl3OXdJY3RsV3Uzb2lwanNhcjZfTDNpUVlHRkxsdVpjNkJrY2pzaUk2LVRNZ3ljQW5DZGZXUmhTdnI3dE1jZnAyRVF3Mk1SRDhSWGdR?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-07 · [National Handicrafts Awards: Recognising excellence and celebrating India’s rich Craft Heritage](https://news.google.com/rss/articles/CBMifEFVX3lxTE9QN2NXQ3FxMzZXS3pMMElmbURaY1gwcjBTVlNmLUs4bE44aER4aUlJVmE1dC1mQW51bXI1d2lPdTVKSHpNb2FUNXhIaUlGWm9VTkxLbWZHT1RuTXQtb2ZUOUVSMmNKWGM0YzFLanFQRjA3WkV1UTEwbGREZnA?oc=5) — _pib.gov.in_
-- 2026-12-06 · [PM to inaugurate The India Biennale’26 on 7th December](https://news.google.com/rss/articles/CBMiaEFVX3lxTE52dDUwS3JPeEYwWkZfNmZxUHNVdWx4Q3BIbEpxZ253YkR3R3p5dXd4VTA4MW1MZzl0cWpkRFhWeHppNjZIYVVDMUpvUk1oSTItUnhUd2lLWi1HaEtFMWRJVVg1eXVFdFkw?oc=5) — _www.pib.gov.in_
-- 2026-12-07 · [‘Bill Has Changed, Not DMK’: Kanimozhi Calls Party’s Support for Delimitation Bill a ‘Win for Tamil Nadu’](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNUVyd2hIalFET1JoVXFtNHJ6SWloSWZENkxxOTNWbW9HUTI2eEY0Q0Y1NDIybnc2QmVMU2RsbVRQZDJCQmh2b0lFNUJVVzFLWm5sSGk5ZEZFZVdWUm92SS1Xd3dpa3cwWHFnREdrbGdXX3Zxcjd3Rkh5VWVUc3M4X09NcGRvRXFqM0RMM1N4bGc0UnpUS05ZMHBqaGZocldhQklUTlBPVk5KTjJnc29kckFOY2d4OWZaclY0Z1F2SjdUUQ?oc=5) — _DD News_
-- 2026-12-07 · [PM Modi assures permanent solution to Thirupparankundram Deepam issue, reaffirms commitment to Tamil Nadu’s heritage \|…](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0dST3ltazA3MXE4REdXRmQ0dlk2WWtmc09xT25saUI3c3J1eGJnM1luRjNFXzhHelVlRWN2VDZiSkg3OEJmZnptMWdvbHpCSXcyaHZORDYzaU5nNDFqSkN0cjN5NnJMUGJ1YXJjLUZiSlRfZXYxbm0tcUY3SUFWWC00dnNra2RZTEJWcXJuaFRxb1BjLVlacG81N1hZVzJueG1Dc1kzMDZRUmpaX3NhQ2JPSm5DZkZnaE9lZW9zaFhxb1pkb1VpekVCZWVUZEhtM25sTWtZMA?oc=5) — _DD News_
+- 2026-12-07 · [IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KdU91U0RLZk9JRG5wVVNYbzh0bkx0OGxkeUVYaEV1V195MkpabEtJWE4xclhJeGJLZkFrLVUybDNuUFA1dnl3bHdhNkJfYUZrQTFrMjVSNk9xTFZab1NNTHlULWozTEZ6?oc=5) — _www.pib.gov.in_
+- 2026-12-07 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlhta3U5eWs3Q2lIZzlkUUVIeGxYcC1UT0RnV0ZTWnVnOGhBcDV3aThGbEE1VkszWC1sRWxXUHd5cDhkNVBNel9Wa1labDVxak5wZmlZdHdCZEV5bWc1a0ZvUTExQ1FVLURTallzVTNuM3lQdnltQkJzcGJLVjMxaE1SNnA4bEJNclhzTQ?oc=5) — _pib.gov.in_
+- 2026-12-08 · [Kashi and Kanchipuram connect through craft, culture and ethical enterprise at BHU](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNm9mTjlRZTktdVRPbHdpTlZJdU5IZjBqZVlkRzQzNFFidlBpSkZKNXNpZGlLZzRERzl2MEdsemVQODIxN0xkU0NsZGw1elBpZnhFNUdmMlJuZHlac1hITUd5VU1HeVlsODBJS2ZiTDdzQjJTc01VY0tpVUNmVUR3bHZWN3hBV0hqOXEwdTd1eUhVZXdqM3A1ZUFkV0xCOXR1VjlSNURkSnhVcVE?oc=5) — _DD News_
+- 2026-12-08 · [India to help conserve ancient Prambanan Temple in Indonesia, PM Modi to launch project with President Prabowo Subianto](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRGY4OHBVT05ib0p0N1d2ZzBVUDlfUTRMN1ItdFJYYjdGR1ZKMGxzaFFoSm13ZVF6WEx6UzRDT21mTlJNdVB3ZEktcG4taWJ1VEcxb3FPUDFJZlZYWGI5MWtfSmhLVXJJN0RTT1lwR1Zfdy0wTnZJeE5rNXdoR3Q5Y19TNVJWZmYtV2NISFBXWEloZ1dVRjQ2Q3A5aTF1QzdKMVo2ZjI5WGwxR0twSlQweWVkblZ6VUpyeVcwRGdJZHZYZU1aTGNYUGpfeklLek91U3I2dzNVS1k4RjZW?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-06 · [APEDA Facilitates First-Ever Export of Organic Certified Chamomile Dried Flowers from Chhattisgarh to Germany](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwZVE1VDI2TEdMV1NaLXhJMGZ0MEdFc0dKNXFfYmU2b2dXMmswY3M0OE9MSlk5SlNCc2h0SGNXLUg3b0Iya1R5SjRiMUl5WXphdnhCMkVWNndDbFJISGtpUllITHpYR2l4?oc=5) — _www.pib.gov.in_
-- 2026-12-06 · [India to Host ICAR- CGIAR Science and Partnership Week 2027 in New Delhi from April 12–17; Over 5,000 Delegates Expecte…](https://news.google.com/rss/articles/CBMicEFVX3lxTE1hVUM0YmM1RHZ2Zk5wOHhVX1ZpcWlyMlBMaDd4RUVxT2o5cmxUc3hOLUhHUC1ia3VBYkl0bGVIVWNrek1kZ0o1cElQcFFBVDYzUGozMTJOQVBpVURQLXYwcGd0WF9MUzNCMjlTOWhCYm4?oc=5) — _www.pib.gov.in_
-- 2026-12-07 · [Shivraj Singh Chouhan to Launch First Batch of 1,000 Soil Health Entrepreneurs in MP Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0N6MUM5dU44eUl3cVhSS1VaQ1lGRldxbEFldTJBVHctalY0OVRpR0VXNUFuR0lFX3NWVjVmY3dEdU4xY1pIRG5TR1JpSjl2MXBMSlBzQ21hUkVxQ3BIbVpOai1vSTV3aFdFVmFrTUpKelA0LW9IaVNhc3ZnVjgya1Z1cGcwZ1FVVDZWdHN2NEFPTEJrV3NoOHF2Qng2T0lRanFONFFYbHRNLVVGN2pRRnJXTnp1Zw?oc=5) — _DD News_
-- 2026-12-07 · [Dr Ambedkar Foundation to commemorate 71st Mahaparinirvan Diwas on December 6](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVndNSFNXX2VQUHlZcVVPS3N1ZThDOFF5R3I0amxMa3ZHcHpxLU83RWZKU0FxU0FUUXlLS3pyeTMyV3BUUkxDRE1MdzJuT1g1MktyY0htNzQ3aGR4V1J6U05LMS1uR1RFWEJsS3pQZC0tRzhkOHkySFdteWxZYm5jRTZRSVpqRmRRLUFZODMtV2RXMWhYUUdUODJ3RTFuVUF0NHZlc0NR?oc=5) — _DD News_
+- 2026-12-08 · [India’s Mission for Aatmanirbharta in Pulses](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNVpodF9NZzB6MnpMNThCNFMyRnhWb2Jnam5YbUJaRTVZdlF4TTZjMjZVNFgwR1lhZXpJc0E3SGEwSlJSUzFWcmdlREdLRFZ1Z00zT2J0RDRkU3dWVmNncFdJMDRDR0J1UmVqN0lLS3BRdG1haU54QXJsYWpqdkRTR2pWWVFsbkE?oc=5) — _pib.gov.in_
+- 2026-12-07 · [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlJkTmVIQTRQaUFGUDVtWU5uR2NCN0hOR2VmYXV3NkY2NkhIT05ZVkwzYVRCLXp5eUtCRVZjQW1vV1F6MVpWSF9jSzRkM211LXJHVlF5S25tSUhKdVhUM3lJamhERVJfUml0NGNjMkZsQVowclhrWUFfbE8xLUVrSFRwbDZ1TUQ2T2c?oc=5) — _pib.gov.in_
+- 2026-12-08 · [One Nation, One Ration Card: Strengthening Food Security Through Nationwide Portability](https://news.google.com/rss/articles/CBMivAFBVV95cUxONUlwd01ZVHJzRHNmU2VuVGxvSHlzOHV4T25FRHlVTFYydXhWNlVLREhtY2xPeGF4OUNMQUlxclE4Y05yVUtYbkNITWl2YjVueWl2NEFKeUFOLUZTSjQ1Qmg4ZDBKQmR3ekRjdGlmcERDYVpieFNxZmNjNm12UG9ybGZDTnB0V243eHlSTVRId0JTc19QRTJhZE5SNkNTdXh5WlV6NDZlNk91X0dwLW1hVmtaYnhxeDRYY2phVQ?oc=5) — _DD News_
+- 2026-12-08 · [Rashtriya Gramin Vikas Sammelan 2026 charts roadmap for Viksit Bharat, launches ‘SARAS Shakti’ collection to empower ru…](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUhRRndjYXJwLWJRLUFDOEhxSnBySWxrcWU3VU96cVhJOFNMRk1sZmVXdnBxQllNakdsbEtzMDNuRGlpTGRIblJGdEprdFFJMVJPZGFHZDJYbElCd2ZmeU1VNEdKaVJDVVgtcWgyX182c0FJS2tJM2cxbndvV0ZDTlN5cWtQQXlyc3pfR1htUV9LRTcxRTczS3pWbXZSSWVLV2tjQ0hOdkRzVEc2Umc3XzRIWDV6elhqSTZWcDFIZFNZMVJkVmZfdWhhb3YxaEdQSjVYb09vQzVPVFQxU1ZIS3E4azNBZw?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
