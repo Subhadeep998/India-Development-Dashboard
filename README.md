@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 10 Dec 2026, 15:21 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 10 Dec 2026, 22:16 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-10 · [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in New Delhi](https://news.google.com/rss/articles/CBMia0FVX3lxTE43SzlLRW9mYzZXei1NZHB2cDVEam5SN2RHTDRLbGNfVHpKSDZLWWFENHkzazMzenFuMmdzczVsTW0wNXhGZ1J5S09USlBiVnpPTHM3QVZ6N1h2U1p1OWQ1bm54YkdJcXllREZz?oc=5) — _www.pib.gov.in_
-- 2026-12-10 · [India’s Progress towards Poverty Reduction and Inclusive Growth](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkF4QmhsSzhKaFlOYjk1XzJQU1VDVk5oQlA1X1Nwcms3T013M2c5Q0xUWjBKanVkN2ktOGhodUNOTDFDOGxRRzRPM2k4M3pKWDQwYUlsV1hfNGVpMXpHQ29WckNYMzJyMkFKZlJ3bG92b0dGTmFKUlR5UDBKTnNvdDl4b3p5YXc?oc=5) — _www.pib.gov.in_
+- 2026-12-10 · [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in New Delhi](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51RDFJNldsREdxUENncnJaQ0ExT0ltVUdVcFJlU0Vnelc5QmQyVkZuZlRwSzF3R0VtM3ZGb2NkS05yVTBJWHBaR3A2UEpJRUlncjRLUEtWcXdXQXlMM2VUaVloaFRqYkUy?oc=5) — _www.pib.gov.in_
+- 2026-12-10 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _pib.gov.in_
+- 2026-12-10 · [PM Modi, Home Minister Amit Shah attend BJP poll strategy meeting for UP, Uttarakhand, Goa](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUC1nZjljeGprUGw4QnlfRWdJNXlfZzhXWl8yZE9GWVN4aE5LbDlaYmxhd2UyNllJUHo3SFBkTERTS2RlZmhNTWVWc0V0djl2aUdSdWRpR3hxU0JjSi1lX29ZOEM1MV94Mk5iUTZGdl84dVd6QlFpYll2VG1xRkVuTUJfSEp1UVJJUGoxN00yRzNyTl9SSGNYTDhpa0ItRlFVeVl0eE12dWlSMzVJNGM5bTBFbw?oc=5) — _DD News_
 - 2026-12-10 · [Tripura CM Manik Saha meets PM Modi, discusses state’s key development issues](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjRYTVptY1Jma05RSG4xLWRVQ0ROdWxMRDdoZkZOMExEcTljbzQ4bGZMYkVfQWpnaGtscFpOYmFQMEVIN2RVTmxQTWFObl85ckVCeDNpSm1IWFZ0UGRxTllPM0JsSUpiYmtKQk9rRGIwM2xHZVdtT3JFUG9fSnI0djhKZEczSDJSLUw4OURRU1hnbDhkRFpqOXhQX28zNW9NSlI0?oc=5) — _DD News_
-- 2026-12-10 · [Maryland Lt Governor Aruna Miller to visit India from Dec 13-18](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVc2NTlaLUF1dF9xTi1qLWJONm1aSE5KTWtVRjAyTk85Z3k2SFl2TVFabEt6UE4xV1hnUHJTNmxOQ0dDX2NTb0dual9XcERUVnByMngyR0hHQk5ndTZpYjRfOFZzWkNITjkwNUJyZ0VxQmZsbUVKai1xVHRsa0lTbHRVMGxJbWN1dXBIWkJhUkRfTGs?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-09 · [A New Push for Construction Equipment Manufacturing](https://news.google.com/rss/articles/CBMifkFVX3lxTE5IeVdFX25fQURHT2JJVFlicFN2YjVYSVM5ZnNiWUpnR240cjBnT2NNMlVPYk5vNGhDZ2pGeGkyRmV4bUJtUWRqQTRxMmlJQ3JBem5HR0xpdnQzeEpIazh3M3VfcjU4X3VaeHRiUjZ3SlRud1dUQ1B2UEQ4OEJxdw?oc=5) — _pib.gov.in_
-- 2026-12-09 · [Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDo…](https://news.google.com/rss/articles/CBMifkFVX3lxTE5XdjczdWpGU000M09HS3dnNDZGOGNVeGVOVnktbVRuVDg1U0xQVnNhbTUwQnM5cEdvVFQ4TUhISEd2V215YkVybkR4UE1DblNoZk5wUlFkd3F3T09FY014ZWdvZ2ZOdjBrbXoyYVY3SHVGMVprWjBzMXRCSmFEZw?oc=5) — _pib.gov.in_
+- 2026-12-10 · [Government Committed to Establishing Three World-Class Chemical Parks under BHAVYA Rasayan Scheme: Tejveer Singh, Secre…](https://news.google.com/rss/articles/CBMifEFVX3lxTFBic1pJWURZWFo0TGdqeGFLd3loY2YtUl9TdUVJbENsaU5zSE15SlpBb0lPeWx1MHI0bDY4UDh2Q0xsQVVZeHlFelRTZU5oZGJkNF9wLVMwanhfc1dpcTRxTEtET1ZPQmN5S2RnYmxFY3hvSi0xanlJWV9BOVg?oc=5) — _pib.gov.in_
+- 2026-12-10 · [Ministry of Skill Development and Entrepreneurship Launches MSME Group Training Model Pilot to Strengthen Apprenticeshi…](https://news.google.com/rss/articles/CBMifEFVX3lxTFBXandSdEs3SlBlemc1eHFySG1ZNzIxWDZFenBJeFdQMENJUEZLYUo1NUxqWE1IU2l2VGx5YWlGTzk4aE1YNF8wN0FfQWJEbVJqNmlhRHR2b1dzbjFyQjVFRWJwR2hrZC1ZV2hnVlhxekJ0RUlfTVFkWEVqcTk?oc=5) — _pib.gov.in_
+- 2026-12-10 · [Indian Navy to commission second indigenous diving support craft DSC A21 in Mumbai on December 8](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEhtSmQ3R1NJVHdOQzByVDhyVk5raXRoMGcxZ1Z0enhNY2RkZW9PY0V3X21vVkRKbmF0aTc2Yi1MeVpnV1JmUlNKNHpKUjdMVjZHWmlrbmwwNTFPWlpJVVl4LWhJdjZhZkU3WXh6S0xoMjdMSFNqTTdtdlFzU0p4QjZjLVJ6MzMybThhWm5WT0Y5aTY1RFlLdjZpb1J6Unh2bF9rRlhYMjBVb2NXSDF2TmppNXBRbWdERDlxdHlIUQ?oc=5) — _DD News_
 - 2026-12-10 · [Maryland Lt Governor Aruna Miller to visit India from Dec 13-18](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVc2NTlaLUF1dF9xTi1qLWJONm1aSE5KTWtVRjAyTk85Z3k2SFl2TVFabEt6UE4xV1hnUHJTNmxOQ0dDX2NTb0dual9XcERUVnByMngyR0hHQk5ndTZpYjRfOFZzWkNITjkwNUJyZ0VxQmZsbUVKai1xVHRsa0lTbHRVMGxJbWN1dXBIWkJhUkRfTGs?oc=5) — _DD News_
-- 2026-12-10 · [Centre Approves ₹10,600-Crore PLI Scheme to Boost Technical Textiles Sector: Giriraj Singh](https://news.google.com/rss/articles/CBMivwFBVV95cUxOU3k0ckF5U09MNktPb0ZqY0U4TFRKTU1DSFNLRE1Wc2JteHI1Q19kWjkwSDNoMXBvRWJMUXFPZ25pd3pDN2tBOVpubE5IeDZiVGdDTWxNemNkZFJhYVozTmhJY3BYRm80WWk3Q01tdENrRFNXeWMybkVqMUl0bFBtdUVBYWlPLWp6WFc4dW8xN080YVNUUzNqeFFpY1dyZE5JWS1qczVZb3RsOFFYQWl0c0J3NGdaTDFLSzlVYk5Rdw?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
+- 2026-12-10 · [NHRC, India organises a National Conference on ‘Inheriting the Climate: Child Rights, Intergenerational Equity and Clim…](https://news.google.com/rss/articles/CBMifEFVX3lxTFBIcmVfRUoxTDlRQ2pLU1JTTnZaSm8zSHJYcFZXN2tZenU2emxwekZFdVRaQXYwZUhaY3FXUTN4dFpqY3pKVEhuNmRESVVNdy1INlJ4aU9uTU5SQmpvNTdzSW5yZmRVM01oSG9SVGxKeGZqdU92dnN5UU40ako?oc=5) — _www.pib.gov.in_
 - 2026-12-10 · [Nearly 50 crore Indians move out of poverty in 12 years: New & Renewable Energy Minister](https://news.google.com/rss/articles/CBMia0FVX3lxTE96RmRCMU1MX29RVXNKaC1RdTd4eVI2VC1OQ1Z5MHVkQXJYS2Z4QzVOS0prRlNjSm8zU185YmFiWm1qZXJmd2JXcnI3S1ZFczNDY0gtSC1uVzJINWJWMmJnTDdUQ25nbHZsWElB?oc=5) — _pib.gov.in_
-- 2026-12-10 · [Vice-President calls for making human rights a shared responsibility of every citizen at NHRC programme commemorating H…](https://news.google.com/rss/articles/CBMia0FVX3lxTE1QdEctTDJ3NDRNZTRZUUxhY2ZIclV1RndkRGFwTGxFb0FKblJFbXNONWtPMTgzdUVTODVieEdHZUVscEFLbjVvZnpLblh2MjZfcDB1YVVLZ2ZTREk2RFVNR1A3Y0tBTzMySEE0?oc=5) — _www.pib.gov.in_
-- 2026-12-10 · [Tripura CM Manik Saha meets PM Modi, discusses state’s key development issues](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjRYTVptY1Jma05RSG4xLWRVQ0ROdWxMRDdoZkZOMExEcTljbzQ4bGZMYkVfQWpnaGtscFpOYmFQMEVIN2RVTmxQTWFObl85ckVCeDNpSm1IWFZ0UGRxTllPM0JsSUpiYmtKQk9rRGIwM2xHZVdtT3JFUG9fSnI0djhKZEczSDJSLUw4OURRU1hnbDhkRFpqOXhQX28zNW9NSlI0?oc=5) — _DD News_
-- 2026-12-10 · [Maryland Lt Governor Aruna Miller to visit India from Dec 13-18](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVc2NTlaLUF1dF9xTi1qLWJONm1aSE5KTWtVRjAyTk85Z3k2SFl2TVFabEt6UE4xV1hnUHJTNmxOQ0dDX2NTb0dual9XcERUVnByMngyR0hHQk5ndTZpYjRfOFZzWkNITjkwNUJyZ0VxQmZsbUVKai1xVHRsa0lTbHRVMGxJbWN1dXBIWkJhUkRfTGs?oc=5) — _DD News_
+- 2026-12-10 · [PM Modi inaugurates India Biennale 2026, calls it a reflection of India’s growing global role in art and culture](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3I0Y2lsNGV2UHBEZ2F2Z0h4NTA4ZDB6Z3NyU2xxR3dRRWtEaHR2d21vUnF3NDU4aHZlaC1FSk50MF9ZU1ItMWltdlNnVTJLSlpmTzg2djQ4SFJmRmM0ei0tVnVFaGI2MnZjSGxCeWZuejYweHgwTkJJN2dON083eXpVNlJLMVJTTnZaSU1GVUJ2NWZZVWVtdUFfS1d4Mkt4ZjI1VV9kVG1SeU9aaVN5em1kazB6Sm40ek9QQ2ZZQTBlSk9lZkdkMzI4c0JIM1lpUWc?oc=5) — _DD News_
+- 2026-12-10 · [PM Modi, Home Minister Amit Shah attend BJP poll strategy meeting for UP, Uttarakhand, Goa](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUC1nZjljeGprUGw4QnlfRWdJNXlfZzhXWl8yZE9GWVN4aE5LbDlaYmxhd2UyNllJUHo3SFBkTERTS2RlZmhNTWVWc0V0djl2aUdSdWRpR3hxU0JjSi1lX29ZOEM1MV94Mk5iUTZGdl84dVd6QlFpYll2VG1xRkVuTUJfSEp1UVJJUGoxN00yRzNyTl9SSGNYTDhpa0ItRlFVeVl0eE12dWlSMzVJNGM5bTBFbw?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
+- 2026-12-10 · [Education Minister Shri Pralhad Joshi Launches Civic Behaviour and Cleanliness Programme for Kendriya Vidyalaya Sangath…](https://news.google.com/rss/articles/CBMia0FVX3lxTE93M1hsOEdvZ2drZVZfbGJGTlk2RHdlUUgzY0NWaHhNdkxWWWd6b3k0cG5QRGFiVG9IS0hmRVdmYTJoZjJjeXFDQVk3OGdrVnpVeXFLeXJqRm1OZTJsT0d6UDZob3RqYjJkWi1n?oc=5) — _www.pib.gov.in_
 - 2026-12-09 · [Union Minister for Education leads dialogue on education’s role in poverty reduction](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kc1NSMzhRUmVZUkRfT0VYZzVZbG5RaTc3R19OOFZmRkJndWtQYjIxTDFpZlQ4akdVTWtUUmM4SUdJYjFmQlQ5R185bDFHZ2lpNkRiLWxDSHhjSklab1U0LUF1UlctMjhzckswRFRaN0syRWZ2aXNmeVR1Qng?oc=5) — _pib.gov.in_
-- 2026-12-09 · [Cabinet approves continuation of the Central Sector Schemes of the Ministry of Development of North Eastern Region (MDo…](https://news.google.com/rss/articles/CBMifkFVX3lxTE5XdjczdWpGU000M09HS3dnNDZGOGNVeGVOVnktbVRuVDg1U0xQVnNhbTUwQnM5cEdvVFQ4TUhISEd2V215YkVybkR4UE1DblNoZk5wUlFkd3F3T09FY014ZWdvZ2ZOdjBrbXoyYVY3SHVGMVprWjBzMXRCSmFEZw?oc=5) — _pib.gov.in_
-- 2026-12-10 · [Tripura CM Manik Saha meets PM Modi, discusses state’s key development issues](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjRYTVptY1Jma05RSG4xLWRVQ0ROdWxMRDdoZkZOMExEcTljbzQ4bGZMYkVfQWpnaGtscFpOYmFQMEVIN2RVTmxQTWFObl85ckVCeDNpSm1IWFZ0UGRxTllPM0JsSUpiYmtKQk9rRGIwM2xHZVdtT3JFUG9fSnI0djhKZEczSDJSLUw4OURRU1hnbDhkRFpqOXhQX28zNW9NSlI0?oc=5) — _DD News_
-- 2026-12-10 · [Maryland Lt Governor Aruna Miller to visit India from Dec 13-18](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVc2NTlaLUF1dF9xTi1qLWJONm1aSE5KTWtVRjAyTk85Z3k2SFl2TVFabEt6UE4xV1hnUHJTNmxOQ0dDX2NTb0dual9XcERUVnByMngyR0hHQk5ndTZpYjRfOFZzWkNITjkwNUJyZ0VxQmZsbUVKai1xVHRsa0lTbHRVMGxJbWN1dXBIWkJhUkRfTGs?oc=5) — _DD News_
+- 2026-12-10 · [PM Modi inaugurates India Biennale 2026, calls it a reflection of India’s growing global role in art and culture](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3I0Y2lsNGV2UHBEZ2F2Z0h4NTA4ZDB6Z3NyU2xxR3dRRWtEaHR2d21vUnF3NDU4aHZlaC1FSk50MF9ZU1ItMWltdlNnVTJLSlpmTzg2djQ4SFJmRmM0ei0tVnVFaGI2MnZjSGxCeWZuejYweHgwTkJJN2dON083eXpVNlJLMVJTTnZaSU1GVUJ2NWZZVWVtdUFfS1d4Mkt4ZjI1VV9kVG1SeU9aaVN5em1kazB6Sm40ek9QQ2ZZQTBlSk9lZkdkMzI4c0JIM1lpUWc?oc=5) — _DD News_
+- 2026-12-10 · [“Example of India’s growing global role in art and culture”: PM Modi hails India Biennale ’26](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnZBYVFnU2d0cXJ4ZHVZZExRelFWZU1YNkJ2R0MxZVlmYW1IbU5UNkgzSHRoTGtPUmp5clNlOFF0aVN5ZXFMTEZoTFhRUld5eEJNTV8zUzdRemFqV3VlWG1pRjZaMEZWVHc5UnFMUTNKaEcwS3JSUzRqcmZPQ1Y4VUJQRDUzd2F4aVctR3BBT296M3pGTHFIWFVmX0FsZUduZC1zbFRXY2ZLYnhZVWFkQXFrbTg?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -113,9 +113,9 @@
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
 - 2026-12-10 · [Prime Minister pays tribute to martyrs of Assam Movement on Swahid Diwas](https://news.google.com/rss/articles/CBMifEFVX3lxTE5tYXFiTHgyZzRWczRHQVFsbDhGLUc1U2dEVHk4QmVQTXVLNDlqNXpvNFRuaW9rSGJiYlEtZEdzZ2NMQ1VlZmYyaWN0eDg0T2M3Y3hESzN2Umh5aGVkN2tXODJLcFRQWWc2dEtpVDlsNHZWb3VBTVd0eGVYcHA?oc=5) — _pib.gov.in_
-- 2026-12-09 · [Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUNXgwZnpHNGtjMm5XTzRwX0FwUHFNdzhVU05HeEtPZDd1bVRuZE5LaDJFRVJQeWFDZS11ZWJxMmNHVnRpLWxyWUJ5S3plbjBwTHI4MTZ0ZE9tQmFTRmN3VGJiSk5TcXpZSzBURElCaWg3YlFkN1dmekNRSk1LZw?oc=5) — _pib.gov.in_
-- 2026-12-10 · [Maryland Lt Governor Aruna Miller to visit India from Dec 13-18](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVc2NTlaLUF1dF9xTi1qLWJONm1aSE5KTWtVRjAyTk85Z3k2SFl2TVFabEt6UE4xV1hnUHJTNmxOQ0dDX2NTb0dual9XcERUVnByMngyR0hHQk5ndTZpYjRfOFZzWkNITjkwNUJyZ0VxQmZsbUVKai1xVHRsa0lTbHRVMGxJbWN1dXBIWkJhUkRfTGs?oc=5) — _DD News_
-- 2026-12-10 · [PM Modi assures permanent solution to Thirupparankundram Deepam issue, reaffirms commitment to Tamil Nadu’s heritage](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0dST3ltazA3MXE4REdXRmQ0dlk2WWtmc09xT25saUI3c3J1eGJnM1luRjNFXzhHelVlRWN2VDZiSkg3OEJmZnptMWdvbHpCSXcyaHZORDYzaU5nNDFqSkN0cjN5NnJMUGJ1YXJjLUZiSlRfZXYxbm0tcUY3SUFWWC00dnNra2RZTEJWcXJuaFRxb1BjLVlacG81N1hZVzJueG1Dc1kzMDZRUmpaX3NhQ2JPSm5DZkZnaE9lZW9zaFhxb1pkb1VpekVCZWVUZEhtM25sTWtZMA?oc=5) — _DD News_
+- 2026-12-10 · [Commerce and Industry Minister Shri Piyush Goyal Highlights Rajasthan’s Heritage, Development and the Contribution of R…](https://news.google.com/rss/articles/CBMifEFVX3lxTFBoQUNhSk4zV2FYX1FRYTl3T3hYZFFlb2ppaGtOQVVVcHhZTWlrbDN4blFVaGFKVjAzS015NDU3WjluUXN6WUxPbjVkZEhDNGtKR2o3UDMzN25TQWVKMW1wU0RPeUw4T3gyU09WVjhyY1RGckpKc0VVVEpDNmE?oc=5) — _pib.gov.in_
+- 2026-12-10 · [PM Modi inaugurates India Biennale 2026, calls it a reflection of India’s growing global role in art and culture](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3I0Y2lsNGV2UHBEZ2F2Z0h4NTA4ZDB6Z3NyU2xxR3dRRWtEaHR2d21vUnF3NDU4aHZlaC1FSk50MF9ZU1ItMWltdlNnVTJLSlpmTzg2djQ4SFJmRmM0ei0tVnVFaGI2MnZjSGxCeWZuejYweHgwTkJJN2dON083eXpVNlJLMVJTTnZaSU1GVUJ2NWZZVWVtdUFfS1d4Mkt4ZjI1VV9kVG1SeU9aaVN5em1kazB6Sm40ek9QQ2ZZQTBlSk9lZkdkMzI4c0JIM1lpUWc?oc=5) — _DD News_
+- 2026-12-10 · [“Example of India’s growing global role in art and culture”: PM Modi hails India Biennale ’26](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnZBYVFnU2d0cXJ4ZHVZZExRelFWZU1YNkJ2R0MxZVlmYW1IbU5UNkgzSHRoTGtPUmp5clNlOFF0aVN5ZXFMTEZoTFhRUld5eEJNTV8zUzdRemFqV3VlWG1pRjZaMEZWVHc5UnFMUTNKaEcwS3JSUzRqcmZPQ1Y4VUJQRDUzd2F4aVctR3BBT296M3pGTHFIWFVmX0FsZUduZC1zbFRXY2ZLYnhZVWFkQXFrbTg?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-10 · [From Disease Surveillance to Predictive Analytics: ICAR-NIVEDI Shares India's Expertise with Kenyan Delegation](https://news.google.com/rss/articles/CBMia0FVX3lxTE1PQTNEWkJQc2NFX3RZcWxocDk2dFJUblV5OWlZMTZTYmttTE1FVUhteU01MzgwTWI1T1Nzc3d3QlZhUU92MC13ZC03cEdoVlF4bWpWU1lpdmoxMm1LU2hTRW53QlVNUDM2Z2xR?oc=5) — _www.pib.gov.in_
-- 2026-12-09 · [Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUNXgwZnpHNGtjMm5XTzRwX0FwUHFNdzhVU05HeEtPZDd1bVRuZE5LaDJFRVJQeWFDZS11ZWJxMmNHVnRpLWxyWUJ5S3plbjBwTHI4MTZ0ZE9tQmFTRmN3VGJiSk5TcXpZSzBURElCaWg3YlFkN1dmekNRSk1LZw?oc=5) — _pib.gov.in_
+- 2026-12-10 · [Food Security and Consumer Protection Play a Key Role in India's Poverty Reduction: Shri Pralhad Joshi](https://news.google.com/rss/articles/CBMia0FVX3lxTE0xQmxyNjVGS040a0NwNGxEczc3Tm56ZUdQWlNHYTdkWVpzN0RPY3REdS1KWWFKbWc5SDA4cGRic3FILWI0OFlCaUI3eFIybjlBTEVLYllKS2NXbGk3dlg2djU1NkhwTnZTOHFn?oc=5) — _www.pib.gov.in_
+- 2026-12-10 · [Union Minister Shri Nitin Gadkari addresses the 6th Edition of Rural Voice Agriculture Conclave & Awards 2026; calls fo…](https://news.google.com/rss/articles/CBMifkFVX3lxTE9PRjZhY3ZVR1NldEpubWpKRWN3RHlCZ2RNc2FHZDdFeGdpa3U3eGpTMWVEQUJfVG0xUjJKMnNvNDRQTjluc1NZQkN4UW9oeFVfVGU3anZZdXhaellpQ2lpTmJkaGV0dDhSLUU0MTBjczJBaFdaYkhtbnRhV3M1Zw?oc=5) — _pib.gov.in_
+- 2026-12-10 · [PM Modi Inaugurates Welspun Home Textile Unit in Kutch, Says Project to Generate Over 5,000 Jobs](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaEVzdHg2bldmclFfSXROaUNJQ2c3TGpiZlh2Qk1NOFpEN1VtM3cyYWlldm9iLUp6Qk50WnZ5MXJUVzBaUTQ0V1hTNFZBQkVrRWdrN3NEMDVSNHIyWUVkNFMwSk1ac1ZLRnBiSzBJdVRmemlMLTh2cllHSXczSmpya0lJVFpnNU5XNXhlWm9yUE1wS2dUVlpJczZ6S3EwcUhTQlFmOFRLVDRPT2xwT2szQnNqZTRGM3NSYUxxYw?oc=5) — _DD News_
 - 2026-12-10 · [One Nation, One Ration Card: Strengthening Food Security Through Nationwide Portability](https://news.google.com/rss/articles/CBMivAFBVV95cUxONUlwd01ZVHJzRHNmU2VuVGxvSHlzOHV4T25FRHlVTFYydXhWNlVLREhtY2xPeGF4OUNMQUlxclE4Y05yVUtYbkNITWl2YjVueWl2NEFKeUFOLUZTSjQ1Qmg4ZDBKQmR3ekRjdGlmcERDYVpieFNxZmNjNm12UG9ybGZDTnB0V243eHlSTVRId0JTc19QRTJhZE5SNkNTdXh5WlV6NDZlNk91X0dwLW1hVmtaYnhxeDRYY2phVQ?oc=5) — _DD News_
-- 2026-12-10 · [Pradhan Mantri Kisan Samman Nidhi: How India’s largest direct benefit transfer scheme is reshaping rural prosperity](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeG15UUpFYTZud1pWSERndFlaZWJ3b0lGc0dHQjFSV3ZsVC1PSWphbFQ3dVVXeDdRdDgtelhDaDhuVGk1RUZDbDB6YkJhY3V2bTNSZkI1MFMwTHFTNW1UMS11azZKbzJNa0lyWUoxLTFzMU1yQVZsR1VnRnUtYjhIblZtanhJUWJndjRnRk1NbDJiN0h3SEJLMVJ6bWpEX2F1bXJTTDNoT0ZEOFFNLS1NNGVHWkI2ZGxVRGRwSkFLclFJTGdnZmU0TWQ2UHpZUHNLaE5LaGpB?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
