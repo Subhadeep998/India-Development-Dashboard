@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 12 Dec 2026, 16:48 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 12 Dec 2026, 22:19 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -69,9 +69,9 @@
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
 - 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Union Minister for Finance & Corporate Affairs Smt. Nirmala Sitharaman chairs meeting to review performance of Public S…](https://news.google.com/rss/articles/CBMia0FVX3lxTE0xeEdPbDB2REhsZGVqUlZfN3ZwZlZRRUk2bjRIZlpRczUtT1hnaUVHU0NLUzYyd3ktMWZGQ3VZSG4xODh2OWtEM3BCX19YZlVaMTd1Yzc0ZHR4cTZ1b3JKOG1NWlAxaTZtZklz?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RQ0k2WTV1YjF6VWFmZnlRei1Cb3NMbV85VzdFckpNVk9tY2FJOURxRjJodVIxa0gtcmNLelhPQ0F6a2hLVUM5anJxajRFWkJFSVJQbmplSFZJSmVqdEYtNS1qUEhjM01iLTRJ?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Khelo India Youth Games 2026 to Begin in Hyderabad on December 11](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGpGUEpxeGFDVGRQV2ZRUEJUaUNoOWR0ZWs2NUxQVHF5enZIYnNiUUpxeWVsRDFoVUpyYmE1VDBIbTBwelloMEJYeFItc2ZOV0lVaF9nQUtBVnpnQ3ZOZ2ltNFp6cEREcWR0WkM4cGFpYlpwT3RDTWFSWV9Cb3pXVF96aG05c0pUazJhUkNXT3RxV0Zua1E?oc=5) — _DD News_
 - 2026-12-12 · [Cyclone Kaani Intensifies; Maldives Braces for Impact as Storm Moves Away from Sri Lanka](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVJFdmZWT181ZHJwS2wwa3BqU3ZNOGszOVhQbXFUYVVFc1h2ek1iSlkzZXFPRzFtNW9LamhzcU9seEp0cVVVYkI2U1pPTnF6RkdOSnA0UnNxOVozVlJBckZuLWd6a0hRU19icWRCMDZDNlBKVWtUdGtFZ2FhV0R5WTNUdVBSTVN3cHNUd3dLaWFMSUZUV1hnSmtwSnprTkNXN1dWMXJyVkxfNmRjdXFNUTA5STQ2Zw?oc=5) — _DD News_
-- 2026-12-12 · [CBSE asks schools to ensure 75 per cent attendance for Class 10, 12 students](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0dHZXVLdEswRnlnY1BaSEhUaGdHZWE4SzRVZ1V5eDBLWHpidmxYWGNfMERJZF9ZT3hMU2FDSVd4eEh0TUdNNnF6bWRTSTRyaVE5dDNkck0yLW5UODdBTmVpdXpxbWU3MFpoVHd1S0MwMTJ0TXZTSmFyYklvWnB2N24xcFplS2szM1E5OG5LOXZ3OVhxZXdfSjZDckpVb3hZbmNF?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Manufacturing Momentum:Building a Self-Reliant India](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [NITI Aayog releases 10th edition of Q2 Trade Watch report for FY 2026 \| Akashvani News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkFoZWJFOU42bUVkZkMxWU85YXV4VXlGMWJWVXFjOTJyM2d3eTJzSDhqM0xwdVhmaW5WVGJxa1daNkVsRUNMbjFWZkNBSU5vUHpEd1V3T2NrQm84T2lWcFRIb1VnaFUtZkk5a3h3ODM5N21zdDh4ZXY1NGVrZ0ktZ05lTTdlY2doLUFJTFFSd3FwU0dnX0lsb2w2WmJMbFk?oc=5) — _News On AIR_
-- 2026-12-12 · [HTL Co. Japan to set up facility in Gujarat to support Tata semiconductor fab, says Union Minister Ashwini Vaishnaw](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVpBX3dNemh3ekJCYm1sNm5LNi1iVGpkVjduc0ZPb0ZfMGpuZ3VJTkZDcmlTTFlCZFFMb2dDSzh2UGg3VVRQdXVTSHoyTHNOcXhhWUlpblh4S0tRYVBsZ3loeW1RSlFRcmhhMGIxcjBfb1JuQ1JjcnNsNmJjblYzbEprNUxyUlpHR1hBUEJKbU13eXEwcmlDWThxYWk1aFBxTDNEckpXWGJManh4R1ZJUFZUcXVtcW5lVTYybEdzdml4MVNXWkdBVGNpc09uZVp2UmZFZmxn?oc=5) — _News On AIR_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEV1hMa3N0aUoxdmM5RFFNOGFFc1dvQlVLV3kzLXBQbFdvOExBVWNoeldldHdCTnVIM3I4SlFqa0Q2aVlDb3ZsLWc2endPMWdHTC1vVWlzRjB4b3drMXZ4WmFpZ1kyOTk3bnJ4cU5adl9aT1hkMEJ3X2h3MmlKdw?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUF9aNmNXbGdkS0Q1YXYtZUFEUTZsOUJ5a3JPVUdTSVJidk5TZi1oMXFENnpFeGxKUnJ3OXRJN3NTUHNDSFJMcW1VQjRWd1p3MUdBZ04zWW9vVHdvMm1GQ1RGYVhzbTNnSW1IVkpwMll3R2FHMUFFRTUzYzVzeTVhVGZHX0NsMXlidi1MbjlzT3p2cDZ6alJjdzJYZ1A4cGVkUEhmSVltR3E?oc=5) — _DD News_
+- 2026-12-12 · [CIE Manufacturing Scheme: Government Approves Rs 11,000 Crore Plan to Boost Domestic Production](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXR2ckxNY2NjcFFoNmoyaWpzSlhuOVlRQUZJdThnZzY3NmI3eG03UjdPSWwwb3BTZUc2azBheEFmYkhsbmdacUJDeU1kcGxDU0dwckdBY245OHdrMVZSNHNROUxSYjhGRzFWcnZRSXZ4MUY4YjlfN0ZyMXFNWFNhWW9TTVBOUS1HS2dZTEdmRkdRenMyS3g0ZW0xYVltYXpKRjJ0VGM0ZXFRTTkxNzlkUUlVUmpNblNLcmxR?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -91,9 +91,9 @@
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
 - 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [NABARD and AIIB Inks USD 200 Million Loan Agreement to Power India's Green Transition](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZjNpektHT1VPUGJ0VUdpRW02QTVNcGUwQ1pFVTZITGxNZThpa0R4REhyVUZCQXhuNnJNSzB3Z0llOWtTei05ZTFSbmZ3eU5Ob0U5UUVDSTlFcEwxRG1GUkh1RVZJZ3R0ei04?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMifkFVX3lxTFBEV1hMa3N0aUoxdmM5RFFNOGFFc1dvQlVLV3kzLXBQbFdvOExBVWNoeldldHdCTnVIM3I4SlFqa0Q2aVlDb3ZsLWc2endPMWdHTC1vVWlzRjB4b3drMXZ4WmFpZ1kyOTk3bnJ4cU5adl9aT1hkMEJ3X2h3MmlKdw?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [ISKCON Devotees Welcome PM Modi in Toronto With Bhagavad Gita Chants](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWU5kWGxra2lkOGZKdk90d0JZcGJjZ3NYM012eEZ4U05Icl9VelJ1Qk5qclNuX2s5MF9zZTU0bk0yYTg3ZG5GNS1BbVV6S0FTU2hnbmhWcW5yWFBzdGp6SDJ1UV9HWGluSTNNakVBZkp5SGwyX3hSRzkyT19YdzhxemYxZEhiYmRtWktVM1RBTkpwSTBmR0I1SVdR?oc=5) — _DD News_
 - 2026-12-12 · [CBSE asks schools to ensure 75 per cent attendance for Class 10, 12 students](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0dHZXVLdEswRnlnY1BaSEhUaGdHZWE4SzRVZ1V5eDBLWHpidmxYWGNfMERJZF9ZT3hMU2FDSVd4eEh0TUdNNnF6bWRTSTRyaVE5dDNkck0yLW5UODdBTmVpdXpxbWU3MFpoVHd1S0MwMTJ0TXZTSmFyYklvWnB2N24xcFplS2szM1E5OG5LOXZ3OVhxZXdfSjZDckpVb3hZbmNF?oc=5) — _DD News_
-- 2026-12-12 · [Cyclone Kaani Intensifies; Maldives Braces for Impact as Storm Moves Away from Sri Lanka](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdVJFdmZWT181ZHJwS2wwa3BqU3ZNOGszOVhQbXFUYVVFc1h2ek1iSlkzZXFPRzFtNW9LamhzcU9seEp0cVVVYkI2U1pPTnF6RkdOSnA0UnNxOVozVlJBckZuLWd6a0hRU19icWRCMDZDNlBKVWtUdGtFZ2FhV0R5WTNUdVBSTVN3cHNUd3dLaWFMSUZUV1hnSmtwSnprTkNXN1dWMXJyVkxfNmRjdXFNUTA5STQ2Zw?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -102,9 +102,9 @@
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
 - 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-11 · [New AIIMS Emerging as Beacons of Research and Innovation, Strengthening India’s Healthcare Research Ecosystem](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnYnRNN0hKSUozbTk1bzZrY2t0eGJBcWpkRnA4dDh4Z01zTHNRTnV2dS1WWFZQOXRfZ3ZOMmx3QUsydUJhZFdjT3U2VFhaN1dIaWFaRl92cno4OFVveXV5VnoxM0VhbHA1blk4WmV1eUpPZ3Nqdzd5eTNn?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RQ0k2WTV1YjF6VWFmZnlRei1Cb3NMbV85VzdFckpNVk9tY2FJOURxRjJodVIxa0gtcmNLelhPQ0F6a2hLVUM5anJxajRFWkJFSVJQbmplSFZJSmVqdEYtNS1qUEhjM01iLTRJ?oc=5) — _Press Information Bureau_
 - 2026-12-12 · [CBSE asks schools to ensure 75 per cent attendance for Class 10, 12 students](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0dHZXVLdEswRnlnY1BaSEhUaGdHZWE4SzRVZ1V5eDBLWHpidmxYWGNfMERJZF9ZT3hMU2FDSVd4eEh0TUdNNnF6bWRTSTRyaVE5dDNkck0yLW5UODdBTmVpdXpxbWU3MFpoVHd1S0MwMTJ0TXZTSmFyYklvWnB2N24xcFplS2szM1E5OG5LOXZ3OVhxZXdfSjZDckpVb3hZbmNF?oc=5) — _DD News_
-- 2026-12-12 · [Union Sports Minister Mansukh Mandaviya Announces Plan to Establish 1,000 Accredited Sports Academies Within Two Years](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDk5R1UtRjFId3dJMDdlaWhLOXBZT2RQTlJPQWI3TU1LRnY1Q0FIM3lha3dqYkhjWEVLa3ppTldGRC1lLVBNWVJZa3R2OHVWdXlDejBqZTNWNDI1X2xScVhxdjU0aFRwUFcxQk5SZ0ZnUjhudHhNeGYxdVpWdkNBd25qQ2pIWHE3dGtfN1hESWZFWkwtZkRaSHM0bm1INHV6Z0JsUXdpTlhMVnpJUEhmZ2tpV3RsZ0tKbUxVeGVTQUM0Z1NRenoxcHhwcFFJTlRxQ194a3E5SC1TVWM?oc=5) — _DD News_
+- 2026-12-12 · [ISKCON Devotees Welcome PM Modi in Toronto With Bhagavad Gita Chants](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWU5kWGxra2lkOGZKdk90d0JZcGJjZ3NYM012eEZ4U05Icl9VelJ1Qk5qclNuX2s5MF9zZTU0bk0yYTg3ZG5GNS1BbVV6S0FTU2hnbmhWcW5yWFBzdGp6SDJ1UV9HWGluSTNNakVBZkp5SGwyX3hSRzkyT19YdzhxemYxZEhiYmRtWktVM1RBTkpwSTBmR0I1SVdR?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -113,9 +113,9 @@
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
 - 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Prime Minister expresses happiness on Dholavira’s recognition as Best Tourism Village 2026 by UNWTO](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zT2NEdlJlMm80dmIyZ2FhR19KSE5peEh1Z2FZT19TLW5ISEk0Z2VocnpkeWswYUVreUV6YlhpM2t4a0dEQVE2aERMdVdrZGtyMGdGdkQ1MncxSU9WbHlONzB0NEhoRlB0UGRoSTZTZlE0Q2h4TEhNSjFWVnY?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RQ0k2WTV1YjF6VWFmZnlRei1Cb3NMbV85VzdFckpNVk9tY2FJOURxRjJodVIxa0gtcmNLelhPQ0F6a2hLVUM5anJxajRFWkJFSVJQbmplSFZJSmVqdEYtNS1qUEhjM01iLTRJ?oc=5) — _Press Information Bureau_
 - 2026-12-12 · [Union Sports Minister Mansukh Mandaviya Announces Plan to Establish 1,000 Accredited Sports Academies Within Two Years](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDk5R1UtRjFId3dJMDdlaWhLOXBZT2RQTlJPQWI3TU1LRnY1Q0FIM3lha3dqYkhjWEVLa3ppTldGRC1lLVBNWVJZa3R2OHVWdXlDejBqZTNWNDI1X2xScVhxdjU0aFRwUFcxQk5SZ0ZnUjhudHhNeGYxdVpWdkNBd25qQ2pIWHE3dGtfN1hESWZFWkwtZkRaSHM0bm1INHV6Z0JsUXdpTlhMVnpJUEhmZ2tpV3RsZ0tKbUxVeGVTQUM0Z1NRenoxcHhwcFFJTlRxQ194a3E5SC1TVWM?oc=5) — _DD News_
-- 2026-12-12 · [PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUF9aNmNXbGdkS0Q1YXYtZUFEUTZsOUJ5a3JPVUdTSVJidk5TZi1oMXFENnpFeGxKUnJ3OXRJN3NTUHNDSFJMcW1VQjRWd1p3MUdBZ04zWW9vVHdvMm1GQ1RGYVhzbTNnSW1IVkpwMll3R2FHMUFFRTUzYzVzeTVhVGZHX0NsMXlidi1MbjlzT3p2cDZ6alJjdzJYZ1A4cGVkUEhmSVltR3E?oc=5) — _DD News_
+- 2026-12-12 · [CBSE asks schools to ensure 75 per cent attendance for Class 10, 12 students](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0dHZXVLdEswRnlnY1BaSEhUaGdHZWE4SzRVZ1V5eDBLWHpidmxYWGNfMERJZF9ZT3hMU2FDSVd4eEh0TUdNNnF6bWRTSTRyaVE5dDNkck0yLW5UODdBTmVpdXpxbWU3MFpoVHd1S0MwMTJ0TXZTSmFyYklvWnB2N24xcFplS2szM1E5OG5LOXZ3OVhxZXdfSjZDckpVb3hZbmNF?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -124,9 +124,9 @@
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
 - 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [SOILATHON 2026 to Promote Soil Conservation and Sustainable Land Management](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RSzFjTGROTmJXVjdDOWtmdGxvM1JGUjJUU1BkMGtaLTBsd05TWWJ4cW85NFpOekRCTG91NHRxMkJNbTV6ZlJHRkw2dXduWTJKU2JOR2RISUNZdjJTaHR5Wk5ZTV9oNGk5TTJN?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Khet Bachaao Abhiyaan: How Centre Aims to Improve Soil Health and Promote Sustainable Farming](https://news.google.com/rss/articles/CBMimgJBVV95cUxNS2lhbzA1Z3lJTDFqOUFEVTBEVDlKTTctREdDb05NVlhWN0FUQmZ4VkQtNmxPMEZQbmRtX0t5UFVoRDF3T0o4LU91cjlGUEU1Rnd2clpfNUlzY21uMjRFS2JSVmo3aVBObXRBWGI5d2F0YkZhNXlCVUNyM1pJZ1BncW5WNDFMcU1RaDFjN1NnWndLRUthYmhDY3pQcFlqekFKcm1TOHdBblBtSUpfU3pnOXI1RDNncEhPMTBtTWdRMFZGeUwxVjFoalBreDBzVzBVRWZIU1hrSlNOUWZFMVlSczdhTEkzczNjMUY5VTV6S3h1Z21Fd3VDQnR5M3VwcjNYZEpoYkNWcmlJVHVKVTZENE1kcGdqMVBUN1E?oc=5) — _DD News_
-- 2026-12-12 · [12/10/26 \| 6:33 pm \|](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWtpTlpWX2tvQVpKQ013SUx4V2VoUjFrN1FobDVYR01pWS1oeUJ4TllCNk9Dc184bVpCWkg5dmNuMDJHNFpHVi0wa2daMFZlOFc2NDYybkVncGVmUl9TaDJNZEVlMzVza3RDMEtoUjMwVjV1eUdCQW80VjNtQ0ZLR3NIUmdCQjNEQWtjang1ck1nT3ExV0U5WXk1TjMxaWJtcUJCdGN6Y3N2VHFDc1AzWkt2d3NsTjg1d0sw?oc=5) — _DD News_
+- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RQ0k2WTV1YjF6VWFmZnlRei1Cb3NMbV85VzdFckpNVk9tY2FJOURxRjJodVIxa0gtcmNLelhPQ0F6a2hLVUM5anJxajRFWkJFSVJQbmplSFZJSmVqdEYtNS1qUEhjM01iLTRJ?oc=5) — _Press Information Bureau_
+- 2026-12-12 · [ISKCON Devotees Welcome PM Modi in Toronto With Bhagavad Gita Chants](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWU5kWGxra2lkOGZKdk90d0JZcGJjZ3NYM012eEZ4U05Icl9VelJ1Qk5qclNuX2s5MF9zZTU0bk0yYTg3ZG5GNS1BbVV6S0FTU2hnbmhWcW5yWFBzdGp6SDJ1UV9HWGluSTNNakVBZkp5SGwyX3hSRzkyT19YdzhxemYxZEhiYmRtWktVM1RBTkpwSTBmR0I1SVdR?oc=5) — _DD News_
+- 2026-12-12 · [SOILATHON 2026 held in Delhi to promote soil conservation and sustainable land management](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlREV0ZqQW9hV1RPWEU2QTlMUTBZZGRrUWMxZTl0dE1GNGYybWI2b1NTLUFRNldPZzEwZFJuaHZIMDBOY19ZQlJhbG1GSFljUmx3NFZ0ZFNuNFZDcGYzalBTT1E2WW9tN19PdnptY1JmcHZYd0ZrWmdrcTMwbS1SMEpIMUc5dUZGanFaTmxRWnEzLU11MklGTExyTXFibldza2Z3RlRORVo1YnZ1VG8tZjczWURmQQ?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
