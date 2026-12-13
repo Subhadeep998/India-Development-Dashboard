@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 13 Dec 2026, 14:42 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 13 Dec 2026, 21:24 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,8 +68,8 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-12 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zRThzZTd5QzVhQWQ5Tnoyb2dOTUlaTlQxY1NWR1ZxLXpQLTVtWUozTkZDQ0hMcm1wbTJiSkhaWlJFN0ptNzRVSGREZjN2cHJpcTZWV2U1WGcwYTUwNjdTN0FPU1VMV0NtdFpQaDBjejNLZHlxWmFlY0NDb3ZsZw?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in…](https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUDlqbGpEU0hpR1MwdjFsdzZhVFByd1ZfaFM4SzZkc0cwdWR3YzVkb19HM2kzUnVWNmt6X3FyeWxra1FFWU1qc0kwd2l0N2FpQTczbk1mUjF0TDZZWmlWSVhpcmFfaEsxSEdJ?oc=5) — _Press Information Bureau_
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
+- 2026-12-13 · [India’s Progress towards Poverty Reduction and Inclusive Growth](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkF4QmhsSzhKaFlOYjk1XzJQU1VDVk5oQlA1X1Nwcms3T013M2c5Q0xUWjBKanVkN2ktOGhodUNOTDFDOGxRRzRPM2k4M3pKWDQwYUlsV1hfNGVpMXpHQ29WckNYMzJyMkFKZlJ3bG92b0dGTmFKUlR5UDBKTnNvdDl4b3p5YXc?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [Arunachal, Meghalaya Assemblies ratify 132nd Constitutional Amendment on women’s quota](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNmTW9EMHBJV09CdGppb0FvdUdod00td2FIUER1c01uVUJwY24zYWV6VGVlX2ZTUVpIQXNZaklZUkxKZXpCWGFyZ21NZG15REI2REVmMUtCaXduMzZOb0h2eFhubkYwZUhGMGNEd3FQaWhJYjBVZG56LXlacWRPdUYzbktTWnR2Si1xV3FMaFJUUEhZUTJzejF6aDAzdF84NS12cHZxbUhtc1FyS3ZF?oc=5) — _DD News_
 - 2026-12-13 · [RBI sees no major impact of 50 bps rate hike on GDP growth: Governor Malhotra](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTQ4X2taajRyX3dEZ3RsLWhmOGlMdjI1S2R0S1o5ejJWMENlZ0szdkswUWhuUzNRVHN2XzdnZFVIM0dsZVVuNlZDdjkxSWtfSW91b2ZmbDFkMTVyRG1NWl9MbDdvMlVFdlloNXNIRHJ1em9yQjN0T0dxd3JoTDI0dlMyUUVtNzlBOUJPMVVyaFFmTVBuZ2xqeHlkQ1k2SlJ3azF0Xw?oc=5) — _DD News_
 
@@ -80,7 +80,7 @@
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
 - 2026-12-13 · [Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement](https://news.google.com/rss/articles/CBMie0FVX3lxTE1RQmRtSkdIemNUblVMTWR0SEFTVGNhRFFtazgxa19CSlRURXFBRjlrNUd1M25BQVl5UmlYYUV2T1Rpcm5pRzZxUmpRbFhuemFrbTFiOEJ4M2lLbUp0QlI2Uk1DY01WbjFYdzc1Z2E4bGNsN1NrUjV2bDhEcw?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMie0FVX3lxTE82SnR5WXBDY19MUHR4YWVnYmdCVUprcmNEM2hVcks5Z001RmQwblQ3ZVJ1c2dQSlFEUF9TVWpkZ255bmVEOUtRRG4yMlQ2bmhHY2xIZHY3eTJUU0JnZDFfM2N6aWNsNmdkbHhYR09EWjFjUzdtNjZDWEoycw?oc=5) — _Press Information Bureau_
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [CIE Manufacturing Scheme: Government Approves Rs 11,000 Crore Plan to Boost Domestic Production](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXR2ckxNY2NjcFFoNmoyaWpzSlhuOVlRQUZJdThnZzY3NmI3eG03UjdPSWwwb3BTZUc2azBheEFmYkhsbmdacUJDeU1kcGxDU0dwckdBY245OHdrMVZSNHNROUxSYjhGRzFWcnZRSXZ4MUY4YjlfN0ZyMXFNWFNhWW9TTVBOUS1HS2dZTEdmRkdRenMyS3g0ZW0xYVltYXpKRjJ0VGM0ZXFRTTkxNzlkUUlVUmpNblNLcmxR?oc=5) — _DD News_
 - 2026-12-13 · [HM Amit Shah to Attend Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on December 24](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXdQbzd4RGpSaV9MSjU3bllfU0poQ2ZTYkp4VW0tbVZwcmZ3Y3A3WjJYbUp5emZXQmQ3ZUVjN3ZFOUxmalhuZVlIb0ZjZ09JajBBR0RCWkxNYS0xdnZZLThMS3pDekVMQXJZSExFYmVJZUI3MVJ2cmtxSGNMUDlzd19PUFNnU25Cbmxxb1l4ZXl4YlQtbGp1NUpXVWxJRFlFdEQtM01QSWk2UUcwTkVrMXBIOTFzS01nZHJDZTRNdThSa19mUndobWdIY0tDamxNcTZB?oc=5) — _DD News_
 
@@ -90,8 +90,8 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [List of Outcomes: Prime Minister’s visit to Canada](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dnFodE9DSmtHc0RtaFlxbmRUUFhBek9wZFJLbXF5SmtsSEUxNVFhQXE4MVROUnJhOC1UaXFFdlYybnZMcDBMVmdkbVhTRUktdzEyT0JwcGpSYkNJTjlfTndrUXl1NnNY?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FWmRvazZpaUVmY0JPanJ1U296Ym5QZGhmQWxicmlOeVQ3YXZpU21OYTRLM05jVFJzTFJ2QmdsWVlvdXFZQTZncDQ3Wjdpb2k4aEhfeVJQX0tSeDZ6UDhQdEVqb0tjLUlH?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [Arunachal, Meghalaya Assemblies ratify 132nd Constitutional Amendment on women’s quota](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNmTW9EMHBJV09CdGppb0FvdUdod00td2FIUER1c01uVUJwY24zYWV6VGVlX2ZTUVpIQXNZaklZUkxKZXpCWGFyZ21NZG15REI2REVmMUtCaXduMzZOb0h2eFhubkYwZUhGMGNEd3FQaWhJYjBVZG56LXlacWRPdUYzbktTWnR2Si1xV3FMaFJUUEhZUTJzejF6aDAzdF84NS12cHZxbUhtc1FyS3ZF?oc=5) — _DD News_
 - 2026-12-13 · [India positions CDRI as key global platform for climate-resilient infrastructure at COP31](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3Fad3lpSzIzRDVNTFlQcExlQkRIWnJ4QVRiR3Vfb1hKRE5tc0JoQTN6dzB0cEtLQ3RrRkc4OXJmQ1BSNmxQTklTM3ZtQ2hDOEk2cHFtSnR5LVB4UEh1cFJVYXR2b1RBd05tQmNON3hEaXhoUVE4N1VnNFpvSXNEUUFta1gyTGpmdmNxR2lRSW1Fc3V2Sm5PWS1Nc3c0UWF2SDE3UVdzeHU3MWF0NUZUSWFsaWtyUQ?oc=5) — _DD News_
 
@@ -101,8 +101,8 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
 - 2026-12-12 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zRThzZTd5QzVhQWQ5Tnoyb2dOTUlaTlQxY1NWR1ZxLXpQLTVtWUozTkZDQ0hMcm1wbTJiSkhaWlJFN0ptNzRVSGREZjN2cHJpcTZWV2U1WGcwYTUwNjdTN0FPU1VMV0NtdFpQaDBjejNLZHlxWmFlY0NDb3ZsZw?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development](https://news.google.com/rss/articles/CBMia0FVX3lxTE54blVNSkEwNlpnYXVQQVVZLVoybGhDTGRjQmg2ajZWaHhOWE9rb29tbGNpRXNheVVQRmhweGpwY0x3eTVUY2xQZ0tDZFpGLUpESlZfOGVraWV3Y0NPLXA5Z2NvSTcybWdET0NJ?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [Arunachal, Meghalaya Assemblies ratify 132nd Constitutional Amendment on women’s quota](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNmTW9EMHBJV09CdGppb0FvdUdod00td2FIUER1c01uVUJwY24zYWV6VGVlX2ZTUVpIQXNZaklZUkxKZXpCWGFyZ21NZG15REI2REVmMUtCaXduMzZOb0h2eFhubkYwZUhGMGNEd3FQaWhJYjBVZG56LXlacWRPdUYzbktTWnR2Si1xV3FMaFJUUEhZUTJzejF6aDAzdF84NS12cHZxbUhtc1FyS3ZF?oc=5) — _DD News_
 - 2026-12-13 · [NCH Approves Four Initiatives to Strengthen Homoeopathic Education and Student Development](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbG5ZTzNaeWNDRk5FQkJNUFd2V2lxQU5kbkxKQXVfWUpnVmhHaG9HNGkyU1BlTUJDQ1cxMmZKVjVycDZtUmF2MEhOX19qRlFqMmVRekdUYlptVzM5aXEyQkItZzRPNmtLNU5IZXUtbUVzSWY5UGluVXd1dXhLS041S2NXMEVLaEwwMFd1Q0ZLV2M2cTJDVHR3RDJoRXhwR09ZN096ZWpwNk1mTjlIczdveGJsT0taM1E?oc=5) — _DD News_
 
@@ -112,8 +112,8 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-13 · [Prime Minister’s Visit to Canada](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jbjNYSlVKc0dUT3djbUMxS1BFVk9PME5GVDh6bjRHTVRTcVlKLWp6T0RhaGM1cXNXZHM3eHVPSWlCRmxIMDVSQmxkUTFoNXFZaDBPZFFuZmpldW1kZktWTlZtU2pTVWNl?oc=5) — _Press Information Bureau_
-- 2026-12-12 · [‘Kahani Bharat Ki – Gujarat Edition’ Opens to PMML](https://news.google.com/rss/articles/CBMifkFVX3lxTFBNRHE3MEJ2UmR5LVdMVm5wZmpmdnFiVTM5TTFFSm9KMVJIRGdPbkp4SHN4NXd1UlZWRDVpSjFXekR6Q1YwOWhpbHhsYXV1TmxOZ1l0Z0ZoSTBldW82dllYbXRvcFFwVzF2aHhNMTBDa2hkQmxPeldzOHQ3cktRUQ?oc=5) — _Press Information Bureau_
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
+- 2026-12-13 · [Kalakshetra Foundation to host 73rd Annual Arts Festival from December 18 to 27, 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9qU3h1R3hJc3h2MTdBUEpfcmZteGdQNmxpTWh0YjlUcXQzS0FVRnBjSFJyZ3RscW9fTHJZTk1SU1hxSFNLdEY2VUY2SmxJc0FBMVBVUlBBZFJEX09LblplTFNQQjVlOUxhblMtYS02UmQwMkVKRkVfYjRQZHk?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [Arunachal, Meghalaya Assemblies ratify 132nd Constitutional Amendment on women’s quota](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNmTW9EMHBJV09CdGppb0FvdUdod00td2FIUER1c01uVUJwY24zYWV6VGVlX2ZTUVpIQXNZaklZUkxKZXpCWGFyZ21NZG15REI2REVmMUtCaXduMzZOb0h2eFhubkYwZUhGMGNEd3FQaWhJYjBVZG56LXlacWRPdUYzbktTWnR2Si1xV3FMaFJUUEhZUTJzejF6aDAzdF84NS12cHZxbUhtc1FyS3ZF?oc=5) — _DD News_
 - 2026-12-13 · [India, Canada to celebrate 2027 as Year of Culture](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjQ3QzQxTmlpeDZ3dV9EMG9MRC1Cb050dGJ0Y1hZenlIU20wRjF4SWJYY1diSlluejdTc0ZEZHQ0eXlQWmxrV1lFak1TbzdPWTVXZGlTS3JsdXB5bUhic2JBeDBjVl9hNDN1RngzOV94Q2ZQSWUwdEFiSjNQUFdsRg?oc=5) — _DD News_
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
+- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQVVieU5yd19aUGZ1c1RORXk2aThEUTlWdGcyZXRWQlRmTE03T3hscjdVUVRoX0piS1B2Njg0TlhkdFo3ZFdYQm1kV3JtQ1p5eGlZZVRVRFJocloxY3BTcE42X29EaFUxblJ1Y2tJSWV0THpra2dIZVluYnI?oc=5) — _Press Information Bureau_
 - 2026-12-13 · [Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement](https://news.google.com/rss/articles/CBMie0FVX3lxTE1RQmRtSkdIemNUblVMTWR0SEFTVGNhRFFtazgxa19CSlRURXFBRjlrNUd1M25BQVl5UmlYYUV2T1Rpcm5pRzZxUmpRbFhuemFrbTFiOEJ4M2lLbUp0QlI2Uk1DY01WbjFYdzc1Z2E4bGNsN1NrUjV2bDhEcw?oc=5) — _Press Information Bureau_
-- 2026-12-13 · [India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRzFxVHBmVVlmNlRlZGw1bkpNNFpTUGlZS0JWQlQ5amZLODdYX3pHYktHVUFnSndfWFZ3RDNLaDJlN1NheEwxa2doN2J1UDIyc1hZcEVQNThhRkMwV0tteGY1NjhvUUNZaFdQS2VlZV9idXc4X2JzWjVR?oc=5) — _Press Information Bureau_
-- 2026-12-13 · [India hands over five elite Mithun bulls to Bhutan to boost scientific breeding and livestock development](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmgtRThSUEZuYkxXdmtOOHFzQ3dSdEVZaEh6Z1o2SWlLT0RQay10d1ZEa1o1Z3NBWC1GZUozX0g1Y1pRYlQwOUtReUVvRENmQ1haUWs4Sm9Xa2VzMzJEY3hlTzV5WldzUFpwZmFhR3JGTnRVVThYWFNPSXVxSFA0MEJ1TGxZd0hwZ2lLSmNEWE1GaXh1WVIzRWRFTjhLZTNsZjhtZ3dmRnMtTHU5bVdxTlM2d1VqYjB5ek5qNHpoVHo3LXZoVEduVzBGUQ?oc=5) — _DD News_
 - 2026-12-13 · [Smart farming powers the next era of sustainable agriculture](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ19ZTlg0ZnNja21BOVNweU5lQ0huTFlQTHZMZU9ja1J1UDhkajBLUlZRX2taaWMtdVJiNzQtSms2SmN4dWJtTFhIdEdkM1JBOWhGVFA0Ti1EUkh4UzZwRTNBcVp3UnhNSTctSzJwdkwwbUVWTHJmUjUyWVROeDJSSC1PZ3AxdmdzMFlyQmYxZw?oc=5) — _DD News_
+- 2026-12-13 · [Explainer: What is regenerative agriculture and why does India need it?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
