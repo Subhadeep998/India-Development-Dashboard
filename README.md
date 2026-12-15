@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-14%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-15%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 14 Dec 2026, 22:45 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 15 Dec 2026, 21:03 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-Budget Consultation meeting with St…](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NX2J4Q2xLVk8zMUlnRWRuTEtvZVJ1N2k4dDltTjdsY2pRTlVOV0J2TTkyZlo1WWdFVGh6c1YzYzNoMHhGU1BHb05mbUdCZ0E4OU5naGlNMFdBZ0xOWU04ekpUUlVRdERjZ2JLX0RONlo?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Ahead of PM Modi’s Visit, Canada Calls India a ‘Trusted Partner’ in New Foreign Policy Document](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlhBNlVfc2FFQWtaTWtqTFBJVEMxSDB4U3Bpemc4b0N4R01zV01nN1BiUzE3TW15U2N5bnlhYThDVUR6RUlTY1doRHVXU0p6V3Y2dVpyd0hwUjU2aVJfSnZCMUhDTFZ2UmpmNExWaVNUNnAtMnVhTVRoMzJPUUhqWVhiTm85OG9LcjhCSm1NZDRIMlAwY010dlhnRWN5RVE1QkgtUjVXN1RSLWdjVDlMTkxXYzJBN25f?oc=5) — _DD News_
-- 2026-12-14 · [National Energy Conservation Day 2026 to Be Observed on December 14](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNCT29MOFZsVl9tWTBTYk9UUWstd3I5ZTZaQVZjMkxsS0hzcVlZbTFPSVRiV2NUQmJRWU5jd2pkRjJHbXh0QjFIR1pHUGV3UGNYUW55WjRxSFNKaVpNcXkxRm9qM2s0SHlLUDQwX0VBRmtWQkJ5UE1YWmw0R2JJQ2lDdjZiZW51R29jUEMwbXZYdXZfSXVlTg?oc=5) — _DD News_
+- 2026-12-15 · [India–United States Interim Bilateral Trade Agreement](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zM3hTLW9kMUxNRldvN0FibnVKcVlKejFycERUd25WeG95RkU3dzBpSklhRDdHNm8xMWhQbFBuaDU2d0lXOUFRY2M1SXA5U2V3c0h5bHZtTEo4VnJva2FqMS1rcU1Rc0lCa01fdkZWVWYwOVJwRldBVVhBMk4?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [Union Home Minister Amit Shah to lay foundation stones for two cooperative sugar mills in Bihar on December 12](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzllMDVSdG1yN0R3bzFHbUxsazg0YkhYQ0NfajYxa094bVItUS0tVFJNU2pTeTNyNDRqYjlaNTY2UU9ZdVlmYWthclZVclhzVWkzNnI0N2ZiSVQ3T1JTeldGNXNaWnVJZ2JqT2FRLUxrVWIxb3dpM3hyQV9ScVRYYXBTV2lMMHN5enlua3NPc2haSURSbjJrMVZYOFhJaF9mY0JSWExnanlFSlRic29TY3RTOUNxYXhlT3NySjlvaUpST1BkNzhXOGhQZEI3UkZsNFE?oc=5) — _DD News_
+- 2026-12-15 · [National Energy Conservation Day 2026 to Be Observed on December 14](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNCT29MOFZsVl9tWTBTYk9UUWstd3I5ZTZaQVZjMkxsS0hzcVlZbTFPSVRiV2NUQmJRWU5jd2pkRjJHbXh0QjFIR1pHUGV3UGNYUW55WjRxSFNKaVpNcXkxRm9qM2s0SHlLUDQwX0VBRmtWQkJ5UE1YWmw0R2JJQ2lDdjZiZW51R29jUEMwbXZYdXZfSXVlTg?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Country’s first Digital Connectivity Rating certificates presented to two properties in India in a ceremony held at TRAI](https://news.google.com/rss/articles/CBMia0FVX3lxTE9SSjhZSzA2MllMalRJT3FLNGt4bHpLMlV2SnV5STdOVjB4TDNFZ1JyZUM5cDY4RllqNmlnd1NtRklkNTBhUzNTZS1NYnVVU2ZQVzJ1Qjd4UVp4YXFIN2htRl9FNm1CVFpNZFZF?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [India AI Fest 2027 Logo Unveiled, Sets the Stage for a National AI Platform](https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0N0V0poZkF5MmNLa2h3OWZCNkh5NFlPVDJ2b1cxZk9PSkQ3TWRpRml1aHE3T0IyREdObWpVcDB5aGlaQXJHc1hSaFdoM2lXNUg4MEk3QmJHOVdLLVRLOGxyc25wLVBFZk1lajQ0RW5GbWZMRklESG8xbnZBZzRNT2h4UXBiYlBLZXpVZjJxV0NUTmtEMjlDZDZWNURhZnNRY0E?oc=5) — _DD News_
-- 2026-12-14 · [National Energy Conservation Day 2026 to Be Observed on December 14](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNCT29MOFZsVl9tWTBTYk9UUWstd3I5ZTZaQVZjMkxsS0hzcVlZbTFPSVRiV2NUQmJRWU5jd2pkRjJHbXh0QjFIR1pHUGV3UGNYUW55WjRxSFNKaVpNcXkxRm9qM2s0SHlLUDQwX0VBRmtWQkJ5UE1YWmw0R2JJQ2lDdjZiZW51R29jUEMwbXZYdXZfSXVlTg?oc=5) — _DD News_
+- 2026-12-15 · [India–United States Interim Bilateral Trade Agreement](https://news.google.com/rss/articles/CBMia0FVX3lxTE5oUFY5U2xBV25ReVhVYU83aWJQUEgtWGZUOE8tbTRWWjhxNDZBaE9VMnM5RVRxNFB5R1hnckhHUzA1cnJEM0pqR0hvVlh2bEhQSUdxcVoybGh1WGdvMzdpdU5iWXdjYWRmS3p3?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [PM Modi’s Vision Powers India’s First Rare Earth Magnet Plant in Hyderabad](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DazVmdjNVMUJ5MHZwdUZTWW8yV21ETWdBUlI1U0FUTkJzLUVMX0FtZ0wxMjZ1bEhqbzFDaWJiVnYtQjBXSFVTRFdOTHVhNkRXVV9qek96RTdpZVRlM2YxTk1HTU1GVjlCelhsOXJibkFuNWY5MU5Wa0hlUk8?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [SIM binding mandatory for messaging apps from January 1, 2027; existing users to get transition period](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTlpTlUzUjFpeGJZZFdHTkl2RTMyNks0ZkE5bmxPbHdTR3dlcmRFUF9RbC1NQ21IMUJ3WWs1cklzeVlPVHZZbWFjNkxnLXY1QU9Qc0lwQ05OTzFVMWg5MHh0ZjJfVkRYd3VTczR3ZkZYb2Y5U3pfbzNoejJ5eEhHSlphblV1U0hUelhuTDF1c1NSR2dsN3pWRHFCVVJ3TmJiamxzbjhEQ21pUUVfWmVmYzdzTW01cE1QWks5aFV3R1dxXzdo?oc=5) — _DD News_
+- 2026-12-15 · [PM Modi invokes ‘power to empower’ mantra with Canadian PM Carney, calls ties force for global stability](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNFhGNFFBamJJNmlOTzdfcVRQVzNVZ19zcGloRFBJa0FwWXR2TGtOVk9Xb0duck4td090NlpmcVZOSE03OXJfODdkcElCbG9sZGJRRUxPWUd3Mm4wNDhGSXFIQUNRTzFqdV9Vb1M3SUZqbTFaWFk0V0dqY0ZHbXp0REJDSkVtMm1RV0VpVGFZQjZWeDFYMHdqcF8yR05DZHBuX0ZfdTZ5YnFwcUg1eVBEUWFfSkMwSzJKUDA1LTduM2x6V2lTeEE?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Country’s first Digital Connectivity Rating certificates presented to two properties in India in a ceremony held at TRAI](https://news.google.com/rss/articles/CBMia0FVX3lxTE9SSjhZSzA2MllMalRJT3FLNGt4bHpLMlV2SnV5STdOVjB4TDNFZ1JyZUM5cDY4RllqNmlnd1NtRklkNTBhUzNTZS1NYnVVU2ZQVzJ1Qjd4UVp4YXFIN2htRl9FNm1CVFpNZFZF?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [National Zoological Park records 41 bird species during 25th Sunday Bird Walk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3ZYY1UtWGxsc183ODNEalhVejQ3NWl3M2dEVG1zdGpNa0hiY01rblViRlNBR19UcWtoa2ZCT1hVZnJ2VFdtRmdKeDlOT0dZZ1VrcGZmV1Z3d2xSUi1uWEVJeFVuUXFuRHBUZDVpLUJLcEtiOE9pMlZ1eVBFWlhTcDJudFNTT2pwd3BOS1lGaGR2eWlpQ1J1dm1oeTRuR29tWWdrTVZR?oc=5) — _DD News_
-- 2026-12-14 · [India AI Fest 2027 Logo Unveiled, Sets the Stage for a National AI Platform](https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0N0V0poZkF5MmNLa2h3OWZCNkh5NFlPVDJ2b1cxZk9PSkQ3TWRpRml1aHE3T0IyREdObWpVcDB5aGlaQXJHc1hSaFdoM2lXNUg4MEk3QmJHOVdLLVRLOGxyc25wLVBFZk1lajQ0RW5GbWZMRklESG8xbnZBZzRNT2h4UXBiYlBLZXpVZjJxV0NUTmtEMjlDZDZWNURhZnNRY0E?oc=5) — _DD News_
+- 2026-12-15 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [India–United States Interim Bilateral Trade Agreement](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zM3hTLW9kMUxNRldvN0FibnVKcVlKejFycERUd25WeG95RkU3dzBpSklhRDdHNm8xMWhQbFBuaDU2d0lXOUFRY2M1SXA5U2V3c0h5bHZtTEo4VnJva2FqMS1rcU1Rc0lCa01fdkZWVWYwOVJwRldBVVhBMk4?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [National Zoological Park records 41 bird species during 25th Sunday Bird Walk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3ZYY1UtWGxsc183ODNEalhVejQ3NWl3M2dEVG1zdGpNa0hiY01rblViRlNBR19UcWtoa2ZCT1hVZnJ2VFdtRmdKeDlOT0dZZ1VrcGZmV1Z3d2xSUi1uWEVJeFVuUXFuRHBUZDVpLUJLcEtiOE9pMlZ1eVBFWlhTcDJudFNTT2pwd3BOS1lGaGR2eWlpQ1J1dm1oeTRuR29tWWdrTVZR?oc=5) — _DD News_
+- 2026-12-15 · [Union Home Minister Amit Shah to lay foundation stones for two cooperative sugar mills in Bihar on December 12](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzllMDVSdG1yN0R3bzFHbUxsazg0YkhYQ0NfajYxa094bVItUS0tVFJNU2pTeTNyNDRqYjlaNTY2UU9ZdVlmYWthclZVclhzVWkzNnI0N2ZiSVQ3T1JTeldGNXNaWnVJZ2JqT2FRLUxrVWIxb3dpM3hyQV9ScVRYYXBTV2lMMHN5enlua3NPc2haSURSbjJrMVZYOFhJaF9mY0JSWExnanlFSlRic29TY3RTOUNxYXhlT3NySjlvaUpST1BkNzhXOGhQZEI3UkZsNFE?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Prime Minister shares an article on how India Canada CEPA will expand market access for Indian goods and services](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Ump3aE5IY0JZR3BKSEFfdmRySnNyZDJvWXFWS0pCNXpGTFFNYkgwOTJZYms3NnBhbURib1JVVHQ4aXZ4ekNMODA3YzBMRmVWUXEzUElYbHNtelQzM3pQT1BOOTlwUVpG?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Bharatiya Bhasha Utsav to Be Celebrated on December 11 to Mark Poet Subramania Bharati’s Birth Anniversary](https://news.google.com/rss/articles/CBMiywFBVV95cUxQVUs0aVhXTWhuS0thNnIzWUpSajNTSG9VU211cXRvWHoySTVCZHBVeFVqMEYyOTZwNHV4LW9TR205WFh1T2lnbU5yNklqUUVTTUZVaFJrSDlsY29zelJRbnlrMXBLbFRDOE5oRWk2eUJLbDc5WVlkWV9SVFpRWXlnTGkzeDU0VVp4bnNrcHlNNDBvdDA0YmZEbEk5YlBsRkdkT2QxSWVrTHM4QkJqUWJMbVFvV2kzdnNaNEtHREhJeGwtWS1oR085MERBSQ?oc=5) — _DD News_
-- 2026-12-14 · [National Energy Conservation Day 2026 to Be Observed on December 14](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNCT29MOFZsVl9tWTBTYk9UUWstd3I5ZTZaQVZjMkxsS0hzcVlZbTFPSVRiV2NUQmJRWU5jd2pkRjJHbXh0QjFIR1pHUGV3UGNYUW55WjRxSFNKaVpNcXkxRm9qM2s0SHlLUDQwX0VBRmtWQkJ5UE1YWmw0R2JJQ2lDdjZiZW51R29jUEMwbXZYdXZfSXVlTg?oc=5) — _DD News_
+- 2026-12-15 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LaDdsWnY1OXRMaS0yZlVOTDlib00wUzVVQ3MzU1JkZW1kT2EwV2dSMHAyX0RHdG0tLTdQcWtKNzYxakRoT256TkFxN3JrSjZWaFZ0d29aNzhUdUc4cFlnNjQ3R2NSLWx5akswdHdrYkthcHEyNFpkZl92ZnV5dw?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [National Zoological Park records 41 bird species during 25th Sunday Bird Walk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3ZYY1UtWGxsc183ODNEalhVejQ3NWl3M2dEVG1zdGpNa0hiY01rblViRlNBR19UcWtoa2ZCT1hVZnJ2VFdtRmdKeDlOT0dZZ1VrcGZmV1Z3d2xSUi1uWEVJeFVuUXFuRHBUZDVpLUJLcEtiOE9pMlZ1eVBFWlhTcDJudFNTT2pwd3BOS1lGaGR2eWlpQ1J1dm1oeTRuR29tWWdrTVZR?oc=5) — _DD News_
+- 2026-12-15 · [National Energy Conservation Day 2026 to Be Observed on December 14](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNCT29MOFZsVl9tWTBTYk9UUWstd3I5ZTZaQVZjMkxsS0hzcVlZbTFPSVRiV2NUQmJRWU5jd2pkRjJHbXh0QjFIR1pHUGV3UGNYUW55WjRxSFNKaVpNcXkxRm9qM2s0SHlLUDQwX0VBRmtWQkJ5UE1YWmw0R2JJQ2lDdjZiZW51R29jUEMwbXZYdXZfSXVlTg?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Yamuna Cruise Captures Delhi’s Imagination, Draws over 12,000 Visitors in its First Month](https://news.google.com/rss/articles/CBMifEFVX3lxTE9mUnExZnVpX0dlMGdmUU5DVTRmTW1WM28xb1p4NFE4WjlpMzNDY1Bya20tcWFjYnJBeWxQZUF3N3pHLVA5d1ozTFNUeGxUQ2xIOVBHZkhWRy1zRV9IbE13QldZOTdXcVpJTU96blg5R3E3T282dVltVUctMDA?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Bharatiya Bhasha Utsav to Be Celebrated on December 11 to Mark Poet Subramania Bharati’s Birth Anniversary](https://news.google.com/rss/articles/CBMiywFBVV95cUxQVUs0aVhXTWhuS0thNnIzWUpSajNTSG9VU211cXRvWHoySTVCZHBVeFVqMEYyOTZwNHV4LW9TR205WFh1T2lnbU5yNklqUUVTTUZVaFJrSDlsY29zelJRbnlrMXBLbFRDOE5oRWk2eUJLbDc5WVlkWV9SVFpRWXlnTGkzeDU0VVp4bnNrcHlNNDBvdDA0YmZEbEk5YlBsRkdkT2QxSWVrTHM4QkJqUWJMbVFvV2kzdnNaNEtHREhJeGwtWS1oR085MERBSQ?oc=5) — _DD News_
-- 2026-12-14 · [India AI Fest 2027 Logo Unveiled, Sets the Stage for a National AI Platform](https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0N0V0poZkF5MmNLa2h3OWZCNkh5NFlPVDJ2b1cxZk9PSkQ3TWRpRml1aHE3T0IyREdObWpVcDB5aGlaQXJHc1hSaFdoM2lXNUg4MEk3QmJHOVdLLVRLOGxyc25wLVBFZk1lajQ0RW5GbWZMRklESG8xbnZBZzRNT2h4UXBiYlBLZXpVZjJxV0NUTmtEMjlDZDZWNURhZnNRY0E?oc=5) — _DD News_
+- 2026-12-15 · [CREST OF INS AMINI UNVEILED - AN EMBLEM OF MARITIME HERITAGE, STRENGTH AND RESOLVE](https://news.google.com/rss/articles/CBMifkFVX3lxTFBzRjFqdklRNkJKNkxSbUlYeDNGOWtTZnJZUm9ZWXo4SmJYRGctNEo5Z2x5elRKaC1TUXA1X0NMY3VZSHRBWmx6Qk9NTlhLWGVLZkxuWm5VQmthWFJ6VWx4bjRxdUZtbGdMd2JFbU1GN1FtUmhHUkhmdTRmaFJCdw?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LaDdsWnY1OXRMaS0yZlVOTDlib00wUzVVQ3MzU1JkZW1kT2EwV2dSMHAyX0RHdG0tLTdQcWtKNzYxakRoT256TkFxN3JrSjZWaFZ0d29aNzhUdUc4cFlnNjQ3R2NSLWx5akswdHdrYkthcHEyNFpkZl92ZnV5dw?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [President Murmu presents Shilp Guru, National Handicrafts Awards for 2025](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYWQ5NVAtdUNqZ1RBV3hzYk9Gb19Ub1BjT05JVWIzMnVpcVYtVXRtM3VwZ3Nyc3MyUzEtc05udmdTTXR6MXl6a1Rnd0QwWG9PSTR0MUNjS2RTaU1zMFJNSHhkX2loa1h6NmNIUURxSlZBTEFqXzQtRUdRMFZkcGJPbnJ4VGtCNUoycW16NlNjMUNfeTVyQjRVWE5wXzNhWkU?oc=5) — _DD News_
+- 2026-12-15 · [Rajnath Singh releases album featuring 20 military martial tunes based on Indian ragas](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFlLbmMyaXJ3WlNhLVJpSWdwcEZ6S3FHUXN2LWlMTDRjMkkyYzhGclJzaE5DT1JiYkVVdXE5U2lReFVVZzRYM25JRW5WSmZkNTNzbnBfWUhpdkJKbnB3dnJrcmVLZURrMDNjNi1GaHBxd3Y4RnJxbjJoUm9qSUlGa2lVeGpoaWptTTJSU2V4WUNvRkZ4MWx5VlNSNTVoY3JBM0ZabDV1WllnZGF2SmNvc2RR?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-14 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Prime Minister shares an article on how India Canada CEPA will expand market access for Indian goods and services](https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Ump3aE5IY0JZR3BKSEFfdmRySnNyZDJvWXFWS0pCNXpGTFFNYkgwOTJZYms3NnBhbURib1JVVHQ4aXZ4ekNMODA3YzBMRmVWUXEzUElYbHNtelQzM3pQT1BOOTlwUVpG?oc=5) — _Press Information Bureau_
-- 2026-12-14 · [Centre Committed to Pucca Houses for All Eligible Poor Families in Punjab: Shivraj Singh Chouhan](https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2RwdjM3bklTeUk2SFVlYW4wWG9YTFh4NWpBU3lqTDhGUUlBMC1GN19qMFRGZ0ZfRGtUdHZXSTI1Y0FwUWFJbzBUbkRIMHVGczRCMGt4UXNPcDF4YW9QYWRyblVFZFBHTTNsZFd5VTNBeWRsY3BhOGFwSW1QN2MtVjlRd1BHOW1TYWQ5cV9LVkdtOGF0eG5qd1JYdlBVZXBlNDB6M2RxRHE4blVTMi1wakp2cURYV2xpVUMwdUdR?oc=5) — _DD News_
-- 2026-12-14 · [India leads global coconut production, centre announces promotion scheme](https://news.google.com/rss/articles/CBMingFBVV95cUxPbTdGemJFeVE3anlfeVMwMzZXTFAwajAtTFN6OGw3RHVvUGw3TjBIV3JsZ0lJckM4T1Fjd0JnLTkydG03UUJXZEdXbkFTOHNqeV9ObUdyaHZuTUhIUmtEQzU0YjE3UHA0RkVCajhHcDlSTU45R1NnREgyNElaRDR0OE5vUzBWaVlIOHA2QVNIMlltMXF4WHhIb0UyRlpYQQ?oc=5) — _DD News_
+- 2026-12-15 · [India–United States Interim Bilateral Trade Agreement](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zM3hTLW9kMUxNRldvN0FibnVKcVlKejFycERUd25WeG95RkU3dzBpSklhRDdHNm8xMWhQbFBuaDU2d0lXOUFRY2M1SXA5U2V3c0h5bHZtTEo4VnJva2FqMS1rcU1Rc0lCa01fdkZWVWYwOVJwRldBVVhBMk4?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-15 · [Union Home Minister Amit Shah to lay foundation stones for two cooperative sugar mills in Bihar on December 12](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzllMDVSdG1yN0R3bzFHbUxsazg0YkhYQ0NfajYxa094bVItUS0tVFJNU2pTeTNyNDRqYjlaNTY2UU9ZdVlmYWthclZVclhzVWkzNnI0N2ZiSVQ3T1JTeldGNXNaWnVJZ2JqT2FRLUxrVWIxb3dpM3hyQV9ScVRYYXBTV2lMMHN5enlua3NPc2haSURSbjJrMVZYOFhJaF9mY0JSWExnanlFSlRic29TY3RTOUNxYXhlT3NySjlvaUpST1BkNzhXOGhQZEI3UkZsNFE?oc=5) — _DD News_
+- 2026-12-15 · [Union ministers welcome India-US trade deal, highlight farmers’ protection and export opportunities](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcERwS2VSdW5hRjRfRDJ0Y3JHWFVRY2VoTjNPZ2tZcmFHaHRvRmRabkQ4alZzV3N3b2hlQ3pReGptWkI4bHotQnJhcVFJMXpZSmRWb21MTjN5ZlZEb3J5dHEwd2hpZDdabnFLdUgxMjRjaXExaU1qSDdiRHNteElKVTNXSkxtV0NoV3d1dEhwWW1CNzZLbnNkWlFEdlV0ZUV4OThzS29MNHExZDNfakVobmEwWEJxd1hYY1p6TF9lWWw?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
