@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.96 tn**<br><sub>2025</sub> | **7.6%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 16 Dec 2026, 15:03 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 16 Dec 2026, 18:54 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -69,7 +69,7 @@
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
 - 2026-12-16 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-15 · [India–United States Interim Bilateral Trade Agreement](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zM3hTLW9kMUxNRldvN0FibnVKcVlKejFycERUd25WeG95RkU3dzBpSklhRDdHNm8xMWhQbFBuaDU2d0lXOUFRY2M1SXA5U2V3c0h5bHZtTEo4VnJva2FqMS1rcU1Rc0lCa01fdkZWVWYwOVJwRldBVVhBMk4?oc=5) — _Press Information Bureau_
+- 2026-12-16 · [Union Minister of Finance & Corporate Affairs Smt. Nirmala Sitharaman concludes extensive pre-budget consultations for …](https://news.google.com/rss/articles/CBMifkFVX3lxTE1TZ0kzbnZYZWg2ajV6TC1MOEpvaXg2elRCV0EtNWU3b3hxOVllcndzaHJjeW5tMDBnbE9BOXAyQW1wMGdidzN4ZWNoX3FGbmdPa1BOQ2txckc1MUdDLUNNaWFxYS10QWw0S0NiUmRaV1JlN1N0SFR4alJoLUhkdw?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [Trump says Jensen Huang controversy hurt US economy, discussed issue with China’s Xi Jinping](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlBQMDhxSHJyWTdqTWZSd0JuZ0E4MHNxU1BPRS1nbjlEWl9rVUdOdXB6SXo2YmlVcjRkWUxJOG54RERqS3RNTHlrYlVIbFpBdHZrb2N2WWtMLWtBNk5uSkt0SU5HX0hKcFJLTzJKbEVCbVVVV1hMb3ZicFNTRWpUaS05cldSWGRvclJSMExEN1lQVHdKVkpSMnV5ZFJVX0hJc0J5OWpZaW5BOUJLaDBSWmJjVGZyNGc?oc=5) — _DD News_
 - 2026-12-16 · [Sri Lanka Cabinet Approves 98 Million Dollar ADB Loan for Digital Economy](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGF5RVRENEwxMkFPMERWV3dvbnBfVWxCdXhLWl8wTDVBZWZLckt0c2xKLUMxaUVsM1F2YTFRU2dSZXBkUk15MEFtUUZnSm9rZGpJZTJHX01YaGhFMVhDYkdKNnhSUENieTR5aXhTUGx6dFVnckVtN3dNLWNKRU1nUTJMZFF4blo1eHBobDVHNjdrQXh3RGVwOGpzN3RoZkh4?oc=5) — _DD News_
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-16 · [Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzQ05uR1Qwd3FTY1RoSDlXMDlncHNNZ0dLaDZsQnNiaVY4TGhzTEZNMHRMcHB6LWVvNjdYbElDanVDd09LcW9YMjlhVzFvaHd4bUZQSzNSZTZ2Vi1KNTBxZElrLUhpdXRHc3htSHV3OFpfOWQxR0NSOWNGelY?oc=5) — _Press Information Bureau_
-- 2026-12-16 · [India calls for an Open, Transparent and Equitable Second Global Stocktake under Paris Agreement; Presses for Accountab…](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Mbmc5WWZVU2ZRXzZfaVlNdzJZRVNWQmRQR1lRUnNXUlM4NHA0SldKTjVEUWN4OEFybEw2eVgzcTl0c2tBeVRuZndfbzFaUDB1dVlaZlhLTjVlRndCY05qZFhFS0tvdkx1ZkRQVlNheEtPSllKMVRvVXVkNmNqdw?oc=5) — _Press Information Bureau_
+- 2026-12-16 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-16 · [Union Environment Minister reviews Air Pollution Mitigation Measures in Delhi-NCR; Calls for Measurable Monthly Targets…](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1YW5iT2F3Z2FHUHZQX2hNYjgzTVhiN1M4R3d4Yld5WWxwbVFvU3VPT3pHQ1lUOXQzcWFIeGJvSGdCUi1JNUprRUc1MkpvZVNFRkNUdGxJNXVHekJ2eHpTTVhtX2laa0FlZ1NwMzVjcWRtUlVuRTJzQ2FwQU4?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [IIT-Delhi researchers develop high-resolution bioclimatic dataset to study environment](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFRQcDJGaU52Q2sydEg0eGluT2x0ZlNRbEs4YmQzMXdGVDJKQ0dldlFQZHpUNm9jczNMeEcwN3hUckhGRjA5Y2VHRHhWdEFZT1htVGFqVDNoMlltdTFua3Qyd0t3ejUyY25acUhiNEdodmlIS1BzMHhtNUdCVGZ6cE5SWjZhenZSQU5FTE5BbzM0RkZzUFBVa2JxVzl5dVBlQ3lwRkdhRUZKdUdvNHNsOWV3?oc=5) — _DD News_
-- 2026-12-16 · [Nearly 19 lakh households receive zero electricity bills under PM Surya Ghar scheme: Govt](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMm83cE5McHlVRzJwRDhFVmc2SDlIU2t6bEhtb3pFOVlzalAyeU9zQVJ6dHMxRUdOMlg5TjVZclVPejNRMVNLNnczQjVGTE1EM1B6UWROMjltcjhyR3J2ZXNteTcyLXNUQ0J6M0R0QlMwZ1FsWnpiTkdMM2xuTzIwTExXSDI3VmdYcXdUMXhPbWFIemtTRTFheWZSVEZQeldKSjJVbGI2Y2pfdGljWFhXU1F2Tlk?oc=5) — _DD News_
+- 2026-12-16 · [Bhupender Yadav Launches NCM 2.0 Guidelines to Strengthen Coastal Resilience, Promote Blue Economy](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUllKMDRsaWFOLVNmMmgxWmFHNTJJWVFkWVd5ckRHV3BVVFJnZFVpbXFqVkxtVGt3Q1ZtR1AtMzdNQ1hRVDQ3R1Z1TjBTaU9YbExTMzZwSDFEOHdNVlUtYXpBbWZEYnRZOUdORlVHT3FKbE04VjA5bGlLQ08td2oxd1d6Z3lnQjNhZF9ZeUd3bXYwVUpLRlZHUE5NbmFJcWV5eXg0WWFLMWJlSWt6WGlsN0x1cHdYNlZEWFVhRFQxZDg?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,8 +101,8 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
+- 2026-12-16 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-15 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LaDdsWnY1OXRMaS0yZlVOTDlib00wUzVVQ3MzU1JkZW1kT2EwV2dSMHAyX0RHdG0tLTdQcWtKNzYxakRoT256TkFxN3JrSjZWaFZ0d29aNzhUdUc4cFlnNjQ3R2NSLWx5akswdHdrYkthcHEyNFpkZl92ZnV5dw?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [India’s higher education sector records significant expansion over a decade, female enrolment outpaces overall growth](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYi1wdHRaZWFWb2Y3VXlNd01FRnlNZk10MkJtOW9UQjh2aDhXQlo3Y2Z2cFdybXlLX3lJSDR4MUVlMU1KMjRSZTNGalVaem9jSTJuWVpEZkQyR1NhYlJsZXNMal9iaFd1bkNLOHpJVGlKS0ZLNXAybDJkV0c4eFRQSmhESmRZWUxZNWt1Tm9iYWNOb2F3V3FTZHhHUEFsRGFuVjllN2FyQ0NmUGZsei1IYWV6TjdPSk9GWDR6MEs3ZnpmUFgyU1dGSlQtSlRSZE1OOGY5MV82RzQ?oc=5) — _DD News_
 - 2026-12-16 · [Dharmendra Pradhan steps down as Education Minister](https://news.google.com/rss/articles/CBMigwFBVV95cUxPanBOSXpMR0xybzRBYmdmVXVtSHk0NFQ2LXI3b3FYbEhVZ0ZhTG1FdnMyUnVPY1RZaHNkREZSWV8yMkQ5RUYzaTdDMlNNdVBFUU9iSnJ6eVl6YnFDSDBNVko4NE1TR1FiS0pDRmw4ZjRHQlM0RFpMQlBKM2Y1YWZtUi1TWQ?oc=5) — _DD News_
 
@@ -113,7 +113,7 @@
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
 - 2026-12-16 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
-- 2026-12-16 · [Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzQ05uR1Qwd3FTY1RoSDlXMDlncHNNZ0dLaDZsQnNiaVY4TGhzTEZNMHRMcHB6LWVvNjdYbElDanVDd09LcW9YMjlhVzFvaHd4bUZQSzNSZTZ2Vi1KNTBxZElrLUhpdXRHc3htSHV3OFpfOWQxR0NSOWNGelY?oc=5) — _Press Information Bureau_
+- 2026-12-16 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [India Pavilion wins award at China International Travel Mart](https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2pXWGNnV0ZJdnFDcFZoTjcxS3JtWTRIbVhBVmV2MnNQQVNMT1FpRWhQZFU2a244bEllV3I0RFFpbWlOVGE0QlFuNUt6VGpHZkxIa0tDMlBCVnAzejgzUGJHVVJfSmJHcEtfaTkybHRQYllPTDdYamNqcjNUbm9uU1NGSlkwa3Z6RmJGbUk1RQ?oc=5) — _DD News_
 - 2026-12-16 · [Union Minister Jual Oram inaugurates Tribes Art Fest 2026 in Delhi, showcasing over 30 tribal art forms](https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkowbGF1LWNNZGIzbktraDZqdVFMcTdzLS05eG5LcFVmOVpOQk9Ja19EdFdoU3liemJnSWZxNnc4eVpaQ2hqTlktTU9NTnBtOUVpYlNLTWI2LWJsejQ2NGVVclhMUmQxVWx6OWRQdHpOODUwVTRENWluZDRIYm1hem5YZmRVUHpDY3hWS3lPbHkxUG5OUkxzdmR6aEluWFlMY0JiY2ZoSFA3MF9XX283Y1Q2N2p0ZlJDM0o3T1N0T0FUY3RTSllN?oc=5) — _DD News_
 
@@ -123,8 +123,8 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-16 · [Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami](https://news.google.com/rss/articles/CBMifEFVX3lxTFAzQ05uR1Qwd3FTY1RoSDlXMDlncHNNZ0dLaDZsQnNiaVY4TGhzTEZNMHRMcHB6LWVvNjdYbElDanVDd09LcW9YMjlhVzFvaHd4bUZQSzNSZTZ2Vi1KNTBxZElrLUhpdXRHc3htSHV3OFpfOWQxR0NSOWNGelY?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [IndiGo check-in systems restored after global Microsoft Azure outage](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHVmVFeFZ6Qm00b0pjdUYzWnBETEFCVXhIS0hYeUNiMXdrZTl5XzMwdXdMRlEzaUg5N2Nmek94Q0FTeW9meUxVeVVhUTBvRnZqQzRKVGdVa0l2aWNnYTFvSUxzMThoMjFGbDA2ZkJYczVjZHFxdXZkSkdRV1N1QQ?oc=5) — _Press Information Bureau_
+- 2026-12-16 · [Union Minister of State For Agriculture and Farmers' Welfare Shri Ram Nath Thakur participates in Khet Bachao Abhiyan i…](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWctUV9HOEM0M1JsUndoalVlR2x5NERkdWpGbHRwcFhKdDZ0TTY0ZXNJR3EzYldrb0hnNXE4X1FXdERyQXBGOERXM05YSy16R2RZdUhkWmhXeWxSdFl5b0J2WGZ4ejNmTVMya19Vbm05Vkd2TjQ2blNuc2hodWw0RA?oc=5) — _Press Information Bureau_
 - 2026-12-16 · [Bisleri says packaged water safe after FSSAI sanctions prosecution over unsafe sample](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDEwdTFjSkQ0WktkZVFiSlcxOEVXSkRydFNmaW0zY3lyZjNOOE1TNVJoWktvNVJTVmk2T0ZvZHpVT2Y0M2dnZjJycGl0TGFoUG5oS0dRZGlCbnBOU1Zyb1lRMlVXX3MweGotSnMzVS1wUnh6TThpanF2OXNpalZ2ZklTeGhGTmI3d3ZxVG9QVkJzeUZ4OWhBdlRnZzhyYnBjdFJjam1LWHpjVW9hWXdSag?oc=5) — _DD News_
 - 2026-12-16 · [Cabinet approves MSP hike for all Rabi crops for 2027-28 marketing season](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM010Q1plSVMwbHFvX0VleklEV2Z2Znk5RVZzVzlrUW43N09SUlNIWVVlTnlQMXktYkdrUXF0Ynhva0d0X3lDNXBnRVNYY05HaWFJSUZHbmRKSVVHU2FPNHRPLXdfUFNuZ3pTU2hjS1hZM29rWXVFQzZubm9pWDJYaGttYXNaeWt0M1k0eVBCS1FUT3U2bzdvb01RcWMtQW11?oc=5) — _DD News_
 
