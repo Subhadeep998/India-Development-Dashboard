@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,760**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 18 Dec 2026, 06:22 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 18 Dec 2026, 13:35 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
+- 2026-12-18 · [Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BSjJ4S1c3TjJ2ZnJ0cEZsTnVCSGo3V0RjdTAzT3VoUEpCZUZ0Z2RRN3NtSjlocHZsZXNza09sMVJITk5QX1dCVk5TSlJ1Q0ZXaUdlSkROdEhsYUxsZmxabVM3OWpxWWc2Wkdoc1EzNTVVb2RHQ3Y0di02aw?oc=5) — _Press Information Bureau_
 - 2026-12-18 · [Empowering Governance through Digital Infrastructure](https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzdCR2N0a1ZINnh6NmxPVmotMXpfT05hYjNWa2pjeGk0bXdocktFbmlSaHV6RHpLaGxTRVNvRURoNFlLckJSWjY0Wl9YQUM4ZU1rb3ZvR2h0WHQ4WUhnYzlQRkNQX0lXTktrTURtWWIzcjZncVdKWnJCVkpuMVZNdVY3dzhfZnM?oc=5) — _Press Information Bureau_
-- 2026-12-17 · [Prime Minister congratulates Mr. Gadi Eisenkot on becoming the Prime Minister of Israel](https://news.google.com/rss/articles/CBMifEFVX3lxTE5meDhBSHV6VmJhcTRjS0R4VllGbThSTUo2dGY2RXdTeDBtYkpVSmtHYW9hWGpKdEJ1Y1JGS0g4QTJNRnlMVjZCek5GWFY1SWJUZDN4cTRseWdsWWhIUFdvOUxWVzBsU0hMazVZcERDSGNPTEtIdW93VWc2bV8?oc=5) — _Press Information Bureau_
-- 2026-12-18 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
-- 2026-12-18 · [Former DRDO chief Satheesh Reddy elected AIAA Fellow](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEJBWE9yWnpzQ0g4bnhXdUhUbldTNnU0YUlMODZNRjR4QjMtaTRoOTJoX2ppZEJ1a1l3U1lCS1lDNFBiQWQ2WEFZb040S1c0MXhVYUVhNVl5Zjl4NFBrcXJjVVRHZ2pySFdLWmUxVDNCMl9BOTduaElRVDVoNlVDM3hrRFU?oc=5) — _DD News_
+- 2026-12-18 · [UP Assembly clears second supplementary budget demand of Rs 80,447 crore for FY27](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGJ3bTBITzI1M0c0bDdpT2FyaWJVVEUxc2gwRzZhaWRHU0dkeXhIVnZ5dkNDRWY5WGxXcnk4WjRxdWhWQlVQMUxxYXk5Z210ektoQkFOM3FmSUNWd3VGaWRiXzFHTXotUGdtSFE4M3FYUlR4U2o5YUVGS3dLS09QWnJCbmkxZUNyeTk3S3Boc3ptY1BwZ2xwYklHemR2S3ppUjEyRWVkekRXdw?oc=5) — _DD News_
+- 2026-12-18 · [India projects 7.6% GDP growth for FY26, nominal growth at 8.6%](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXVqRWdfTUV5eGRVU3Y1M2I5YWxXeTNTY1dQQnVZbjJGeEhJZGR4WlJadmxhTTl0WFlhRzhqaVo0TUR6X3dvdnpYYU1QcDdZWTkxVDd5MzZ1MUoxTHgyRnpMWmVJQm9CS2hLRkUyaDhUTFpvYnhoR2FHVlZvZjRLaXZoOG1QNlRPYkk3NXhSSQ?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-17 · [Prime Minister congratulates Mr. Gadi Eisenkot on becoming the Prime Minister of Israel](https://news.google.com/rss/articles/CBMifEFVX3lxTE5meDhBSHV6VmJhcTRjS0R4VllGbThSTUo2dGY2RXdTeDBtYkpVSmtHYW9hWGpKdEJ1Y1JGS0g4QTJNRnlMVjZCek5GWFY1SWJUZDN4cTRseWdsWWhIUFdvOUxWVzBsU0hMazVZcERDSGNPTEtIdW93VWc2bV8?oc=5) — _Press Information Bureau_
-- 2026-12-17 · [PLI Scheme for Automobile and Auto Component Industry Records ₹4,385.28 Crore Incentive Disbursement in FY 2026–27](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ycGUzNXFCOXA2MW1YVjAxMTd1NTV2eW5SMG1yOEFBdUlHSHdYajlYS0cydFhObmVvWmU1YzBDUG9WM0ZFM0wxa2FBbVhQU1pRSHBCLWQyd3FyVTktVlRDV01YQU04YzdjX2ZOc0c0bm42Tlh3Z2tkdTRLbmttQQ?oc=5) — _Press Information Bureau_
-- 2026-12-18 · [India will emerge as global hub for gems and jewellery: Amit Shah](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFZUejltUnZCdVlqZzBRaHNXRHVBVFBFSEJLMHhtVUJSTGNBTjhGZldUWENseGNHS3hzQWxmNENYQTJxenJROE1mRE1meHlIT0gzdmM5Z1RiQjlQTElITnVaWExId242azRkcENGZU5Qa3k2LVJ6OGZqaDF3Y1hlaFZxckNtVnlkdmY5MVhaVzFsR1JC?oc=5) — _DD News_
-- 2026-12-18 · [GAGAN highlights India’s growing aerospace and indigenous navigation capabilities](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXBfdVc1SkhxcHRTTTNrVUM2RXBjTlp2c2NKNG5jdjluZ29YMVFRdy1pZjNwazNoQzhCdS02Ukliem13MU1xYnNmUlVqb2YyNVlGd1hQWHNFajFhOGhtaGtKdVNTRVFvSTRnR1FTUWlYVXViNmN3QWl6VS1zSVhiMXQ5TEU4RXNFNF9LQVpYWDBEM2pIRmczYjZFMU1McTVPS1JtTXFoOWNzUQ?oc=5) — _DD News_
+- 2026-12-18 · [PLI Scheme for Medical Devices extended up to 2035–36; Fresh applications invited](https://news.google.com/rss/articles/CBMiiANBVV95cUxPNHdFQV94UTdnNGxsRUZsMUdibGd5S2tyeU1Tdm5mbUE0bUpsZWdvYlo5RTF0Ny1nVEw3WDZQMGJrLVN6bU4zUXY2dUZEV2dFc2RoS1I2TTQwVGM4aWJrd1F6Q2hsQVdwVDJOSHRiaGpINVg5Qk9lUlJnQnlyRkM2Y0ZJTFN1aEtWQ3ZvZ1hGV2ZUcm9pV2xkMkh1ZGphd2luOC02V1kzUEotekxmUkRlWXhKUUlNaVBPU3lnUXVLSGFJQTRNQ200ZHA4TDZvY2gyS1FMaWdNLWhHU3FlRGVNWGpUM0dQVWVKZFhBVFhRNnpTRExwNDhwcEhkellfSWZTVWg5Uk9LNE5JUkZMS0tEbGVyM0dJMVpELWFXbmpPVDlNNVlWM0pucjhQeGZBaGlWYVhKQV9DbERQTDFMMXNaTnAxdG13aDRQVE9UM1RNX0lNTWVsUHFkNFJ0REdkTHI4THFBNFlFbHRmYUlqczNYX3NRRklGcHE1MzJLX0ZwbDJZZTBwdTd4Nw?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing…](https://news.google.com/rss/articles/CBMi_gJBVV95cUxQcl94eEJqMG9PSHBLV3hsWU5kV0puMEFVMHRBa0VZeTlKYTNEbG42LUtTcW1Gc3FlcW5mUmhzbEJYREZ0QWdUb0VlMkhwNndIcHdnNG5rRUFjSXpuYm56TWt5MDRlMHdUQV94Nzg0UmFWczZlSXRIOXh0aEtEdThXN1VhcXVMVUlpZ1BmRy1UeDhqOGxmUGRxMDBWQmZ1eTMxMF9PbDB4dUl0cGEwa0hiRDZrTC1BTFdkY1NMV0ttcEZZMjR5dldvNThUOFkza2RZUFhmM0JLOURsbGo0azctV0d5aTBjZFEzWlM3QndhUWJPREhfLXN2d21lNWZ4TFNSb1RXUm1jYzl2TVVRMjZPd09GUTVYTm52SGgwcG85Y1RkZ3JWbUlDTy00ckFiLVo0MExTZTV6TFRwbDF6OXVCXzVqcWhVUFd1c3k5Z2hyeW1JZ19JLUtjeUNmYmRXN2t2LUE5ODl1TWZwTmM0Sm9KMWR1SDJteWpYWTcwZDRB?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [India-US Trade Deal to Boost Exports, Create Jobs: PM Modi](https://news.google.com/rss/articles/CBMiigFBVV95cUxOejBvb1BfOEp0cjVpbF9tRGU1cy13Y3BIN0FZWXFHRTY2QXNqellXSjA1OVBzM2xWck5HT2NaQ3hWdkgxdmM2aU1Jb3Z4ZzgyOU1qaU9vaFRrUDJneDFINUN0RXU5Z2xIeC1uZDRkdDlQdWFjclJ0ZVJYTnF4elh5RUJpajNBQ3RwcWc?oc=5) — _DD News_
+- 2026-12-18 · [PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFwN2R3U2NfNU5zTndlWkcwdXJOdXAzb3lWLWZrNmxTNzUtZkVxbUZMOGZrd3ZWVWk3a2tOWGktemlHaHhoR18wX3h4NHBPSmUzeUhIZFU1dW8talE4SVdSd244M0h0TDlLa1RINDVVVThyaGpfNEVYSG1pWE8wOFV6RkxRbXJkZmdFTjY5VjN2MFNUTWNDOVZkUzdIRDRVWDctdU9MQk16WUhuU0U3c1Fud2NhbE9WTnJlTw?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-17 · [Joint Press Release following the India-EU Leaders' Meeting](https://news.google.com/rss/articles/CBMifEFVX3lxTE1FWjFzX1Roc2U3ZHcyUVo0OWRnWWpwOTdHTzNoMkpOZTJVWWd0b3Q0WDBTOHdhaGRGVEtzakgtckY2dGVCanZXak5ZM1FyNkZvRnYzSG43NDE1c08wQ3RVVGk1YndyR1ZxUkZBck1QOGFFS3NMeFRMUGVlOXY?oc=5) — _Press Information Bureau_
-- 2026-12-17 · [Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy](https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZUJnb2RySVJaaWxKUGNPWWcxZi1JRmlXRVpFUmZMVDRnRVd5ZU5ZX19rTHZKNXdnSUk3UWZaR3ZzU041Zm5fdkpiTkdDU2NLbGpWRkFVUkFha1FZYXlDTTZDMmZzX1lzSnY4?oc=5) — _Press Information Bureau_
-- 2026-12-18 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
-- 2026-12-18 · [Former DRDO chief Satheesh Reddy elected AIAA Fellow](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEJBWE9yWnpzQ0g4bnhXdUhUbldTNnU0YUlMODZNRjR4QjMtaTRoOTJoX2ppZEJ1a1l3U1lCS1lDNFBiQWQ2WEFZb040S1c0MXhVYUVhNVl5Zjl4NFBrcXJjVVRHZ2pySFdLWmUxVDNCMl9BOTduaElRVDVoNlVDM3hrRFU?oc=5) — _DD News_
+- 2026-12-18 · [Vice-President addresses Valedictory Session of Bharat Renewable Energy Summit & Expo 2026 in New Delhi](https://news.google.com/rss/articles/CBMiekFVX3lxTE1mY2o0Z1A4TTVBdGd3azV5UnpLZFFLbS02UXotVHViVE9JSUlVM25wemZIOVVTQUlBV2VXSmtnLVUtdGs2ZEFid2lNbVBvRmlpZ1NNelF5SlF1SUw5Yml2ZWxPV2I2R0ZtY0F6cHYybEZwM1paRkxUbk1R?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [PARLIAMENT QUESTION: Major steps taken by Government to discourage and mitigate crop residue burning](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnlDTEt0YUhuMGVrV1k1X3ZXZTFXMEVUS2JYRnhHUFZBOTUyX0VrYzM3LTVpSHBhVk92VFQ2OHJxRFo4b2pMUVU5VWU0SXQzckR3RklWcmNMcndNMVA5X1kwRHRyQkJSX1dpUWJYMHlxSjNfV3lkSHozckVRMDV0S2pn?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [ICG inducts second indigenous pollution control vessel ‘Samudra Prachet’](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQjhaM004cnR6X1dQcTVENDJBdHRBOHZmSGxDc0IxUDhWeTM1Zk92UjhxNnkxTTFJcjM1ZmF6ZmhNQnZqbmVvNlVvMDBXczNEU0NwZGtqU2Y5ZjJyTWFCSzVMWGJubFRNU1VpYzVWS0FPVHllU0g4eUQ3UVZpc0ZObmM3M0IzdnNkdEFtbVB3OFBvY3FsNjVFLTFDZ2I?oc=5) — _DD News_
+- 2026-12-18 · [National Seminar Backs Cycling-Led Mobility to Cut Emissions and Improve Urban Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlJ0aU5zM2JhRFJqbk5qc2hoZFctUGF4X20zNk5uT3B3c0pfRUFhRFZhUzFKYXR1QTNON1hTbWgwSVRZZkhZQmdaaE9UNEpwSnVoTi1rTHd1R3pTZE1IWm9MMEg4OWVnR3pIYWVydG1ibS0xZTlHRHpJZVdjbHduSmxTbEpsc0FPcGJwNEh4bWF3VGF3T1ItMTZBd0s3bktKRlpDajdRQnk1M05FaTdJSw?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -103,8 +103,8 @@
 
 - 2026-12-17 · [AIIMS Madurai Set for Major Operational Milestones in 2027; OPD Services to Begin on Pongal and IPD Services on Tamil N…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FZWxCZTF3V01FN1UtbGpadkw3cFc3ZF81M1RaN3pNSHJKNC1ScHlpWEtuUExyQWlyRFc1YnBSNlRvZWtwVlRaakZVejViZG9nWUNIWE9PbXJWTlplMlMyb3REQnMtZlNY?oc=5) — _Press Information Bureau_
 - 2026-12-17 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5) — _Press Information Bureau_
-- 2026-12-18 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
-- 2026-12-18 · [Former DRDO chief Satheesh Reddy elected AIAA Fellow](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEJBWE9yWnpzQ0g4bnhXdUhUbldTNnU0YUlMODZNRjR4QjMtaTRoOTJoX2ppZEJ1a1l3U1lCS1lDNFBiQWQ2WEFZb040S1c0MXhVYUVhNVl5Zjl4NFBrcXJjVVRHZ2pySFdLWmUxVDNCMl9BOTduaElRVDVoNlVDM3hrRFU?oc=5) — _DD News_
+- 2026-12-18 · [ABVP’s Odisha Poll Victory Reflects Youth’s Support for ‘Nation First’ Ideology: HM Amit Shah](https://news.google.com/rss/articles/CBMitAFBVV95cUxORGVGbUFKWUxnd2doOE9rSF9VUnk2NWtCdWFsWVBVUVVuZi16OE9XaVA0OThjc0FDVG1FR0hnUTQ4bGZES25LM2hITUozbF9CaFJYNHlRWDdhWTRqTi1BSjJ2SjJKc2xHLWxQSF9OSXdkWEZKNVJ5UFA2U0d2dzVWSUpZZkJQMWhKR2JXYVRUQW90Q0FtSEdhS1diZngyZXcwWmtBdW9vdmFGdVVHd3ZqaUFoVWk?oc=5) — _DD News_
+- 2026-12-18 · [Bill Gates arrives in Amaravati ahead of AI Impact Summit 2026 in Delhi](https://news.google.com/rss/articles/CBMingFBVV95cUxOcWQxRE94MUp6MldTVUEybWpQNm1hODRreFI2X1VqRGplZ0U5YUVvc2FkZEUzTnJXekd6dlNBSVFlQ0tzZlJBNFQ0Zi1DUkNXcDNXcldWR05mOW52c196ZkcwcHZLb0hYeGtUZTdUWEdLMngwZ08tcjZSSThDTEMzblBEUGNGT2YzYXN5aXVOZnU2dDJhTmJHYkVpMzJWdw?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-17 · [Year End Review 2026: Ministry of Culture](https://news.google.com/rss/articles/CBMifkFVX3lxTFBheXNMUFM3eVhIaGtpeFB3eFYtb2E0dXVKcEZQeWlHVGk1d0xzWEFhbU1OVDhzS0ozNVpNRVczelpMWkUzRmEyRVE0M2dpRFFRVDVDOXc0TWt5RFZSemxGUG14ZlgzWVlSMzhFemk1dnJFUUpNV2FRc1FHWmN1dw?oc=5) — _Press Information Bureau_
-- 2026-12-17 · [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5) — _Press Information Bureau_
-- 2026-12-18 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
-- 2026-12-18 · [Former DRDO chief Satheesh Reddy elected AIAA Fellow](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSEJBWE9yWnpzQ0g4bnhXdUhUbldTNnU0YUlMODZNRjR4QjMtaTRoOTJoX2ppZEJ1a1l3U1lCS1lDNFBiQWQ2WEFZb040S1c0MXhVYUVhNVl5Zjl4NFBrcXJjVVRHZ2pySFdLWmUxVDNCMl9BOTduaElRVDVoNlVDM3hrRFU?oc=5) — _DD News_
+- 2026-12-18 · [Prime Minister Shri Narendra Modi participates in Janjatiya Gaurav Diwas programme in Gadchiroli, Maharashtra](https://news.google.com/rss/articles/CBMiekFVX3lxTFBGZ0pYNXMzNzZ1R0RneUJsdVZINmQxcFhjckg0TnNnUmI3dmExZExRdlh4RVJ4X1F1UDdNM0dGUUdDa2RZUE9yaGdLX0JDU1Vqd0tVa2Q2WF93bFFxaFRMNTdjQUNaUG91OC1DQ1lOd3hIbzF1cm8wUUd3?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [PM-SETU to strengthen North-East's skilling ecosystem through industry-led ITI transformation; Tourism and Hospitality …](https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYW5EUTdEYlIwRWNmUnN5WkpVRkNpN1pqYXVEYUNsbVBkSE41ajdSZUxwMWJsdUp0NFB6dmprMDFWdFB6WGdCc1M1MVFKckExTExHR0l2SVhZVVhaSGw2M1RtRzAyYW5mYk94bjE4a0lpd0dMNTBjQ2JUNHZQdw?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5) — _DD News_
+- 2026-12-18 · [State Tourism Minister Shankar Ghosh](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KbVRWeEk3QmFhX3A4ZFRRTUtUajVNUEVBLXZzRmR6VWlfVTNRTHZDY0pmRVEzdHN0MW9uT0Z6cTM3akc4ay1wSzc0NkR2Ui14T2lnYkZYaHJLWEYtSkd6dlR2Z1B5WlVUdFVuOFlxcjlmUjQ1?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-17 · [APEDA Facilitates First-Ever Export of 5 MT of GI-Tagged Tulaipanji Rice and 8 MT of Gobindabhog Rice from West Bengal …](https://news.google.com/rss/articles/CBMifEFVX3lxTE44Vkw4NXBURHNiVm13aUZyQ2ZKdmJxV1lsb1RNdmtiM2xjaGFTNXFMYVFKNkx6Y29JTXhLODd0QWFWUkJKZ0hOakFOUE4ydzFEbWhHb0ZFcEZpdjBjci1KYlEySTBfNFRVYmxaNmxUZnppTkZLVjFzOFdQMl8?oc=5) — _Press Information Bureau_
-- 2026-12-17 · [Union Minister of State For Agriculture and Farmers' Welfare Shri Ram Nath Thakur participates in Khet Bachao Abhiyan i…](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWctUV9HOEM0M1JsUndoalVlR2x5NERkdWpGbHRwcFhKdDZ0TTY0ZXNJR3EzYldrb0hnNXE4X1FXdERyQXBGOERXM05YSy16R2RZdUhkWmhXeWxSdFl5b0J2WGZ4ejNmTVMya19Vbm05Vkd2TjQ2blNuc2hodWw0RA?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and re…](https://news.google.com/rss/articles/CBMie0FVX3lxTE5zSmctbWNzeFJwZVZ1UWc5T1ZxWXRuQ0Ixd2dLVmU3VUt0UVZOai1EUXJkUmJSWUdJUmREV2QwOGxCaUZyYnd2QXVkV1FqV0syb3pwTkM0aE1uWWEzT2piX3owY2NvYXdLRG1yaUVaejVzSmN4d2VSZ3lGMA?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [PARLIAMENT QUESTION: Major steps taken by Government to discourage and mitigate crop residue burning](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnlDTEt0YUhuMGVrV1k1X3ZXZTFXMEVUS2JYRnhHUFZBOTUyX0VrYzM3LTVpSHBhVk92VFQ2OHJxRFo4b2pMUVU5VWU0SXQzckR3RklWcmNMcndNMVA5X1kwRHRyQkJSX1dpUWJYMHlxSjNfV3lkSHozckVRMDV0S2pn?oc=5) — _Press Information Bureau_
+- 2026-12-18 · [‘India first, national interest above all’: Shivraj Singh Chouhan hails PM Modi’s 4-nation visit, trade deals](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVV5NXZfTW0wLWI0LTRHTVJ3YTdRUkFyYW9pOVB3dUlPWTZzVHRpTEJTdGRiZFFsZ2M0R0NjbXlIaHhFM0tqY2ZmdnhEZ2JLVDBRMWIxN2E2V3FPMmY3emRFT28xa3BCckxINzROVkVLX2dtbDg1RzducVRDYUdCZG84dnMzUnhrbWFvSVc3UXlyX3QzNThaLXFVMTFJUmhtYURwUlBoOWtDVnVtUGFSY3ZHWWVGVjYtWTBDNURMNXNEdUYwOFVYUA?oc=5) — _DD News_
 - 2026-12-18 · [Cabinet approves MSP hike for all Rabi crops for 2027-28 marketing season](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM010Q1plSVMwbHFvX0VleklEV2Z2Znk5RVZzVzlrUW43N09SUlNIWVVlTnlQMXktYkdrUXF0Ynhva0d0X3lDNXBnRVNYY05HaWFJSUZHbmRKSVVHU2FPNHRPLXdfUFNuZ3pTU2hjS1hZM29rWXVFQzZubm9pWDJYaGttYXNaeWt0M1k0eVBCS1FUT3U2bzdvb01RcWMtQW11?oc=5) — _DD News_
-- 2026-12-18 · [India to host ICAR-CGIAR Science and Partnership Week in April 2027](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFRJNmx4SHNjZzNfMTN4eWJidnV4eDlGZmtaMi1oWHd2SHRoSGVqYldUaEVZTHE3S0NCZXB4aER6blZNUlhjcUtTS0tRT0E3UXNpNi1GeXVfVlg3SUNBSFp0dUFucEs4SWZaa0gyRkZXb1dSamNobDh6MUFKUGFfX3A2MGx5d1RrUkk2dVdVYnNQX0R0RW9JZA?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
