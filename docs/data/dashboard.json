@@ -1030,7 +1030,7 @@
       ],
       [
        2022,
-       2360
+       2370
       ],
       [
        2023,
@@ -1038,11 +1038,11 @@
       ],
       [
        2024,
-       2550
+       2560
       ],
       [
        2025,
-       2760
+       2750
       ]
      ],
      "series": [
@@ -1172,7 +1172,7 @@
       ],
       [
        2022,
-       2360.0
+       2370.0
       ],
       [
        2023,
@@ -1180,11 +1180,11 @@
       ],
       [
        2024,
-       2550.0
+       2560.0
       ],
       [
        2025,
-       2760.0
+       2750.0
       ]
      ]
     },
@@ -2190,19 +2190,19 @@
       ],
       [
        2022,
-       24.0401716365956
+       23.9856438848418
       ],
       [
        2023,
-       22.354801966733
+       22.2860785803656
       ],
       [
        2024,
-       22.0639816354399
+       22.0777871635234
       ],
       [
        2025,
-       22.2630410669804
+       22.2061915674267
       ]
      ],
      "series": [
@@ -2332,24 +2332,60 @@
       ],
       [
        2022,
-       24.04
+       23.986
       ],
       [
        2023,
-       22.355
+       22.286
       ],
       [
        2024,
-       22.064
+       22.078
       ],
       [
        2025,
-       22.263
+       22.206
       ]
      ]
     }
    ],
    "news": [
+    {
+     "title": "7.5 Per Cent GDP Growth",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85eDlPQlpKZWE4VkFDcjBKVm1XTG55WTk0VHFoNkZnMkZ3a0NlU1J3dXYyX3ZrRFpfaFA1VUpJdGFLQnNEWHdCOGN2Zzl1R3RQWjN1QnpOZ1V3OTl6MlJOZU9waw?oc=5",
+     "source": "DD News",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "USD 1 trillion export target",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtODEyeHBsR2t0cWhQUm5kSGJwMmRWYkp4dFlSWTFGNDA1bnVaWFplV2xCamVoQlpjT04teGZMZnI5b29wZjk5ZGFJWlhCa1kwSHJmZGNYY1NSZmNDUVFkZjlXNWU5YVhTZlE?oc=5",
+     "source": "DD News",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "MSME sector contributes over 30% to India’s GDP: MSME Secretary",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFJFUVd1YndSQklWZlVHRHp2czQwVjh1eE1RS3lZdnFYaHNLekl5RzNxQ0RlNTgwRFJFb3ZGZ2RBZWtsaE1DYTVLNDdmWkFjYjhwZTh6d3NBaUtYUmk3N3gxeVlOMDdBWFJhLXpLaEJQc01VNXRWbDhiOHRDcTc0eHUtbDhNc2dCZWNFVEN3MA?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0t3VTdodFJ1bFpKYnVOQzRCcGYzYkNSY01pQldYelQ1SnNzdmtHdERrdU9ybW1WaExabnpiX2tYMy1CT3M2X0R2akRzZ1NpczhtcUpWNFExZWI0YjRiQWtBVzRveWlrcGhCeWJ1QUlILWtoMUpWX0dKcjhCVm9MZlp5TEhnTlMtVU1uVTNIbWhZblBDU3ViSjFOWDVlMVVTR1hfMTV4eHpieG9nWGxVbm5XRVR4dXptNV83RQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "FM Sitharaman chairs pre-Budget consultations with states, UTs for Union Budget 2027-28",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGZKbDREMmg4X0NIQk9paDBwTGVnUE1zZkFiZXJRektUM1M4UUJqQ19SeWdKSmZQaU05REdFQnBtcUlRU2R2aVBJTnNqYW5oLXhidXNQWFowVDFIUTQxWmhVRVFHRDZRTC1aTUxibW8yaU1BdVRQS3EwMXJJN0dBVW82R0J4T2g0aWRsNDk4ZmRNdzdPN2x3c2V4ekFmbzQybDEzM0ltSjZGdV9QV0tGaC13?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
     {
      "title": "UP Assembly clears second supplementary budget demand of Rs 80,447 crore for FY27",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGJ3bTBITzI1M0c0bDdpT2FyaWJVVEUxc2gwRzZhaWRHU0dkeXhIVnZ5dkNDRWY5WGxXcnk4WjRxdWhWQlVQMUxxYXk5Z210ektoQkFOM3FmSUNWd3VGaWRiXzFHTXotUGdtSFE4M3FYUlR4U2o5YUVGS3dLS09QWnJCbmkxZUNyeTk3S3Boc3ptY1BwZ2xwYklHemR2S3ppUjEyRWVkekRXdw?oc=5",
@@ -2357,38 +2393,26 @@
      "date": "2026-12-18"
     },
     {
-     "title": "India projects 7.6% GDP growth for FY26, nominal growth at 8.6%",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXVqRWdfTUV5eGRVU3Y1M2I5YWxXeTNTY1dQQnVZbjJGeEhJZGR4WlJadmxhTTl0WFlhRzhqaVo0TUR6X3dvdnpYYU1QcDdZWTkxVDd5MzZ1MUoxTHgyRnpMWmVJQm9CS2hLRkUyaDhUTFpvYnhoR2FHVlZvZjRLaXZoOG1QNlRPYkk3NXhSSQ?oc=5",
-     "source": "DD News",
+     "title": "Government aims to establish MSMEs as backbone of Indian economy: Union Minister Jitan Ram Manjhi",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc21nd2wtYTdqeEIxQkNSZnpTbUVZYlJ2TDJ4SF9PaHhlR0d4eWprQjF4SHBqTW5HVlBOQlJwMGlwWXg3STJycWM0ckJYWGIxdW5VTGVLRVR1VG5uTmFSWG1zTGp1SmpwZmFFTHpQMzB0MmRwckxJa2ZyMTczVzJ5LWRmWDI1X0xNeWNKN2NNc2ktcFhSb190bkNSd3JRQmxxQjdUaWxFM0RuS1RmR2dpOElPY0pxWVM1bFQ1cEdDNA?oc=5",
+     "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "NMP 2.0 could add ₹40 lakh crore to GDP over next decade: NITI Aayog report",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSmdxQ2RzaGFwajhlQ1hCQ0wyRC1SUmhqbzFia0ptN1A1c01RY0FZUEJKVXJkUk1Zd2Rfd1lwYk05Q0taazc5cGlhblZTY2QyS3c1am1GSHZHc1hZaHJjc2xEU0otNW4wVlAwSjdlU0tSYXVEY1ZpX2twNzgtV1lSQjExTlhrbkl1YkFYTVdQbkpnclVqcXI4amxKbnB6bkFYOEk2QWU1em12UzFt?oc=5",
-     "source": "DD News",
+     "title": "Wholesale inflation eases to 11.92% in November",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5",
+     "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "Sri Lanka’s Economic Growth Slows to 2.6 Per Cent",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qMzJQQ2JDazd6dVhWZWg0WmJlNm9KNXV4d0RuQnF2cWdjby1yR3FsU01OcjNjY0R0SEtENXljMC1uOE4tSEp6SWM1akdnZW4xRmtUZXJ4aWtlb0NmaEFmZHY3djBXWmJEWWstbDdRQU15QXE3TTFvLWQtUVJNSHc?oc=5",
-     "source": "DD News",
+     "title": "RBI minutes signal no immediate rate cuts amid elevated inflation",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5",
+     "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFwN2R3U2NfNU5zTndlWkcwdXJOdXAzb3lWLWZrNmxTNzUtZkVxbUZMOGZrd3ZWVWk3a2tOWGktemlHaHhoR18wX3h4NHBPSmUzeUhIZFU1dW8talE4SVdSd244M0h0TDlLa1RINDVVVThyaGpfNEVYSG1pWE8wOFV6RkxRbXJkZmdFTjY5VjN2MFNUTWNDOVZkUzdIRDRVWDctdU9MQk16WUhuU0U3c1Fud2NhbE9WTnJlTw?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Jammu and Kashmir’s Connectivity Gets Major Boost with Rail, Road and Airport Infrastructure Projects",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkl2LWZmZnZ2akI5SXBnSzVtdHMyOVRPcEFsdDZwNWZWdmJqVU9kT3pIM0dRVWRKQjl1bEU5NkNMVVc0N1YyS18tY1p4a1hVZ1JTcFI0NldpOF9YWG5lckMwMkdBdnhHMG0wUnEyaWNza0trRUJUSHFiQ0hTQUZIWDE4TXFkMV9Ub0JkUWhZb0RPWkJzb29rU2lKUkdGTW9zdU9UcmJtbnJ6amZKTG9SU0dpVFAxRnVORi02WFNsWkZwMFk?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "MSME sector contributes over 30% to India’s GDP: MSME Secretary",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFJFUVd1YndSQklWZlVHRHp2czQwVjh1eE1RS3lZdnFYaHNLekl5RzNxQ0RlNTgwRFJFb3ZGZ2RBZWtsaE1DYTVLNDdmWkFjYjhwZTh6d3NBaUtYUmk3N3gxeVlOMDdBWFJhLXpLaEJQc01VNXRWbDhiOHRDcTc0eHUtbDhNc2dCZWNFVEN3MA?oc=5",
+     "title": "Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat | Akashvani News",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZUpob0pxUGR5aEpDb1BxaEd0SWVtZlRIMl90UG9ZZndQeG1pLVhzc0dGdmM3djdqbkx3VDkwcTgxUm9TVDNTWFcwRXE3V19WRTVvaTVLWWZsTGtxZHNqaUFiT0VBSDFFbzN5R3RFYmxVamtYVkpQS2pkd3ZRdmZ1Z3pNVVVDcmZlLUNfbUZrQ0JoYjUteUZoMkxBbWl4Ymd1UEk1ZmJYUmRZR3lYQVJCNlBWanNNdVJPaHpGbkFPLXlRbkVHaFZITTJhazdGenM3NkZaaUM1M2VjTVJlZmVxLU9QMWFScl9BYXRBcVlBeVA5YmVRWHcxQnZ5SnRkblpEZElkRElRSGI3RmlU?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
@@ -2397,33 +2421,33 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS05mZTktRHR5QWk3VGMtTENEYUlyc0psWHY3NE1qQ1o4T0VNQzBLNG5hdUljNjZKeTRIOF9RZExzbHZOajlFREdGMTRJendnNWZBQkMtXzhEU1lEck9fZVJEN3NnRjRjWUpVeGxzQVNacmpwV01kWlNRUGJ1QTktSXdXOFNMOS1ibzV3ZFQwT0RpN1I0UXJSWXR1Tkp4YVlVcENUWWxRYmtUN044czFV?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
-    },
-    {
-     "title": "Government aims to establish MSMEs as backbone of Indian economy: Union Minister Jitan Ram Manjhi",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc21nd2wtYTdqeEIxQkNSZnpTbUVZYlJ2TDJ4SF9PaHhlR0d4eWprQjF4SHBqTW5HVlBOQlJwMGlwWXg3STJycWM0ckJYWGIxdW5VTGVLRVR1VG5uTmFSWG1zTGp1SmpwZmFFTHpQMzB0MmRwckxJa2ZyMTczVzJ5LWRmWDI1X0xNeWNKN2NNc2ktcFhSb190bkNSd3JRQmxxQjdUaWxFM0RuS1RmR2dpOElPY0pxWVM1bFQ1cEdDNA?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Maharashtra Sets Up AI and Cybersecurity Policy Taskforces to Boost Digital Economy",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUklsT3Q2WXBITndvd09VWUNYN3lhR2dxVWNDT2hkX19rWmNfOXZDZGVUeDFCTkNOa2lBUGFHRXU0SktoeGVBMjFndnVhQnhzaG1XTVpwUllYeVRuN1VFRGVRUkl3dkJWVmZwZXNoSEVLZlI0M3NvQTduREVpUmVPSGZPVTBxMk41Q3doNS05Rm1hQVNuWWdtX09ubWk4eVpzamF2eUJ5NU1pa0Uwa0E?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "News On AIR | December 14, 2026 5:16 PM",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2NRSnQtVDlqX245bXc0WHFqZHVPY3VUNzlYME4yUTdqMWlSYzRPTFVUOE5oM3JvWm5fME9CVjNhLV9haTIwTU0zRE1wOHUzQ251UWZSQlVMT2JmTGJucWYwZnhwamc2WHA3WGRqVm1NZHZCZkZaNkt4TG5uMzhLVXpNdXg4a3REYmY0c3dXZ3VlR0ZqeWNNZUlB?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "FM Nirmala Sitharaman chairs pre-budget meeting with State and UT Finance Ministers",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjlHSW5sdHExbW9oa3ltQ2YzdDJla1BIUFlwWTFZdWVmMV9aMkxFaUNBUEpZVHp4WWp3TTJCSTNBTXRGUlZSVUpZTkFaMTBiSFJWR3JWVTBnQWVvS3RCSXdxMzRvUFJ6UjZ6dnA4c3VLYmV4LUd2emtmWUpUR1VjRXh5Z25yYlo5MmZYZmo2TVAwaEt2OXotN3dMUThyZW9xMWZLcXotbDFsUUd5TlE?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
     }
    ],
    "pib": [
+    {
+     "title": "DRI seizes over 6 kg foreign-origin gold worth Rs. 7.77 crore in Maharashtra; two gold smuggling syndicates busted and five persons arrested",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYk9kZlh1NzJHWGNWaWd6S3BBSG1nZ0N6cGJobmRUdVZtU1R1a1p2aGtBQ1dTb3BvMXJwV21IWDBnZTlCOUZfcFRTYU9MM0hjNThJa1lRbENmS1lVT1FzOGpaSmtCRTRUUXQxNDZNdVI2bWNtZHQyMERZZGJhVUh4Wg?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "INVESTMENT AND TURNOVER LIMITS FOR CLASSIFICATION OF ALL MSMEs TO BE ENHANCED TO 2.5 AND 2 TIMES RESPECTIVELY",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lU1Viay1zV0k5Y253V0hMdmt5VkxCdTFxXzgzNGpIY2NFMlAyR0YzOHQxdE9JR3Y2MTVGUTFfeFFOMmk4emdfVVc3RERhS0hsMzlSMkxNUk9qT0IwOGJrSTBHVUJkeEJZVENTNWRBTDlxYWRsWUxuSHoyM1pHdw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "NEW CORPORATE AVERAGE FUEL ECONOMY (CAFE) NORMS NOTIFIED",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbHFoWXZvOHFMdVYtQ3hIUkNUVFlMUXRzUmFRZTM0dllmcjVqb2hqX1J2YmJkLUI2RDYtdzdfUzRNVmg2dlE5cWRrQ1FDNHRKTXVmUUxqVk1NbWI5VmxnSl95cWMzcU5hZm5TQ1RnbGM?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "First Regional Workshop on Implementation of Sixteenth Finance Commission Recommendations for Rural Local Body Grants to be held in Goa tomorrow",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY21jN3AtSWtOdE9JaHNLWWhtQVg0bUpUbU53V3VDN01UR2xiLWJiRXRrNi1lTXNXT1VUMktPYVZYMGhyWWVWZkc5SkR6NmxydFBvWW4xNGhPMTVNVXNPTjhYa3UzVzE2Wkk1TE5qQ2ZQblJvMV9FTFpfZXhmeGdxRzBhS2U?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
     {
      "title": "Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BSjJ4S1c3TjJ2ZnJ0cEZsTnVCSGo3V0RjdTAzT3VoUEpCZUZ0Z2RRN3NtSjlocHZsZXNza09sMVJITk5QX1dCVk5TSlJ1Q0ZXaUdlSkROdEhsYUxsZmxabVM3OWpxWWc2Wkdoc1EzNTVVb2RHQ3Y0di02aw?oc=5",
@@ -2431,46 +2455,22 @@
      "date": "2026-12-18"
     },
     {
-     "title": "Empowering Governance through Digital Infrastructure",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzdCR2N0a1ZINnh6NmxPVmotMXpfT05hYjNWa2pjeGk0bXdocktFbmlSaHV6RHpLaGxTRVNvRURoNFlLckJSWjY0Wl9YQUM4ZU1rb3ZvR2h0WHQ4WUhnYzlQRkNQX0lXTktrTURtWWIzcjZncVdKWnJCVkpuMVZNdVY3dzhfZnM?oc=5",
+     "title": "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE SECOND QUARTER (JULY-SEPTEMBER) OF 2026-27",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oM19VSmtfM092dzliUVNyX3VWWnJfQ1JGN0RITmtwMlFBcndOZkdwVXpHTWlUdzRxX3VmRVJ1ZGVjd1JtdU1FbUpWc0xYT3VGLVBuWTBFR1dNcXZ2ZFM5U3M5ZndOZ2JFLUtzU2RTN0szY3FuWUZEaHpScFF1QQ?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
     },
     {
-     "title": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGo1RnpWZmdTUWpFVzNQdGJJN0F6Umg3Y1M1UWR0YjRRTVFhUjVDVWhVS3hOQ1llNVBwQXdvcmoyS3JlRklxWWxCdkNvbllCMk9oVVZ5LU5kVndhRXNOOVZNQnFMV2pla25HQ290aG5Gc055ZkR5aXF4eF9TaXROUnV3Q1ltQjN3NVZaODdsMFB2UkJSNU1ZMkVxMEVNd0xBS1dMTUxn?oc=5",
+     "title": "Union Finance Minister Smt. Nirmala Sitharaman concludes successful visit to Singapore, focusing on strengthening investment and financial cooperation",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvT2xrelpjZmd4dFNTN1NvblFSSjBHVUcwZ3Fad1ViVWZoeHZNSXBobmZzMnN4X3h3bjVQcnhnWVk4ZUNvdi03d2pnWEVOWnJqaXgyUWNfcnItMTZiOGowSl9fZ0hzTVdUMnlpOGF4VDFpb1Yza1FWRV9pb1dZQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mQXZTQTRLR1VmM1pCMklPNjZEeG9pdmhMeDRJN3Mzd1BvQldRMENSLXhDNEh3d0JUVkJlMGtBc0lvYlF5dExiVFFUR0Foc1lNajI0QldlN09YMzhjQ1hneXdqQmE2Uk5NQ0JnSHRDcWRPb05IRDFzOWNn?oc=5",
+     "title": "In pursuance of Union Budget 2026-27 announcement, CBIC operationalises comprehensive reforms for e-commerce exports and courier trade to enhance ease of doing business from April 1, 2026",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU09WWWNiTDRsWkV0ZENCbW9vTWVBQWU5N2pOYlpFRmVuY2U2SEFTbl9VZmZjOVBpMXFTV1hFNGlSZ2RkQ01oRnZ0Y3dBWDdka1ljMVFwM1J1QzE5Vlo3Vy1oNkFxX2pkdktBUjE1N2R4TkJCLWlPeGE5a29zemZFOUppQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Department of Expenditure Year End Review 2026:",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XUzYxZE9FbkRBbHJseGlTb3JLQjFvX1FIdTJIdGdZSTg5MEpkcWRveUp6SXNCZnE1WkpOb1ZtOVI2RVYzNXVpalRVT3NRRDJGYmFmZE9GT1VhOGlBUVBsOFVjRG51N3paMEpnOUxwZXBYODhwajhSTFM2VENSUQ?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Manufacturing Momentum:Building a Self-Reliant India",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Ministry of Culture Convenes \"Creative India: Collective Possibilities\" at Bharat Mandapam, New Delhi; Invites Partners to Build India's Creative Economy Together",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IMU1SazhQSWxpaFZqMWRKLXg4d1dkNWNEa0xLdTF6bm82THBoZUJmUWxPMU83Y3RkNTBsM25weXJ0TWc0NWxCNktHQ1MwSER6ZGppbExyVmQwaXhINmhyTEJGX0ZwLVdzd3hpUmxKSkt6QlFEM0VQNnVUakJhUQ?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "PARLIAMENT QUESTION: INDIA’s NDC TARGETS",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMHAxRXBGLU0tQ0QxLVBsRVFXWENqbkM3X2I4T2Vyc1pielF0YUFVQTJoTkpaVjctbU9XV18wZFJnVVNINU95cEJrWmxfU3ZPaXRGZzhMcDA2WU50QzBEcTE1ckhGOGxBVWs1Sml4Z3prRUNsRXc1NnJVcHR6dWhNVngxVQ?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ]
   },
@@ -2929,19 +2929,19 @@
       ],
       [
        2022,
-       13.3327202623974
+       13.3049903740366
       ],
       [
        2023,
-       13.312843875072
+       13.2738094535561
       ],
       [
        2024,
-       13.1392199491326
+       13.1600524772311
       ],
       [
        2025,
-       13.4710550684648
+       13.5234340415156
       ]
      ],
      "series": [
@@ -3071,19 +3071,19 @@
       ],
       [
        2022,
-       13.333
+       13.305
       ],
       [
        2023,
-       13.313
+       13.274
       ],
       [
        2024,
-       13.139
+       13.16
       ],
       [
        2025,
-       13.471
+       13.523
       ]
      ]
     },
@@ -3936,126 +3936,126 @@
    ],
    "news": [
     {
-     "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejBvb1BfOEp0cjVpbF9tRGU1cy13Y3BIN0FZWXFHRTY2QXNqellXSjA1OVBzM2xWck5HT2NaQ3hWdkgxdmM2aU1Jb3Z4ZzgyOU1qaU9vaFRrUDJneDFINUN0RXU5Z2xIeC1uZDRkdDlQdWFjclJ0ZVJYTnF4elh5RUJpajNBQ3RwcWc?oc=5",
+     "title": "USD 1 trillion export target",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtODEyeHBsR2t0cWhQUm5kSGJwMmRWYkp4dFlSWTFGNDA1bnVaWFplV2xCamVoQlpjT04teGZMZnI5b29wZjk5ZGFJWlhCa1kwSHJmZGNYY1NSZmNDUVFkZjlXNWU5YVhTZlE?oc=5",
      "source": "DD News",
-     "date": "2026-12-18"
+     "date": "2026-12-19"
     },
     {
-     "title": "PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFwN2R3U2NfNU5zTndlWkcwdXJOdXAzb3lWLWZrNmxTNzUtZkVxbUZMOGZrd3ZWVWk3a2tOWGktemlHaHhoR18wX3h4NHBPSmUzeUhIZFU1dW8talE4SVdSd244M0h0TDlLa1RINDVVVThyaGpfNEVYSG1pWE8wOFV6RkxRbXJkZmdFTjY5VjN2MFNUTWNDOVZkUzdIRDRVWDctdU9MQk16WUhuU0U3c1Fud2NhbE9WTnJlTw?oc=5",
+     "title": "Canada commits $250 billion FDI in India over 15 years under CEPA: Piyush Goyal",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOF9ENmVuQl9kUWhXcDhiVEMtcDg1NHllU3hOMEE4NV9lbnRjY05JbnkzT2F4Ql9HbE9UMXVXaUU0d1g2RUxreFdyb2lnTzkybnExd2FvamJnMWVnSUJrbjVBTVUzY2NORnBMaFJCVlU4dURJOTc3RnF6RUh0ZXgwV0poZ1FyYWdMRkdTS09JOGdySFdwMVRjdWxjVnBZNVlmU19xQmFR?oc=5",
      "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Government Approves Rs 11000 Crore Plan",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpZVI3aThUX0xUTXEybzBnclJuQjZLM2daWmlRWjA3NHBYRUxSdExZbnJwQWZCdW9fX3FvUzdCcUNzVHlCWEpqYThfdXF4TW1MTVBjWl9WX1pvMTZhR2hLZ2ZsTE1BSU5mVURmM3ZBblpKRHNHWVJFOA?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India will emerge as global hub for gems and jewellery: Amit Shah",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFZUejltUnZCdVlqZzBRaHNXRHVBVFBFSEJLMHhtVUJSTGNBTjhGZldUWENseGNHS3hzQWxmNENYQTJxenJROE1mRE1meHlIT0gzdmM5Z1RiQjlQTElITnVaWExId242azRkcENGZU5Qa3k2LVJ6OGZqaDF3Y1hlaFZxckNtVnlkdmY5MVhaVzFsR1JC?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "GAGAN highlights India’s growing aerospace and indigenous navigation capabilities",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXBfdVc1SkhxcHRTTTNrVUM2RXBjTlp2c2NKNG5jdjluZ29YMVFRdy1pZjNwazNoQzhCdS02Ukliem13MU1xYnNmUlVqb2YyNVlGd1hQWHNFajFhOGhtaGtKdVNTRVFvSTRnR1FTUWlYVXViNmN3QWl6VS1zSVhiMXQ5TEU4RXNFNF9LQVpYWDBEM2pIRmczYjZFMU1McTVPS1JtTXFoOWNzUQ?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Goyal Reaffirms India’s Commitment to Fair, Rules-Based Global Trading System",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanR4SVlQendHVjBnaU9IZWJablhsVE1IOWFuVEZRQW9jWTRsX05taG5FYS0zdUQwZzd6MUtkeUxCQ3p0aVNwTDYxcldUOUgyNXVlV2pFU0lveER3bjRxRmt6LXhMX1B4NTh4NUF2SFIzcHFuSUZnb1FkMkNYQWl6elNKM3V6NmhFalFPdVUzRnFzX3BHYlpxTzRXR21iNkVjLVlV?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India, US conclude interim trade deal talks; aim to raise bilateral trade to $500 billion by 2030 | Akashvani News",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSURpRE4wdjlPM3UxLTkyQ0JCX0JoMkF2YTdGWjE4RG5Ea0gxM0h5Q0kyS1JMSm9iTHVONnJ6UFlzTzRmazUxMkVJdWx3cVU3MnRSTHd3eERuWlB4QTU4Y3lIYnZlQVFFTUR4QVhjdmFCUGxJbnBFT1Y4Um1kWERYd1ZKWnptYTNvMWJpRmNhSFBUTUYza2hGczBSb3VlNEh2c2FFeGxHemFlQTkwcDVhUlctcnR2RFREN2xZMQ?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Industry bodies hail India-US trade deal for boosting exports and business opportunities",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEtQVGlyZExVZ01SQTlwN3BLOWMzclU2YlE5YzZjYXZXckZuYUZyQXdrUkMyRDhRMk0wUWk2aUJpMWxVdlh5OEoxVmpZNGFFUDhLUFBBOW81bGktc0R1RmpKZ2cxNkdRNjJqRTl5dHQ3dE9uMkFaODFKejRQcUhoYzlpZHV1V21jU0h3dmVXOVhNN09GanhIajR0OTQxZXZqUUpvSGhad0FKNjItRUlYaWw4dGY?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India Emerges as Third-Largest Arms Exporter to Europe: Defence Secretary",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1k4UzY5a3RHV01oMGw3YnN5eUktYVNFVWNjTUdGSERsT0hGLXBNX1dPdV9iNmV2M2R5WVZpRWFTYWdfNjdyUTl6UTNWWUdhOS04b1E3WldKbWp5QjlOVV9iN3BkMmMyWG5PNkwxZG8xVFRxTDJUM2RMdEtQMUxjUTZBcE14WUp3TmZlWkhfTkJiX1liWXV2VXdaZThCUGs?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India-US trade deal: Union Minister Piyush Goyal calls it historic big win for India",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1R2Z2lfdi1VZ01jQTFmZjFNbEkxbkNCZU9BM21XU3JEZmk1b1VHcEJiUEFxTEVGcHVhakEtNHlkTDFITmU0TWIwWTNHTnNoSzdmbmJNam9sM3ZwaXA5WmN3R25pM252ZVlCS2tTM1JDTnNVb3VBTXZ0bVV0U3lBa002WEQ3b0NMT2RRbEYxeHpzVkpOOURwaUtMVkRUaU15QzQ4LUtGU0NKVWNMS3c?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "MSME sector contributes over 30% to India’s GDP: MSME Secretary",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFJFUVd1YndSQklWZlVHRHp2czQwVjh1eE1RS3lZdnFYaHNLekl5RzNxQ0RlNTgwRFJFb3ZGZ2RBZWtsaE1DYTVLNDdmWkFjYjhwZTh6d3NBaUtYUmk3N3gxeVlOMDdBWFJhLXpLaEJQc01VNXRWbDhiOHRDcTc0eHUtbDhNc2dCZWNFVEN3MA?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
+     "date": "2026-12-19"
     },
     {
      "title": "India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM Modi at G20 Leaders’ Summit",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2Nndm5zMmdwMF9hYkFINnQtTFhFak1kS0hSN0RZWWcwWkt6c0J1LXhvbFlfTXZkQlZFcWozVGhaNkQtRHdsU1l1NmE1TjRSZ1RIUTZSZ29ZZVNGWG9WUTJGTVBnOVBtZmY3aWpmQVl4NkpQbUFra19Iek5kdDYzZ3FwcUhaSVhra1JmUjhRX29CNDNxMXEyMDdRMS1kU0pZ?oc=5",
      "source": "News On AIR",
-     "date": "2026-12-17"
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Union Minister Nitin Gadkari urges automobile industry to give highest priority to road safety while manufacturing vehicles | Akashvani News",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzlhd1dIeGRHcUJhZFJhd2RJN3FnOGlWaXhQUXhjZldZMVFnZDB4aUpnSGN3aGhoeGt3LUJzcy1nMGt3b21ncGx0bHBWNGhHVThiWDVINGFhLTZSX3cyaFZNZHFSOFJtYmZzQnpSekhaTHlEYXM4M3RIRC1qVTkwWXk0ek5vbHBWbThsOC03ZmNTenBpSkZ2TmtmYVl2cXpXZTR6TlVYSmtZRXJZT1BBNUQ4UW5rODFNRVF1UUFYVUVld3FQN3UzYmZoS2d5YUpkRDRYdUs2azVHNTd1bVNlYlZZSQ?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Indigenous defence manufacturing a strategic necessity amid global developments: Rajnath Singh | Akashvani News",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnk5cTRJcWpqWk5adFpCM1lDYTFaaWFMOV9GM2hWdUd2TVJpUnZPdGZRdkZMam1Md1dXMDEyeVRhZ3NxdjlLcXd4LVQ2SVhKSVYwQlItUmt4dFRTTDk5elJCMWJ6X2p5N0E1aXhhdWFvWHZUcnJ1dklta1RkVnkwalNNTGR6OU9wU0FXWHhYaHIyUl9wc2kxNVlYZURwTjlMc3QwRUVWRWY3bnVmSGNySkhHSG5JVmRZcTJV?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "India Emerges as Third-Largest Arms Exporter to Europe: Defence Secretary",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1k4UzY5a3RHV01oMGw3YnN5eUktYVNFVWNjTUdGSERsT0hGLXBNX1dPdV9iNmV2M2R5WVZpRWFTYWdfNjdyUTl6UTNWWUdhOS04b1E3WldKbWp5QjlOVV9iN3BkMmMyWG5PNkwxZG8xVFRxTDJUM2RMdEtQMUxjUTZBcE14WUp3TmZlWkhfTkJiX1liWXV2VXdaZThCUGs?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "India-US trade deal: Union Minister Piyush Goyal calls it historic big win for India",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1R2Z2lfdi1VZ01jQTFmZjFNbEkxbkNCZU9BM21XU3JEZmk1b1VHcEJiUEFxTEVGcHVhakEtNHlkTDFITmU0TWIwWTNHTnNoSzdmbmJNam9sM3ZwaXA5WmN3R25pM252ZVlCS2tTM1JDTnNVb3VBTXZ0bVV0U3lBa002WEQ3b0NMT2RRbEYxeHpzVkpOOURwaUtMVkRUaU15QzQ4LUtGU0NKVWNMS3c?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "MSME sector contributes over 30% to India’s GDP: MSME Secretary",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFJFUVd1YndSQklWZlVHRHp2czQwVjh1eE1RS3lZdnFYaHNLekl5RzNxQ0RlNTgwRFJFb3ZGZ2RBZWtsaE1DYTVLNDdmWkFjYjhwZTh6d3NBaUtYUmk3N3gxeVlOMDdBWFJhLXpLaEJQc01VNXRWbDhiOHRDcTc0eHUtbDhNc2dCZWNFVEN3MA?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "AI chip exports to China",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sTkMzS1pmQnJOeUtDVHU0UjB6Mk01NWQ5cEJLa2QyUmhia3FPRXF6QmlhR1FiZlBQZTkxeUFrWXk0dC1mWFV1cGZTY0o5SlRGMHQ5SUlpaG9abVhtdU1rQ0VEQVI?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "India-US Trade Pact to Boost ‘Make in India’, Expand Export Opportunities: Commerce Secretary",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWlrU1JMSXdnbi1xV1ZNX0NBVVdmeHBReDdxb2kyenQxa1laRHVRQVpEUl9wSWVvU1hURWxkS01zbnVxeEI1Q25UZlU3b1Q4WlZNaGQ3enNUY2VuRlFuZ0l2eno4b1JrYTk2TjUyb0pvaU9KRllpZ05mdmZydmhnTmZwbm1BeGhOaGRWS1k1V0xLczdmYjBKMlU1VVQxdVpHa1dMa01RbEtfeFF1UDdmaTJxVmdKUQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Middle East Oil Exports Decline 2%",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QNHV4ZHR1NEFlNkRLOUROMUZteW9PWTVnRTVSRG9VTklpdkhzaDkxOGZ5WWZxNnVObTJrMjZLVlZCendJaXg2d21wM3RLU29XdUV6Q1g2aFJMNExjM3NQblpNYVVEZzdQZlRpTXp1ZXo?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
     }
    ],
    "pib": [
     {
-     "title": "PLI Scheme for Medical Devices extended up to 2035–36; Fresh applications invited",
-     "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPNHdFQV94UTdnNGxsRUZsMUdibGd5S2tyeU1Tdm5mbUE0bUpsZWdvYlo5RTF0Ny1nVEw3WDZQMGJrLVN6bU4zUXY2dUZEV2dFc2RoS1I2TTQwVGM4aWJrd1F6Q2hsQVdwVDJOSHRiaGpINVg5Qk9lUlJnQnlyRkM2Y0ZJTFN1aEtWQ3ZvZ1hGV2ZUcm9pV2xkMkh1ZGphd2luOC02V1kzUEotekxmUkRlWXhKUUlNaVBPU3lnUXVLSGFJQTRNQ200ZHA4TDZvY2gyS1FMaWdNLWhHU3FlRGVNWGpUM0dQVWVKZFhBVFhRNnpTRExwNDhwcEhkellfSWZTVWg5Uk9LNE5JUkZMS0tEbGVyM0dJMVpELWFXbmpPVDlNNVlWM0pucjhQeGZBaGlWYVhKQV9DbERQTDFMMXNaTnAxdG13aDRQVE9UM1RNX0lNTWVsUHFkNFJ0REdkTHI4THFBNFlFbHRmYUlqczNYX3NRRklGcHE1MzJLX0ZwbDJZZTBwdTd4Nw?oc=5",
+     "title": "Prime Minister Shri Narendra Modi Inaugurates SEMICON India 2026; Unveils India’s Ambitious Roadmap for Transition to Semicon 2.0, with Expanded Support for Design, Manufacturing, Packaging, R&D and Talent Development",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzU0lVNy1XbnRmS1FZa1Y1dVU2d2Y5NWNSS2E5NTZyalFBaHdmZk10b2NfbENieXdPSXh1VkYyYXJZYU5lTjNYREQwTEZoZ0tVUGM3RC1sWWxHVDV4Ql9UNWVSelNVX1FKc1BocVVPdXZUTnJTOF9EUzBWYw?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing Ecosystem",
-     "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQcl94eEJqMG9PSHBLV3hsWU5kV0puMEFVMHRBa0VZeTlKYTNEbG42LUtTcW1Gc3FlcW5mUmhzbEJYREZ0QWdUb0VlMkhwNndIcHdnNG5rRUFjSXpuYm56TWt5MDRlMHdUQV94Nzg0UmFWczZlSXRIOXh0aEtEdThXN1VhcXVMVUlpZ1BmRy1UeDhqOGxmUGRxMDBWQmZ1eTMxMF9PbDB4dUl0cGEwa0hiRDZrTC1BTFdkY1NMV0ttcEZZMjR5dldvNThUOFkza2RZUFhmM0JLOURsbGo0azctV0d5aTBjZFEzWlM3QndhUWJPREhfLXN2d21lNWZ4TFNSb1RXUm1jYzl2TVVRMjZPd09GUTVYTm52SGgwcG85Y1RkZ3JWbUlDTy00ckFiLVo0MExTZTV6TFRwbDF6OXVCXzVqcWhVUFd1c3k5Z2hyeW1JZ19JLUtjeUNmYmRXN2t2LUE5ODl1TWZwTmM0Sm9KMWR1SDJteWpYWTcwZDRB?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "PM-SETU to strengthen North-East's skilling ecosystem through industry-led ITI transformation; Tourism and Hospitality identified as key sectors for global employment opportunities",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYW5EUTdEYlIwRWNmUnN5WkpVRkNpN1pqYXVEYUNsbVBkSE41ajdSZUxwMWJsdUp0NFB6dmprMDFWdFB6WGdCc1M1MVFKckExTExHR0l2SVhZVVhaSGw2M1RtRzAyYW5mYk94bjE4a0lpd0dMNTBjQ2JUNHZQdw?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mQXZTQTRLR1VmM1pCMklPNjZEeG9pdmhMeDRJN3Mzd1BvQldRMENSLXhDNEh3d0JUVkJlMGtBc0lvYlF5dExiVFFUR0Foc1lNajI0QldlN09YMzhjQ1hneXdqQmE2Uk5NQ0JnSHRDcWRPb05IRDFzOWNn?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGo1RnpWZmdTUWpFVzNQdGJJN0F6Umg3Y1M1UWR0YjRRTVFhUjVDVWhVS3hOQ1llNVBwQXdvcmoyS3JlRklxWWxCdkNvbllCMk9oVVZ5LU5kVndhRXNOOVZNQnFMV2pla25HQ290aG5Gc055ZkR5aXF4eF9TaXROUnV3Q1ltQjN3NVZaODdsMFB2UkJSNU1ZMkVxMEVNd0xBS1dMTUxn?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-19"
     },
     {
      "title": "PLI-MD 2.0 Boosts Domestic Medical Device Manufacturing through Flexible Investment and Eligibility Norms",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmwzc3hxNGhwWEdRdUxINzBVendkelA4Y2dTMWpQWmxnWjdVMWR1QTZ5N2k3QklLRmg1a2ZRSlpvX1R0amE2UFNWUzhHdEh5NFNWdEYzWVM1SDF3MWtBNmo5RjRQZkpWZzZqOXNvc1ZlMWRaaFlxLW1VMFFKeHpyTkZzTkI5Yjhz?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNUjlCRG5Qdmd0WWlHVU9DT20xWlNIbE9OcmlQRFlwZ0FhcnZxaVM1YV9pcHNHRV9uV2VOZHFWaTNHZm9WbnBrdzNSTlRQNU5iVnNGN0RMMXoxX3BDQXF1VUp1cWdfaDgzQ1dHNGdTRXBiOVBMSzk5TlVMTElqbm5zVEJkOEVRblU5SWo3aEJaUVRDelRoUW9kNXZWb3hmUGN2eG13Z2taRlU2UVNZZHJyMXhFUUFDLVFJNEhfcXZ0OUpXay1taDZyamt2WnJOQTFlM1l6WVA1S1F1T2Z6Y1FiUEt2UEE2S1o2VU13TWlUS1BRVVVNRi1qNFg1QWl6NlFCX1ZhLWdqSmgtS0x4U0gteUFfRXdMaVpoUUN1dGg4enFZM21KSWNadUliY01JeFBFc2pNdmc1RjVPZHJWWUI5YnlXdF9XYWJkU1hrcF9xbFhtWUtZbDFOa0oyU08xVVBZZ2QwUUo1S3o5UW5ISkVKOWpnMWhTZ1kwQXZOdzVNMEVTY094Nnh2dg?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
+    },
+    {
+     "title": "NITI Aayog Launches Report on “Impact Assessment of PLI Schemes”",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42WlQzOWI5LXFEckZrSEo0MUYtbG84THI0cnNaMzJkczN5OGlYd0RBMFJKbHNjTzF0Tmx1aXZOb01sMkt6NE96UFhHWmRmajZvdk53dHBkazhxRnlXUW4xWk13VUpsUUV0eno3ZVRTblROSVA4YmxpLVZ6RVpzUQ?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Department of Pharmaceuticals Organises Industry Awareness Forum on PLI-MD 2.0 in Mumbai",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxZVBLZHUwS2I1NWhPdC15NXd5MmZkSmhvdGIzSEE3aXB4V21fTkl0Mi0yS0Znc1RIcWNINUQxOV80Z003UDNvMHVpRFUwTEpyVlNtTktRSV9JQ3Y0c1A2VmtYYXJtRmtYVkNGcUhMMmM0OEFEQkRPb3dSLWVZZw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia reviews preparations of Telecom Manufacturing Zone in Gwalior ahead of Bhumi Pujan ceremony",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yampoVFB0N0V3cnQ2ekZJU3VsaWZKU1ROT3BsLWExNHVpU3lTQkk3QVdRNEFSSnVmZlhpNHNWQkR0ZGFFZHhOLWxKWUYyRDQ1alJkWmJkNU1jdjNGdTVRUTBva2g2eWdh?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders’ Agreement for ₹320 Crore Kurukshetra ITI Cluster under PM-SETU",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Rb2NOcURUSV9yQjlBQXljc0FwVW5RSWEtbGhMMkNpX2pIeC1sRmdhODM3T0czVXlNdkFDS0xEOTl1NkUxZHJwWFh5allQeFpHd3FCXzNZMWZTUDBkaHlfbmpOeDFRV0hx?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
     },
     {
      "title": "PLI Scheme for Automobile and Auto Component Industry Records ₹4,385.28 Crore Incentive Disbursement in FY 2026–27",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ycGUzNXFCOXA2MW1YVjAxMTd1NTV2eW5SMG1yOEFBdUlHSHdYajlYS0cydFhObmVvWmU1YzBDUG9WM0ZFM0wxa2FBbVhQU1pRSHBCLWQyd3FyVTktVlRDV01YQU04YzdjX2ZOc0c0bm42Tlh3Z2tkdTRLbmttQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia to review preparations of Telecom Manufacturing Zone ahead of Bhumi Pujan ceremony",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80WjlTOUZxSk1TeXd2czFRTWt3ay12czFEUUdPb3Y1VjY2dWFZTnM5dHB3UlllZFpIMGxFb0Q2anZkeDZKQUUxN2xienNoNFhDaXlCTWktWFZvOHh5LWhYSEh4Uk1RTjcy?oc=5",
+     "title": "PLI Scheme for Medical Devices extended up to 2035–36; Fresh applications invited",
+     "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPNHdFQV94UTdnNGxsRUZsMUdibGd5S2tyeU1Tdm5mbUE0bUpsZWdvYlo5RTF0Ny1nVEw3WDZQMGJrLVN6bU4zUXY2dUZEV2dFc2RoS1I2TTQwVGM4aWJrd1F6Q2hsQVdwVDJOSHRiaGpINVg5Qk9lUlJnQnlyRkM2Y0ZJTFN1aEtWQ3ZvZ1hGV2ZUcm9pV2xkMkh1ZGphd2luOC02V1kzUEotekxmUkRlWXhKUUlNaVBPU3lnUXVLSGFJQTRNQ200ZHA4TDZvY2gyS1FMaWdNLWhHU3FlRGVNWGpUM0dQVWVKZFhBVFhRNnpTRExwNDhwcEhkellfSWZTVWg5Uk9LNE5JUkZMS0tEbGVyM0dJMVpELWFXbmpPVDlNNVlWM0pucjhQeGZBaGlWYVhKQV9DbERQTDFMMXNaTnAxdG13aDRQVE9UM1RNX0lNTWVsUHFkNFJ0REdkTHI4THFBNFlFbHRmYUlqczNYX3NRRklGcHE1MzJLX0ZwbDJZZTBwdTd4Nw?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ]
   },
@@ -5223,26 +5223,44 @@
    ],
    "news": [
     {
+     "title": "PM Modi’s Brussels visit: India and EU agree on six major initiatives to strengthen bilateral cooperation",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWkZuOWp4VEFUaFpQeU1FMkhPb3BfOGFLVkIyMjA3SnVFOUFjRjBrbGNRYjU1alFsUkx3WU1fNFdJOFFKeG1ldDlkdjFwekllWW5US2tOdE5LOHE4T1NEVkxLMlZGWTN1V3ZSSXp4X3YwLXlwYkxvWXpsYVhmWWNwMm5uaWRWaVVMWkV5SHNBcjUwejFMMmVJZjliSWRiM0ZHbHZCXzNlY3daV2NnRUZ4QXFfLVFlMW5TOGxtNFppZV9VOExKU1Z1Tw?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0t3VTdodFJ1bFpKYnVOQzRCcGYzYkNSY01pQldYelQ1SnNzdmtHdERrdU9ybW1WaExabnpiX2tYMy1CT3M2X0R2akRzZ1NpczhtcUpWNFExZWI0YjRiQWtBVzRveWlrcGhCeWJ1QUlILWtoMUpWX0dKcjhCVm9MZlp5TEhnTlMtVU1uVTNIbWhZblBDU3ViSjFOWDVlMVVTR1hfMTV4eHpieG9nWGxVbm5XRVR4dXptNV83RQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
      "title": "ICG inducts second indigenous pollution control vessel ‘Samudra Prachet’",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQjhaM004cnR6X1dQcTVENDJBdHRBOHZmSGxDc0IxUDhWeTM1Zk92UjhxNnkxTTFJcjM1ZmF6ZmhNQnZqbmVvNlVvMDBXczNEU0NwZGtqU2Y5ZjJyTWFCSzVMWGJubFRNU1VpYzVWS0FPVHllU0g4eUQ3UVZpc0ZObmM3M0IzdnNkdEFtbVB3OFBvY3FsNjVFLTFDZ2I?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
     {
-     "title": "National Seminar Backs Cycling-Led Mobility to Cut Emissions and Improve Urban Health",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlJ0aU5zM2JhRFJqbk5qc2hoZFctUGF4X20zNk5uT3B3c0pfRUFhRFZhUzFKYXR1QTNON1hTbWgwSVRZZkhZQmdaaE9UNEpwSnVoTi1rTHd1R3pTZE1IWm9MMEg4OWVnR3pIYWVydG1ibS0xZTlHRHpJZVdjbHduSmxTbEpsc0FPcGJwNEh4bWF3VGF3T1ItMTZBd0s3bktKRlpDajdRQnk1M05FaTdJSw?oc=5",
+     "title": "International Day of Climate Action 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZNmZmYVRDRFNsMFAxTXZYLTBIbjNnRnFqN1hFVGhscDc5cTdXWlJydnpoYkJGSU5tMFpkZ3NuTWJENzJTanByLTZlelltT21HUVJMWGd2M3B0UWQ2TWpGRHhzUzRadkRRUmczZng2b3N6d3otdjJ5M2J3?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
     {
-     "title": "India to host ICAR-CGIAR Science and Partnership Week in April 2027",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFRJNmx4SHNjZzNfMTN4eWJidnV4eDlGZmtaMi1oWHd2SHRoSGVqYldUaEVZTHE3S0NCZXB4aER6blZNUlhjcUtTS0tRT0E3UXNpNi1GeXVfVlg3SUNBSFp0dUFucEs4SWZaa0gyRkZXb1dSamNobDh6MUFKUGFfX3A2MGx5d1RrUkk2dVdVYnNQX0R0RW9JZA?oc=5",
+     "title": "At Earthshot Prize ceremony, Prince William hails India’s climate solutions as global inspiration",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSWhlWjhIb0dNOTJCSzhoREkzeEtOMzV6OHdoWjJwY2s3Sy1VQ01oVTVRSVIyZmJoa1RPWXBDTkNvaC1RaUVkWkhTM3dvR2JsQWxlNDVPaS1qQUNCOTJxXzRCLWpCXzJXVjBmNzNBSkRyZkRuSkFTQTN5M3pTUUxYNzU4LURNcUtXVnQ2SXc5QkJabG9ncWJkSEE2Yl81WEJpTGVCUUFlX2Vta280MVJmU1dULUlwYUNKZmpDLUJGV1ZoWjRSM3p6OUh3?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
     {
-     "title": "Rajasthan offers unparalleled investment opportunities in tourism: CM",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVExsWWdTQkV6LXJvYnh5LUxENWloTE9lVExMZklPQVlLYUVhbjdYMl8xRVp0d3hJYmRYYklpQ2FMellHN3FYc0FkVlJtcTBNT0RwcXdKY1p2OGZBMG5EOENuZWpsVEFrVFZTUXlJTGxwM1pjWjhERnJRekFOdXdFVS1rbmNEbDB1LXlVUUxhZHNBZF94ajl3UWxB?oc=5",
+     "title": "Beyond the journey: From mountain highlands to coastal communities, making migration a choice",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0t1ZmMwRkdXZkQ1N0Jlbk82dlgxa3dYSkw0TVEzLWFZbmd2MGlXdU5zbTgzVW95YTBHMDNGNzR5WHZiN0NJdnVpVXBJa1RlNTljYlJ0Uk5vcGtpS2FfalNPcEpWajVpVzFwaGZiWFloR1Q2cjVHa2s0Ny11LW1rc1hrbUF6eHMyZUppV0dhZnlvbHlBSUJmeXZQVi1HZDJ0WGhpeDRqczRNbjUwUjNTdmh6Z1lBSW4t?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
@@ -5253,49 +5271,67 @@
      "date": "2026-12-18"
     },
     {
+     "title": "PM Modi to visit Brussels on December 16-17 in final leg of four-nation tour",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnpuRTFxMXlTS2ZlOVR2SGExTHpNTldsMUpHd3hsaEdRZ0FxMF9JWm9NdEF0RVd1VTZrY2NhRm5USkZSVWV6QkVnWi11OXB4SFB5R0Z3ckVkTjlEZ2E5NEZCZkhWdGRPN1N6UGhkcnVqRjdjMngycWpMV1Rud2FiLVZob18zMVYyVXRpVjhtMDZZX29PaUtwR2NqUmJaTzJ3bEdJbQ?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-18"
+    },
+    {
      "title": "India and Kenya sign Extradition Treaty after Joint Commission Meeting",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXRYbzgyaVFXUU55LVhObmROVml0LU43ZVgyVHZLMm5BdERmbmY3RU4wSXg1U3ZSaGNNTjRNM2NGajBCSkliTnQ0N2dGMEtIN2FLanFDUTlJc20weGJFeF9peW1Rc1FxNFFYUmt1MGJpY1RyX3EzMldUazFFZDI4TU9hYU1xejFKZnRCMFdEaWJrRzNsbzhTczhObXo?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5",
-     "source": "DD News",
-     "date": "2026-12-17"
+     "title": "Winner Announcement for No Shortcuts to Parenthood – Legal Adoption Awareness Quiz",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHE2bWY1RWFpZ3ppVFQzblNDTF9SLUdmTWg3YlRKZ04wM1MwblRJMkNlSW9CRk9IT1hYRDBlZFBIXzBmbFdyRC04YlVBS1Z4SU50OVgwaXRoWHNDS2c3VXhyZGtmNUktdUcwYXZpQW5qTDBULVgyWHluNFc3TW9ObnNDR1RQQXZmMDhkSkd5dzhYS3lwSkI2NUtuSHoxTUktSTZBbFVB?oc=5",
+     "source": "MyGov Blogs",
+     "date": "2026-12-18"
     },
     {
-     "title": "India Achieved 7.9% Growth Through Reforms, Says PM Modi at G20 Summit",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFNHNXdFTWNFYS1aREphc01uc0tSZkZJS2lTNVR3Ym1VNEJfOHRCbWJpZ1ZKTXVENHhsY2N0NkVyOWJXaGxXenFPb1dTaXF0QWVBbC13OGItLXdUaDVOUkwySUxQLUlCUTlhb19sN2lUaDh2MHBDdTJKTGhlek9ZbkQzQThTRkJCV3VYeUpZOFBjTzg0VjVteW1n?oc=5",
-     "source": "DD News",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "PM Modi’s Brussels visit: India and EU agree on six major initiatives to strengthen bilateral cooperation",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWkZuOWp4VEFUaFpQeU1FMkhPb3BfOGFLVkIyMjA3SnVFOUFjRjBrbGNRYjU1alFsUkx3WU1fNFdJOFFKeG1ldDlkdjFwekllWW5US2tOdE5LOHE4T1NEVkxLMlZGWTN1V3ZSSXp4X3YwLXlwYkxvWXpsYVhmWWNwMm5uaWRWaVVMWkV5SHNBcjUwejFMMmVJZjliSWRiM0ZHbHZCXzNlY3daV2NnRUZ4QXFfLVFlMW5TOGxtNFppZV9VOExKU1Z1Tw?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Supreme Court bans construction work in entire 100-year floodplain zone of river Ganga",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3VjSl9XRUhtUVZEN2U0bm1zWW5VZ0pjbVFXWFlLcms2SmtiZEtlNjhSTjRWbFhocUt1WmhBVWk5SkV4N3lZWWpMOTZlb1BsLW1mT3hsYm5YcWpHWDRJNlplZEw0YjJkUDFKcnZaOEFSdldIbG5MT2Y3Q3R1VmJHVktQa1R3VzJjY3N3OWh1MktxZUVXNDdmWjVZNFh5dXlaN2o5NW9CMXlqVE1mN3F6aGhB?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "MoS for EF&CC Kirti Vardhan Singh launches ‘Search for the Lost Birds of India’ initiative",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODBhVWY0eTIwYTdxOWtHWWdfZnY3cmxuRzllNENNUlpnclRnanYyTFg3TE12ZTZCSjdBQ1hBSmt0VkNGUFg4a1JvMVFqTGdfcmNSNF9GQmcyTVctY3h5X1l1T1NmWmIxX3BoTWFnSTY5N1FGM0M1VVM0UmZqRmdrR2d1WnRDYjhvRUdvZGs4d0NhNm45WGFRQkRLWlRVS0h2SHYta0kxTVlwQ0IyQk9BVXhNWQ?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "India and Nepal discuss ways to strengthen bilateral cooperation",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUx4eFo2al9MMzQzOWJMM3IxOE9kZUFuWXBYZXl4Qi1STWJHQXhVR1B3XzQ2RnVxLWR4MG1KM2FsWVNuX2RnVlF6Rmp1UVo1M1VvaXVwV3ItTUt0UHZHeXIwQWhYUkQ5ZGJaXzU0ZjZBN1VWd3JMTEtodVJiTGNTcnAwTnM3Q0NFank5akNjWmJaOWdG?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
+     "title": "Winner Announcement for Stories of Legal Adoption- Every Child Deserves a Family Reel Contest",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajVoQ0pyUUpaT2hKY25rZnV4eHFNWGZReTFvNzRuazAtZE1sdTVlQTY4OFBvZ2dmMUd1d1hlMFlWbS1mYjI3bTBxVE1QUmtwYkp0cXBTQk5rcEJld2dqRGFLVVlxTHNtZFpZVW10QVgtYTdaWkJXdXQ3LTBpQ1pCaDZDWElxQVd0WnVQQUREMmNNY09KMGxZTmdYU21hUGVNSVkwWUxsRmlDVWFSeE13QnBKZ0ZHQQ?oc=5",
+     "source": "MyGov Blogs",
+     "date": "2026-12-18"
     }
    ],
    "pib": [
+    {
+     "title": "Prime Minister Shri Narendra Modi inaugurates Bharat Renewable Energy Summit & Expo 2026",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElxSTBxbzBxNFdsQWhlb0Qxcm5xQ1RGRlJLaF90MXZodG9zQVdXaUxQREpVdGRkZXdZOFZBUC1sZGEybEpVSVlKblk1eGRkWlAwbUFIVld5T2FxZ1ZiaXJUY3FhSjFvU3FBdTE3cG93ZjVFalh6ZV9EN1gzeXFHbUV1cw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Union Environment Minister acknowledges contributions of Ministry officials and Stakeholders in India's achievement of Lifting nearly 50 crore People out of Poverty",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUGR1MmRod1AtOFhNZTF6MUl2RmhORXVZYVZyNkVWNmNLTk5mWkdITzZJck1GOFZRSXZPMkhBaTliaDNTUzJvbTRrYzFXWE9DcnBkeVhDQ3JqVjBTQWw3UkJEb2tRc1NBNWFn?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "PM Surya Ghar Muft Bijli Yojana: New applications paused, MNRE taking steps to remove stagnant applications to provide space for applicants",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRExLQmxubW9kelZvb2kyVUMzcFNTNHdmNm1reFJyeGpUMW9pUVFBQnlFYmQxaXFJTHd3UXFDREo3N1RaRDlWQWJuM0o1RnhCa0szc1o4ZkNkaGZOTC1id2dXSXVrMHJ2RDcybFBNNDZrcUM5M1RTWDJudWlLMXpnRQ?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "ICAR- achieves another Genomic Milestone",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vcU84MUpiWGxzWm83bXJHbkl4dmFCOGVNNDg3Q0M4bFlkbmhXZjVETTJ5VFVYVG16d3FiNnVha3g5dmlXdlZFbWY3LU5sZU8zdWl6czIyVHJ1bkVsZ2FkTFVrb1BfY21Vdm5NRGxuYy1qcUhKcjJ2VzlSaw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Department of Scientific and Industrial Research (DSIR) Year End Review 2026",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mLVQxMXU2ZHRwY19JZG9lX1JnWGMtelZ0OFViaGtsb01Pa0tVQVNzWlg4dFh5VlVBVWhGcU5FOEtpRXFQQjU4YXNPZmNqSG8tWk1IT0duUnQ2SktiZTJOcV9sZnFZNXA4SG5LNE5tUW5SVlVpVkNCMXU1S3k?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Parvat Manthan Conclave 2026 concludes with recommendations to strengthen climate resilience, ecological planning and municipal finance in Himalayan cities",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lOWZ4OVFJT1pzUEJjd3JGaWo1dUN6REJqbFJ6MGcwWDhyZVVmZmpXYWdDcUc5VlJObnYwdHZYX0ZFMGVoS0NvMUlURThLbmtJSjhDTFVhaUs2OU83VHdjV05JMTFVUVNDRlZNUlJFTTJEcXduUVFKTVpGNmtGZw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
     {
      "title": "Vice-President addresses Valedictory Session of Bharat Renewable Energy Summit & Expo 2026 in New Delhi",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mY2o0Z1A4TTVBdGd3azV5UnpLZFFLbS02UXotVHViVE9JSUlVM25wemZIOVVTQUlBV2VXSmtnLVUtdGs2ZEFid2lNbVBvRmlpZ1NNelF5SlF1SUw5Yml2ZWxPV2I2R0ZtY0F6cHYybEZwM1paRkxUbk1R?oc=5",
@@ -5303,46 +5339,10 @@
      "date": "2026-12-18"
     },
     {
-     "title": "PARLIAMENT QUESTION: Major steps taken by Government to discourage and mitigate crop residue burning",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnlDTEt0YUhuMGVrV1k1X3ZXZTFXMEVUS2JYRnhHUFZBOTUyX0VrYzM3LTVpSHBhVk92VFQ2OHJxRFo4b2pMUVU5VWU0SXQzckR3RklWcmNMcndNMVA5X1kwRHRyQkJSX1dpUWJYMHlxSjNfV3lkSHozckVRMDV0S2pn?oc=5",
+     "title": "India calls for equal attention to Adaptation, Mitigation and Means of Implementation at Pre-COP31",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BQ0w5Yms4a1c1Tm5jNlI0ZnJJb2hLVURXZDloV3FVQ2owb2JoWWVTMFd1WkNKOUhEQTJmcjg4ZHo5UUNja1BqaVU0YmItbHI2QWV4SkpnTFhmVWFIbUlORTY0Nno1M0M3b2tvVXNyOEE4bC1udXFzNF8wVUg?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
-    },
-    {
-     "title": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mQXZTQTRLR1VmM1pCMklPNjZEeG9pdmhMeDRJN3Mzd1BvQldRMENSLXhDNEh3d0JUVkJlMGtBc0lvYlF5dExiVFFUR0Foc1lNajI0QldlN09YMzhjQ1hneXdqQmE2Uk5NQ0JnSHRDcWRPb05IRDFzOWNn?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGo1RnpWZmdTUWpFVzNQdGJJN0F6Umg3Y1M1UWR0YjRRTVFhUjVDVWhVS3hOQ1llNVBwQXdvcmoyS3JlRklxWWxCdkNvbllCMk9oVVZ5LU5kVndhRXNOOVZNQnFMV2pla25HQ290aG5Gc055ZkR5aXF4eF9TaXROUnV3Q1ltQjN3NVZaODdsMFB2UkJSNU1ZMkVxMEVNd0xBS1dMTUxn?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Joint Press Release following the India-EU Leaders' Meeting",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfM3R5Z2ptY1pHUGhHeW1lbjdfMkRfUzFZcHdsVGRXaXU4T0VQWDNaOTFwaTNqMG1yWlN1MzhwVnJQR2k2bE5mMktpQ3EzNEh1bGdxRENQX29ZTVRTR2E3NVh3UGpJcDA0?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel ‘Samudra Prachet’",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycDdXaUFBS0xNQVhXb1d6TVQyLU4ya1VZRll1UWluVjY2bHlpdWVSU2Y2bG5vUHRNOEZDWkxfTUc2TzIxT3J6em5pZHRrMWEtbURpS0Nvamxha3Rqaklia3l5TmZFUGtGTUpz?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Union Environment Minister reviews Measures to Intensify Action against Air Pollution in Delhi-NCR",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXc1bWxqUmpNS3VHZkRIenJocHUtS2p6Yjh2bG93VmdfUWtzeTVJNmpWYlVlYzlXcnVaMGgteTN4TWRmeFZibjVOdTdDUmVmNVdWYnVVOHZpclhteElLc1VVeTNMYnlmY3BSRXZXdHk2VVdxc0ZFeTUwOGRfS0E5aQ?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "PARLIAMENT QUESTION: INDIA’s NDC TARGETS",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMHAxRXBGLU0tQ0QxLVBsRVFXWENqbkM3X2I4T2Vyc1pielF0YUFVQTJoTkpaVjctbU9XV18wZFJnVVNINU95cEJrWmxfU3ZPaXRGZzhMcDA2WU50QzBEcTE1ckhGOGxBVWs1Sml4Z3prRUNsRXc1NnJVcHR6dWhNVngxVQ?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
     }
    ]
   },
@@ -5885,147 +5885,155 @@
      "scale": 1.0,
      "raw": [
       [
+       1984,
+       35.13556
+      ],
+      [
+       1986,
+       37.16543
+      ],
+      [
        1987,
-       36.7326812744141
+       36.73268
       ],
       [
        1988,
-       36.7338218688965
+       36.73382
       ],
       [
        1989,
-       36.8672904968262
+       36.86729
       ],
       [
        1993,
-       44.8495216369629
+       44.84952
       ],
       [
        1994,
-       45.1687202453613
+       45.16872
       ],
       [
        1995,
-       44.9552116394043
+       44.95521
       ],
       [
        1996,
-       44.8827896118164
+       44.88279
       ],
       [
        1997,
-       45.3552589416504
+       45.35526
       ],
       [
        1999,
-       42.9011917114258
-      ],
-      [
-       2000,
-       47.1734390258789
-      ],
-      [
-       2001,
-       46.8245811462402
+       42.90119
       ],
       [
        2002,
-       48.8069381713867
+       48.80694
       ],
       [
        2003,
-       51.4255714416504
+       51.42557
       ],
       [
        2004,
-       53.247371673584
+       53.24737
       ],
       [
        2005,
-       55.9314002990723
+       55.9314
       ],
       [
        2006,
-       56.7859497070312
+       56.78595
       ],
       [
        2007,
-       59.1478385925293
+       59.14784
       ],
       [
        2008,
-       62.2119216918945
+       62.21192
       ],
       [
        2009,
-       61.3603210449219
+       61.36032
       ],
       [
        2010,
-       64.9475936889648
+       64.94759
       ],
       [
        2011,
-       67.1251678466797
+       67.12517
       ],
       [
        2012,
-       69.8089599609375
+       69.80896
       ],
       [
        2013,
-       69.4771270751953
+       69.47713
       ],
       [
        2014,
-       74.8887023925781
+       74.8887
       ],
       [
        2015,
-       74.6113662719727
+       74.61137
       ],
       [
        2016,
-       75.9372863769531
+       75.93729
       ],
       [
        2017,
-       74.6743774414062
+       74.67438
       ],
       [
        2018,
-       76.0025787353516
+       76.00258
       ],
       [
        2019,
-       75.8716506958008
+       75.87165
       ],
       [
        2020,
-       77.6271548412386
+       77.97664333
       ],
       [
        2021,
-       80.6246396728944
+       80.83557169
       ],
       [
        2022,
-       81.1778608399708
+       81.65584643
       ],
       [
        2023,
-       78.8639591218839
+       79.32504006
       ],
       [
        2024,
-       78.1058073224606
+       78.10580732
       ],
       [
        2025,
-       79.594985086469
+       79.58940878
       ]
      ],
      "series": [
+      [
+       1984,
+       35.136
+      ],
+      [
+       1986,
+       37.165
+      ],
       [
        1987,
        36.733
@@ -6061,14 +6069,6 @@
       [
        1999,
        42.901
-      ],
-      [
-       2000,
-       47.173
-      ],
-      [
-       2001,
-       46.825
       ],
       [
        2002,
@@ -6144,19 +6144,19 @@
       ],
       [
        2020,
-       77.627
+       77.977
       ],
       [
        2021,
-       80.625
+       80.836
       ],
       [
        2022,
-       81.178
+       81.656
       ],
       [
        2023,
-       78.864
+       79.325
       ],
       [
        2024,
@@ -6164,7 +6164,7 @@
       ],
       [
        2025,
-       79.595
+       79.589
       ]
      ]
     },
@@ -6301,68 +6301,68 @@
    ],
    "news": [
     {
+     "title": "India, Slovenia hold 11th Foreign Office Consultations, discuss 35 years of diplomatic ties",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWElMWTE1b0ttSVp5d3pHTlZoWEw3S0t6bDNSMl9FS1l5MEhuRWpVMVRWTWZnNmFxd0ktWS00N2N2T0tqUjdQck9BTHZsaGtCbDdLcjZaZEhQTW94MTRjTG9pc0JnYlNnbzNTdzZSQXdjX0FacGZ6T2dlZ1d0MGdTSEpEcExVUmVNMTdDbF9jVXF3Qm4tNjVnN2ZhWWJfcVhnaEhBTFBwZXpIRThxemxGLU1xcWJoUQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "NTA extends last date for UGC NET December 2026 exam applications",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamthMDN1ZDhnRjhkd0hjaUZhUnhBcVRYbEsyRkRJeXU4WnN3TGZFZEV5TzRia1hfQzRzdjI1RWVEYXZETW5Held1Q0tVemE2cXlWWENpZy04TFFjMy1vNlN6THFqbjFTay0zTFdoR21pSzh0bUVNelAzejlRY3NPZzFWS3hYaTM2RkljWXJxQVNmQlpmSEE?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "LG Manoj Sinha, CM Omar Abdullah congratulate JKBOSE Class 10 successful candidates",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUZKVjNmNzM4dEVaSjBTZGNhek9DVkhFX3Vsd0tzSDZtU1VySG52SjFTV2FNNlVGU1doYkdqN3pzTElYMzlWMWFxOEc2STd4SzZpazQ3VnpzX2NZdkNsSDlGaTQtZ1U1RFZHU0VycGVoSzlGaWlYSkJSTWtZdy1iRU85STJPZ080czFDX3R6NHkzWHFHUl9GYTJQZjJSWVU0SXFqMzk3aGNMNnZu?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "University of Ladakh’s Kargil Campus receives Best College National Award at National Geospatial Awards 2026",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUxEcTFyWUdRMlY3Tkc0aGNQZFlWcFRLOEswVDdPaFgzbmtwSzVjcU93VVdwTUVJbnJiSFRYWDdxcnlJUHhOdl96Qk8zLTdRckpSczJjelhXQmVTRkYyeGxDQmtvR285eGNqQ21KU2I5N2NjakRMMzY5ajl1dzgyV0FScmswQy15SUJMZUx3RnJHS1JSTk1CM1dseTFMa2tpRm1iQUxSVHp3VWJZN2pZVjUwLW9RY3gxcTN1dVpiZUxfbklNNGJDT0NNbTg3dw?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0t3VTdodFJ1bFpKYnVOQzRCcGYzYkNSY01pQldYelQ1SnNzdmtHdERrdU9ybW1WaExabnpiX2tYMy1CT3M2X0R2akRzZ1NpczhtcUpWNFExZWI0YjRiQWtBVzRveWlrcGhCeWJ1QUlILWtoMUpWX0dKcjhCVm9MZlp5TEhnTlMtVU1uVTNIbWhZblBDU3ViSjFOWDVlMVVTR1hfMTV4eHpieG9nWGxVbm5XRVR4dXptNV83RQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Students and Trainees to Receive Tablets in UP's Basti",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGxHOVV2WFVkMExUM1JuNWJhbDFnVFJpTGdSbUZhNUJwalRBQVRBX011NGduQlVybXM2blN4M3hOQ3RLMU04cDVzWVBmdWtxZG8zb09zU0tzLTNsQTBsU05rNWVscHNjb3dhM3JtSzhjTjI1N3pxaEVybm96a0xjSDN4aU12R3lNWEU0?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Vice President Radhakrishnan urges youth to contribute to Viksit Bharat@2047 at HNBGU convocation",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ21NckZSVVdqcHQxek5LTnZiaEZTam1XZ0hRRmQ2M05ZcUZQSXhsMjZhRGdCM1dYZDlEX1pFVGlEV25xTXZLaGw5THpjeThJUlVLdV9mWkZCb3BVQzQzM2pqbGtmZXpOXzY2MUw1aVI0Q3ExMVpuQzB5ZkI5cTVRZjNqOUlmUWFaZmNkVTVrQnozX1NaMGxOZ0JmSUpLd0x0WHg3aEk0MkxaeFhrUk8zSVVLMjRZTUlwOXZjaGs2TQ?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
      "title": "ABVP’s Odisha Poll Victory Reflects Youth’s Support for ‘Nation First’ Ideology: HM Amit Shah",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGVGbUFKWUxnd2doOE9rSF9VUnk2NWtCdWFsWVBVUVVuZi16OE9XaVA0OThjc0FDVG1FR0hnUTQ4bGZES25LM2hITUozbF9CaFJYNHlRWDdhWTRqTi1BSjJ2SjJKc2xHLWxQSF9OSXdkWEZKNVJ5UFA2U0d2dzVWSUpZZkJQMWhKR2JXYVRUQW90Q0FtSEdhS1diZngyZXcwWmtBdW9vdmFGdVVHd3ZqaUFoVWk?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
     {
-     "title": "Bill Gates arrives in Amaravati ahead of AI Impact Summit 2026 in Delhi",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWQxRE94MUp6MldTVUEybWpQNm1hODRreFI2X1VqRGplZ0U5YUVvc2FkZEUzTnJXekd6dlNBSVFlQ0tzZlJBNFQ0Zi1DUkNXcDNXcldWR05mOW52c196ZkcwcHZLb0hYeGtUZTdUWEdLMngwZ08tcjZSSThDTEMzblBEUGNGT2YzYXN5aXVOZnU2dDJhTmJHYkVpMzJWdw?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "RBI, IRDAI and SEBI step up efforts to help citizens reclaim unclaimed financial assets",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWhLZWh1SDdWTDBNRVlmUXl2N1poME4xMEVibk9WZ0hFVjlJNTEwdFRUbFcxT3ZRMzc0NTZaSVlITDgwbkNxU00xdVVnVEFPb2lxX3FzUjkyT1VEODZ0a0d6RHNFWFo1ekQ1Q1VXaXVWeTgzOEZ1Z0lDamNnT1NzZGw0RzlOR0JscllGLURBSDI5d005OGVHVEMzS2Foa01CRmY3OXF1SG9qa01wYk0xMnBR?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India to host ICAR-CGIAR Science and Partnership Week in April 2027",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFRJNmx4SHNjZzNfMTN4eWJidnV4eDlGZmtaMi1oWHd2SHRoSGVqYldUaEVZTHE3S0NCZXB4aER6blZNUlhjcUtTS0tRT0E3UXNpNi1GeXVfVlg3SUNBSFp0dUFucEs4SWZaa0gyRkZXb1dSamNobDh6MUFKUGFfX3A2MGx5d1RrUkk2dVdVYnNQX0R0RW9JZA?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India Trains Fourth Batch of Sri Lankan Local Government Representatives in Grassroots Governance",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTjk4eVBYUkZBamxyZ09KcjVWRExUUXlSQU03X2JEaGJwQjVXNnRRVkJ1a21CczdrUkozb2VSYmRqdUo3SzhLRjBXOUhUc1ZubFAzS3p2cjBwazIzcnl1dEFXdkRNU2puMmtZTGc4d3NKU0dDZ2tDVVdmT1dseTcxRXFOM2pkZkZpRFRwM2d3REh4UXBXZzlkcUU1b3o5Qld6OV9MWFNrVzlhV20xczZ6bnNFeVpaUFB0aDVJYV91SFU?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Sri Lanka and Russia Agree to Deepen Cooperation Across Key Sectors",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkdGNVpJaUNTeHJINHE2c1N2YndYbUR4anViQl9rMlQ0eFlxdHVHbGViSlFpMl9RQk5UdDZVV25IcjBFUmFjT2xDbG9STVhvSnZYbHFVd2lmYkRUYmxWSW1zTjBUVDRxZGl0bVUzY3dCVnc2MUhZUEw0NWs0UjVSbS1OLTNtbi1jOUV5aUw0Z1J4bUtKWWRhRg?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "JKBOSE declares Class 10 results; pass percentage stands at 86.40%",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEpObzFhZWNkNjV5T0RXbkY4d2VuNi1CWFVKMDM0ekdTd2tUb0RZVG41UWIyVVhwX0VLeG5zVmJCdkQ4dHdMSWFfSGtPSTZHMng4WFFIRC1IeTc3SVNLMC1ERDdaZnEtd2xNSTI3OThWanl2anJyVXBaVGZjSUZJSjg0cFJPckM1ZlE2dW9mUlNnbDZJ?oc=5",
+     "title": "President Droupadi Murmu calls for greater ethical responsibility in using written word in the age of AI",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlpKQ2Z5MGJJSVRzSmNMQkxUaVFLMEFjSjUxdEVxdUJwUnJKV2pKYW4wcnhhRGwxLWRnMDFxcTlmT0c5QVJ1Sm8xalBhMlBINjlMYjlWMFgyWUtYV0xTWDJsOHREMHdzQlE5eE8yYloxLU5Nd29sdlRkRnBNcW5KOHF2NnE0ZUktaDhpX2tlVnVsMkVpTTZBMnozTFlPbnI5c0RkdWdVTQ?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "NTA warns UGC | Akashvani News",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPazdPQVhSRHAxQ1NGLVFHN2VoUWQ5c291WHpLM3NTeFIyS08zRUxuZndQYXJ2N2ltVUpKd0FpZzUwSGJJSlh1clhMWmJlVGxFUHROOTktQm5xWEhPTnZEc0Y0cVhYTVRKc1JzRy1IZ2FrbUk1aDNORmVmY2tSVFJUTmZvQWpVV3dHNEtZUHgtaTdyV1hVWkpwWkNGajROSG90NWtmUE16ZDY4YTBpTDk1NGNOMkJiUVRkSGszcHpIaXU5SnhHN2d5dkY0SVZMRXUtSlMtYkdOcnE3TTJKSHc?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "NTA extends last date for UGC NET December 2026 exam applications",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamthMDN1ZDhnRjhkd0hjaUZhUnhBcVRYbEsyRkRJeXU4WnN3TGZFZEV5TzRia1hfQzRzdjI1RWVEYXZETW5Held1Q0tVemE2cXlWWENpZy04TFFjMy1vNlN6THFqbjFTay0zTFdoR21pSzh0bUVNelAzejlRY3NPZzFWS3hYaTM2RkljWXJxQVNmQlpmSEE?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "ADB signs $795 million loan deals, $50 million grant for Bangladesh",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaTJPTFdKQXBqcjdTR1p3UnZRSWhzR0FDc2k4WDhfV0pqcGk4SmtoaWZrMEF4WGVlQkxOanBTYWc4R2NrdHZCdGFVQ241bzNoYW8tU1Y4OVpMdXdQYW5aTVFqa1BWSGdWS0xZaFhBVHZVTVNMNHVLOENHSjlBZ0N2YTEtRUpYQW5XTFhrSlFhVVdhSzRV?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "NTA declares UGC-NET June 2026 results",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhZHU3c2hvOTNpM2dYc1NCNlVLc0V3eW1HNVNCeS1adzc5NXZSQ0d5NVYzRUJtSmhpU0NuY0JPM3F3M1MyZ2VCSThaLU91aFBMRjM1dHhYMXRhbnBMU09xOFM3VU4xMERzX1ZuMmZJbW5Odw?oc=5",
+     "title": "President Murmu says research-oriented universities essential to achieving vision of Viksit Bharat 2047",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZk0wSG05N2RzcndvNndOZVlzUDhBSHJpaVBoMXBFZEV0b3B5N2RLN01HVnNISXAtMlRDaU5wQWNXcTh5WDV6SXZpT09uTFJzVGt3Q1dwUWpJUDYxX1hwNFFVajhBMEJ2dnR5cmVpdEtsRHBnR0pNaUtPZXh1bVBVS1dNZ29hRzVNc2t3LThITmY5V1ZJREk4V3NvWi0yZk9vQ3dNZ3lPc3R0WDVvQ0gzUHUwQ0tYQUcwaTlPTVgzTkxlbkR1aGVJXw?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
@@ -6370,57 +6370,57 @@
      "title": "Chinakuri coal mine accident victims’ families to receive Rs 97 lakh compensation | Akashvani News",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVVyb1FJNXZnb3paRWYzbEs4QnlDVWNvM2IweHZUcUp6M1Q4eDdObnMzTHZNbm96cExpOS1RckxlZjhMM21sd0JiM1FpVUV2Zko0ckZOWjdPUXhzYkF6Q05weGFoNVpmX3VIekt5LWdXVmYwR3NQVTVYa2JMYXI0TVlnZlNZa3FGVHVRNU5tcjhrYi16RmhzWTFtVkpMTmEzck1fYU5yUFk0QQ?oc=5",
      "source": "News On AIR",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ],
    "pib": [
     {
-     "title": "AIIMS Madurai Set for Major Operational Milestones in 2027; OPD Services to Begin on Pongal and IPD Services on Tamil New Year: Union Health Minister Shri J.P. Nadda",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FZWxCZTF3V01FN1UtbGpadkw3cFc3ZF81M1RaN3pNSHJKNC1ScHlpWEtuUExyQWlyRFc1YnBSNlRvZWtwVlRaakZVejViZG9nWUNIWE9PbXJWTlplMlMyb3REQnMtZlNY?oc=5",
+     "title": "From Financial Constraints to Academic Aspirations",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HSjhIclM3aFJ4d0JCNnIyVlRGaFZyTXRqWmpnZ0RweWFfdDdjX2xHX01PVkFpTXlEcTJZeWZwUkoyTkJkRG95MENKMGJIY2swRVZxTjdIeFBDT01POFVkOGNxSFV3djdLZUt4YW5iNnpnVHotY3JYeHlsXzM?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5",
+     "title": "PRESIDENT OF INDIA GRACES 31ST CONVOCATION CEREMONY OF PONDICHERRY UNIVERSITY",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wb3RwSDVuVnppS2p0RjA0eFZ6WUVFUEpnOHg0c2gzVjZBeGY5Q3RELXoyTm12Y0doZGhEbHNVNjJFaGQ4LWk1Sk9lSGRsUTRQM2E0eGFxTkhsQTliTXRRUm5SWWplWmFEbWg5SXdselVCUU8wcHNMTFhTaw?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "MoSJE Expands Access to Higher Education through Comprehensive Scholarship Schemes",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZZjhfZnN0YUlROS1LNzAydDYyR256ZklTZkhPVV8yczA0c2tOaUZHd2dJVlRYMGZfU3Fmd1NiRXJ0a01FbVFnREtDMkdKbkdRN24tY2hRZW5ZOUJoejItQ3NhTEVBS1U0bmROVEo3NFVmUWVrWWh0dGRyX1JLQQ?oc=5",
+     "title": "Research and Evidence-Based Medicine Key to Strengthening Ayurveda’s Global Credibility: Vaidya Rajesh Kotecha",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0waHFuQU9RRHlXT1NlMWR2ZlJwa19JRFJZcWdWSVlZRFlZaDhrekJacFp4NHE5Nkt0bTJ5Z1hrTGFxYmFiZFRackdhc1hPRWc5QWNMOFJ5UkwzTmtaQUdFa2E3bWVZM2MxR2c1eUdacTdRYm1ycXVMdWJEaw?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Vice-President graces 13th Convocation of Hemvati Nandan Bahuguna Garhwal University; calls upon youth to contribute to Viksit Bharat@2047",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52aWN5MmNPUjJpMWJWeXdySmRxLTJ1aGdZQ0tBT0NkUWJnNkUwU0xqOEJpaGJSREtocjJJZ1RvZ0FUSzFUVXNaT2NhajNRNUZaczMxNk14RURMYW00dElMT1k0UmNuWjdx?oc=5",
+     "title": "Vice-President Interacts with Students of IIT Madras at Uprashtrapati Bhavan",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHS0NhNmtxYzAyNzV2RV9XanI4Rkt3WldNT3I0eGhKNUFCdE53ampyQXNwYlkyLUkwWVdQRnJPSzk1Wm8wQWJmNVByNVNuVDVUN1VtSjFEaWlwV2doTjBTZGxMWE5RWHhuRFQ3Qm4zeTFaZ1VUZExMek0yRDE?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "PRESIDENT OF INDIA INTERACTS WITH MERITORIOUS EMRS STUDENTS AT RASHTRAPATI BHAVAN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hTk56eExvQk9IaW53TDZZNkZxN1Voei1nSWdLRVBuMC0zRGlINDVISUVxY1RHcV8xNU81NGdORHJqN3Bfa2VmTVVRckpHc1prZGNsaEpyX2U3MXlYcnZTZ21lVE0tckgyM2J3Q0NzUUVkeThMYkVZbV8weS1QZw?oc=5",
+     "title": "Constitution is the Foundation of Democracy; Our Priority is to Ensure Development Reaches the Last Person: Hardeep Singh Puri",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lN0JEN0k3MnRhOEM3YXk2cm1lNXBjMHgwUVpxZzMza1BaV3dadWxncGgwTWl4VFFvc2RGZTBIZUJXMlI0NVNKS0paTGxNYm1NOXBKdXowNk9qY2pPNVIyaWpWemxHdG5o?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Digital India BHASHINI Division and NIELIT Exchange MoU to Advance Multilingual AI, Technology Education and Digital Capacity Building",
-     "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOQU9ZM0pJMU51aXFET1JKRWk5cHNYQTB2NVlpMmI3YkU3VnJyM0dHeU1rLXFIcFo4X2hJbFBueENaU0tpWllnRXRFQzd5YmZPTF9LVDA5NnFBdlRUV3FvWllFWlN2a2t1TDJVaERWNGI2N2hVVXp2U0dnNWcxdlJqYkQ4Q3NWdllqOE9nc3dWaHlVWmZxUzhMcGxjcFl5WFZUc0V3engwSnJUMlZJTUNiaDlKSGh1bm1vM0ZmQkVlZHNvdldya1lUN0hXbVAydlp5enNiZllsRGcxXzNORjJWbDNBTzd4YnRnQXRjNUxKR0J4UnJ3cDJfcEtKb1puSnpaQmE4OFgybEdxbGZyMV9KQlp1OWdOUnNXRlpqRmd0MU5SbXRoQ01fZjFvb2N4MEtoT0dtVW4tOUpCOXVGb2JlMVRWTUI5LVJBLTRpLTVYSjduck4wTHhvMnZOdlZocmxBRTJsejZURXdHaUZjSm43Z1FOSTdxWUZNWWtF?oc=5",
+     "title": "Steps Taken to Strengthen Medical Education Infrastructure in the Country",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtRjZNeWEyWXFvMUVwOWdqd3JuWjFPNXl3bTBJS3Y5LXNWbk1GS09QTXg5emZ1YUdfcDVFZU5JMUZFZGVvMU1sTl9ZN0YxR3Q4cUFTV2Zqa1RZZjdlSnhuWjFMOWxFdDQyWS1KZFlIaUtLUQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Union Education Minister, Shri Pralhad Joshi chairs the Meeting of the Parliamentary Consultative Committee on Internationalisation of Indian Education",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9md205MlhMa2NIT2IzdGRyeFlMb2llLUpmbFphckV3NVN5QmV3c2s3dUsxMFdVYlF2dHhzS0tVYmNHa2pxR1pUUVliZlVfSVdiMWdoVDZYblZuU0dJeXp2SWllLXl5dHYtNmJsa0ZTUnNobko0MFppTTdwaFhXZw?oc=5",
+     "title": "From Educational Aspirations to Greater Opportunities",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZeVpGclhFX2c3bW5paHk5N2owS21wUkZja3ZXdXc1R2ZkRVAzanZoSXNydEwxMWw5SHJKaHpzVWs4b3d6bnRKdHB4dzFPeS16ZDBHdlBEOHdfc2RLTjhzMEFOT0hqaW94OF8yTy1YN3VtZFlLQlVGc0g5ZWZLQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "From Financial Hardship To Academic Aspirations",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ONkZ5LWtiRFFnUFdWRnFyVnpIU2Jfa0xoaWluV2F2NXJzcWFBMHFNYndQa2oyQlkwWV9NV3R5Wmp1UE5BaF9iZEFEVmMxUzNXVXJYWFFWMUVrS19sVFlSUGhVSWItbGo5eDI2RXNXNmNSc25ucGNsYjlMeWlLdw?oc=5",
+     "title": "From Financial Constraints to Engineering Aspirations",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YaEl4TzRUR1V2T0FBTlFGOFVjbk1aaWllSXc1d25Ya1FHVmROcGZabjBqTk44dEpaWTZ1bk1RVGdPQ3dTYVpnOFluRWhCRGNxOXJ1a0RPYzdhcUdEbHVOTm8zcGhiM3FpN2RnOFc3OTFPel83TnFkc2d6MGtfQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ]
   },
@@ -6829,22 +6829,10 @@
    ],
    "news": [
     {
-     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "State Tourism Minister Shankar Ghosh",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KbVRWeEk3QmFhX3A4ZFRRTUtUajVNUEVBLXZzRmR6VWlfVTNRTHZDY0pmRVEzdHN0MW9uT0Z6cTM3akc4ay1wSzc0NkR2Ui14T2lnYkZYaHJLWEYtSkd6dlR2Z1B5WlVUdFVuOFlxcjlmUjQ1?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "President Murmu inaugurates 73rd Annual Arts Festival",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1NobExyQ1FoOWgyX20wRGh2bHVjWVpuSXFIc3puazBhOGhLSVhBNG4ydkl4cWRlNHVTODdUTkNPOEM5OXVranVfSVYtVUs5M2hQd09sTnJBb0ZNSm9mVEIwS1RPemhjSUY4VWVxQllBR0tSbXFGYnY2WVR1eXd0X09hWF9aTVY0SXFB?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
+     "title": "President, Vice President, Prime Minister extend greetings to Meghalaya, Tripura, Manipur on Statehood day",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOG4xSmRhX2ZoV3VkVnh1dXFuQ0RMNEpSalc1Mk1VWEJRYlRiXzBTQ2ViOTJmSXdoRUc1enNBQ25ZR3UtU2hFSjNWRXRQVDhaclpnUUdTOTV6YWJMUnpIQ3VybjF1ZGEtTERENkw1a1Z2ZzRYXy1icTB6aU8zZUNtTm9oRlZRSV9jVkJzYkVfTFV1LW9wcVJqVjNnUXpfRnFuMWszSVJnMnk4WjB6SzVsODFBdUw0ZFFQNDJSeDN5Z0s3blU?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
     },
     {
      "title": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
@@ -6853,15 +6841,45 @@
      "date": "2026-12-18"
     },
     {
-     "title": "Rajasthan offers unparalleled investment opportunities in tourism: CM",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVExsWWdTQkV6LXJvYnh5LUxENWloTE9lVExMZklPQVlLYUVhbjdYMl8xRVp0d3hJYmRYYklpQ2FMellHN3FYc0FkVlJtcTBNT0RwcXdKY1p2OGZBMG5EOENuZWpsVEFrVFZTUXlJTGxwM1pjWjhERnJRekFOdXdFVS1rbmNEbDB1LXlVUUxhZHNBZF94ajl3UWxB?oc=5",
+     "title": "UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5",
      "source": "DD News",
      "date": "2026-12-18"
     },
     {
-     "title": "Sikkim to introduce integrated online permit system for tourists from Jan",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVExpQ0dWLVdzWFRGc3JydnRTLWFjaG5PSldISXNmS1otQ201dkoyaGVYbG8zTlA2MnU5djZEekZHT05zTlZIdGVGOXRKem9wN0JubTVGV0dJenNXWkJ2ZXU4djhQX19rd3VnMXpNczBIQUhkc1U0THYtTWN0cmpWbjFmWHVrTjUwc2NpVVdFZE80Nl81OUN0cW55Zkd2RWFi?oc=5",
+     "title": "VB–G RAM G Act ushers in new era of rural employment guarantee with 125 days of work; generates 66.33 crore person-days",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVQ1UUtyNmZNVDFYa1NRU2IxRHhBTlhrTkR1SnF3b3hIaUJqU0lYdElXQWFmX0pQRVlSNmlJRy1zeklVeXlianU4TE5HU1NhTlFGQWZjYTJwUFVfblBiYUd2RThpY0VwRzNERVBLbkV2OWYzR1ZhRC1NVGtEVU5kVWhialROUHROVU9vblcxMWRDeHFfWWF0SWVfckprekpqd2FBRVAxR0Fsc0xMZWVjbnR1UUVreGo5d21xSDFmalFEOVFkaFA0aExkMTRNQTNta1FYdm9ZZVdjN0Rr?oc=5",
      "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "President Murmu inaugurates 73rd Annual Arts Festival, marks 90 years of Kalakshetra Foundation",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXdSSV9EanF3dUFsQjlLdnFpb193dktyYkVrUGNBOFE1dVZkOGNYQmhSWVNDSHVnSEQ5TVR6V0otWTNWVUFHVktUVndVY3Y0RXFNdnU3WmQ3bjBTTzVoUTFBZ2Zfa2k2U1gyd3M1TU1iZWlKc3ZKWkRkQk1vaFJYT3ktUGVsRVZsUU1pejVzYmdhUDQxOVRTT3h1N3BsSUlSUUNkOUd3bURtSzBKX1k4Zy13OUtwSVZVbl9PSA?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "India partners with Amazon to boost film-induced and international tourism",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXFzZElyQzNsSW5HcERZOFp0SU5kRjFrSkV6ZFhKTVkzMHNMSnlndkNRTkFtQi1yYXhaWF95MTZhQnRIM2tjanBJMXVYVDIwWGdmLXlQVWpuSVJNQUdzeGVOY2hHSXFTYVFDRk1mbzAzbG1oZmFIaXpJRGdlTS1rVzZFS0hvUmNvYWxCSkV6M2R0UDcxb2RWYi01ekJuRE5mclE?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "UNESCO Representative List of Intangible Cultural Heritage of Humanity",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkFRLW9WdlJ1X3YxZFRfRmFsM3RJOXBIOTBRdmx2Q3JpTHhqVjNhazVELVQ2LTd3UFBmbS1fUXN6eHFvZ0J4RjJkTlhBYVdYSW5Rb0kxUnRTQUFYa2V2Q25sNWVlQXZBSHp3WThSYk9CVG5YcG5ZV1RZaW1DX1BQaDV5endfU0N6SnNYb1dtY05iZ1NxMC1mMENXandwbEZoX2c?oc=5",
+     "source": "DD News",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Union Minister Amit Shah sets target to make Bharatiya Beej Sahakari Samiti country’s largest seed producer",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObi12Rll5RmktcjZxYlNDY0lXN0dvSmRhQnBWcmgwbXJQSlpiNlVxWkt4U25FbkYwbU5NTVZzQ0R5cFhKeGxVSk9rYllCaG9VN1VmUzZYSjVDSk5Pdi1YRFRxVFVCVjdleWpQV1E5ZnRBcTgwYXEwSU5FNExjWkNJM1VybV9GQm9yV1k1UVZLNi1wX0NkU05Jajc4aVdSZnQyVjB2T0tRWmZTempzdS00b3phMHVuQmtEaGlmZ2hBaGNWNTBDaGd1dWRacXg?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "President Droupadi Murmu calls for greater ethical responsibility in using written word in the age of AI",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlpKQ2Z5MGJJSVRzSmNMQkxUaVFLMEFjSjUxdEVxdUJwUnJKV2pKYW4wcnhhRGwxLWRnMDFxcTlmT0c5QVJ1Sm8xalBhMlBINjlMYjlWMFgyWUtYV0xTWDJsOHREMHdzQlE5eE8yYloxLU5Nd29sdlRkRnBNcW5KOHF2NnE0ZUktaDhpX2tlVnVsMkVpTTZBMnozTFlPbnI5c0RkdWdVTQ?oc=5",
+     "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
@@ -6871,84 +6889,66 @@
      "date": "2026-12-18"
     },
     {
-     "title": "India and Sri Lanka strengthen cultural ties through shared Buddhist heritage",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjZwYzRMa3hoc0VqNWtyOFRLZDRVTERsSTFwQjdNa3ZKcWl5ZUNpLWdlMTZ2X1dYOV9QOVNsd2hpTmFuaEVjZ25GdHNEdkQtSjgtRGxYUGJjSk9Ealh2ck8tT0YtYUZLVm1QR2YwY2Nuc0RsT0pSR1JiQ3dnU1Jib0RLRDhBTWI4MjRVODlKblZfTTc2RkpHcS1sRVQ3U0dWa0lMdmNQNUdVWDQ4QnBBckZB?oc=5",
+     "title": "Mauritius President to inaugurate main events of International Gita Mahotsav in Haryana",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlF6STFYUzltempNQmctSDlleUlmRzNEQU1VbG5QYXJtZGlhSUVFaE5qRlBFYjhnd1p0UVNTMUd0ejQ3ZVZRV3c3S2ZDNjZvT19XVTYtSXJiaHg4d1hvZ2R6UV9CeGoxdjlIdVVYYWFycEVOa0J2QlVvRVVkSVNKMXBPVXNWN1lJQzB2SmNxWmRXRWNFZ2ptb2lIZlhualJOd3lNWFF0eEhtTDJSVTZIbEhsUQ?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "31st International Film Festival of Keralam to conclude today",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmpPVWdOREtSSC05TEFYY3dSMmxTUTQyTUJIVVFFbDZhUmdaWUxoY3ZHc1hZZWRNR19pQ0g4cWtLSDMyRDExVUNndGlQOUxoNWxaQWU3MmJwUzJ0QUwydTZ5djhXX0d5U3E3THlSTnBsdUJtNmhRLUpVODVsbmdGYjI4bTdoUEJxeWlKNGlXdlQ?oc=5",
+     "title": "President Murmu says research-oriented universities essential to achieving vision of Viksit Bharat 2047",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZk0wSG05N2RzcndvNndOZVlzUDhBSHJpaVBoMXBFZEV0b3B5N2RLN01HVnNISXAtMlRDaU5wQWNXcTh5WDV6SXZpT09uTFJzVGt3Q1dwUWpJUDYxX1hwNFFVajhBMEJ2dnR5cmVpdEtsRHBnR0pNaUtPZXh1bVBVS1dNZ29hRzVNc2t3LThITmY5V1ZJREk4V3NvWi0yZk9vQ3dNZ3lPc3R0WDVvQ0gzUHUwQ0tYQUcwaTlPTVgzTkxlbkR1aGVJXw?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
-    },
-    {
-     "title": "5th edition of Khelo India Winter Games concludes in Ladakh",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0owMFNaNEJFMV9sSHYxTW9EOHNxTHN1TENtVjNkLTVGd2N1NnI1anZCcTg5dEJ4VkktcnpRM251dzEyNG82cjQ3MnFtaGtNdDRtbWM2a2g0VERWSjFxYVZLY2wwRjdyUkVWc0xIS0hUTU5uY0VyNXpmNS1SOWJiVEs2bWxIcHcxUmdiOTVR?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "18.12.2026 HEADLINES:- ➢ Assam assembly passes Bill proposing green tax on transfer of owners",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xVHlqcjF1YWZSMWpQSW13ZUozckRZN0d4bU45MktHX3RnN3ZGNDVuQTJWV1RUaVlnTDYzakZDazVHVG5acWJ5blRGVzZRcmM4enBQN1ZjSHl1M0JEc1RWRUE5THlPZFVEMm5LYlMwaUluZlZCMHh4Wg?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "President Droupadi Murmu says, nation’s progress must reflect its citizens’ values and compassion",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVJXdlZNdGpxeXEycklSaE5QaE9NRGxISV9zMXRmMEktZmo4Szh6bXQ4amFxVTllVGxENHJBUHRheUhNbnNudjlkNXlPdkgtVGlYOGFIVU11OFdJQ0hHd3FoUDhKTFIwbGI0QlFxakxEampCRUtuYy1CS1l6aHRXQXB6QnFmSjdwUko0V0dHUXJ2QUgyQlVlUVB1WV9hU096UU5nZ3BDcG9fenozak1CRVBvSXc4ZHlZQnN4dQ?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
     }
    ],
    "pib": [
     {
-     "title": "Prime Minister Shri Narendra Modi participates in Janjatiya Gaurav Diwas programme in Gadchiroli, Maharashtra",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGZ0pYNXMzNzZ1R0RneUJsdVZINmQxcFhjckg0TnNnUmI3dmExZExRdlh4RVJ4X1F1UDdNM0dGUUdDa2RZUE9yaGdLX0JDU1Vqd0tVa2Q2WF93bFFxaFRMNTdjQUNaUG91OC1DQ1lOd3hIbzF1cm8wUUd3?oc=5",
+     "title": "Ministry of Tourism signs MoU with Amazon to promote India as a Global Tourism and Cinematic Destination",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjdE5leFRzZVlQSkVONWtKeVN0OXFDZW56WEV4ZzY1dzNnbTc4eC10akJnTl9IRzI5ejAxU3NGUm56RWtDeDdGQU9lcWdyVGRjUjZZNk95LVZVYmRpSkNjNTQycklLbG1FWXF3RmZsVTkxS0JNZW94LU5KOG0?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
     },
     {
-     "title": "PM-SETU to strengthen North-East's skilling ecosystem through industry-led ITI transformation; Tourism and Hospitality identified as key sectors for global employment opportunities",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYW5EUTdEYlIwRWNmUnN5WkpVRkNpN1pqYXVEYUNsbVBkSE41ajdSZUxwMWJsdUp0NFB6dmprMDFWdFB6WGdCc1M1MVFKckExTExHR0l2SVhZVVhaSGw2M1RtRzAyYW5mYk94bjE4a0lpd0dMNTBjQ2JUNHZQdw?oc=5",
+     "title": "MINISTRY OF CULTURE SIGNS MEMORANDUM OF UNDERSTANDING WITH GOOGLE ARTS & CULTURE TO DIGITISE AND SHARE INDIA’S CULTURAL HERITAGE",
+     "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNZG9JRGMzNkUxWGZ5cGpuN29WTVhsbU1wRHRfWDIwWFp0RWE3dzAwOTF6WkVSWUFLUVkyUnUwMDR0TmlYUnhFWFBVUnVoVDlRTmFSTklCRWtKTG9vbG5JVHZRUENKNzlxNkdVRGFvNUNRbTJDckxXUjR3TjBKZVhmNU9qVE9EQ3UwYUJuejRYa3Rib1ZUOGdRTkJLdXpVbUhDNGE0TzZaTWd2aWVyMjZuQnRBVVEtWlNRMmhiVzA5bDlNM3JIWm10NlZxQlpPcmtrakw3U0ltdXFYR0NTMmlnWTllQmN0WkdnX0FPSzRsbl9VaGt3VkNxWEFJNWN6NHBqbDdmNTF4Y0lDMl9JSUhxYXRXajRHOVd0aHNnS25kcElTSkNYYVVXUlNHSlhIWXNGS2MxVGtMb2U5MVZaNFN6b1IzWFhlcmh0X3ZnZUx5Z2RmM1RNdTU5aVFUNV9BVzIta3FfOFAxRzBJR0Z0aEdvUmUxT09acGlWQUp5aFN3?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
     },
     {
-     "title": "Year End Review 2026: Ministry of Culture",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XNm03Z2p5VHlCeGgxdXctRTNjZEY2eFBzS1lGazNkOHRURG1YQjAtVUpjSVQzeW92dk9raVdvRUg2M3lJMVdUZFFBcmpmTk9pODFqN1p0aU9IMVptMEhSNW9xSkhkTkExWTg3aVp1UHlxc1dYdUoxTG5Pa0gydw?oc=5",
+     "title": "Union Minister Shri Gajendra Singh Shekhawat Chairs First Meeting of Reconstituted National Medical and Wellness Tourism Promotion Board",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0Zqc3JoR3djTmJOTWJCZC1LYkFRSVFMZTBJQTVScng3Y0JnLU5NMDE5Sm15MGNHZ3U4dG1ZRGJDdDNvbXVUd0VfVkFPY3UzRkNnMWtvek9IcEQxRXgwUlBWSFhZdEstajNLamlCRHpZZ1RCUWJueGtXelVOMXN3bA?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "India and European Union Free Trade Agreement Signed",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAydlBvSC04b0ZxczZQbGZWUFpzNVZ6eDUwWWRkQ0xyRm1ZNHdWVDVrMGJrV01yc1A4Q082bEZlZmlGdmJLbXNCRVZJWEQtdnE2NzAzMjFsZEZEYkd4YXlLM0FydlN4RVdodjdJUVh1elAyTEVRLTEtVW5iYnQ?oc=5",
+     "title": "Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWVdZdHd1R3h0ZldpeUYyZGY3NnYwYVQ2bnZVR3BJWFB3YmpfVTM3Qkp5b0FheWloQmJpYVE0ZWFlR3Jld0dFanVBRVpub2Y2Yk12U1hfbmVuNjFnSXl0TWNKR0xOekVFRkR6V0ZCa0RNT0xJMlRPM3otYjhrTXhwUQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5",
+     "title": "IIT Bhilai Hosts International Conference on India’s Intellectual Heritage",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UUHRWMXRUVGM4R0gyemRyWkFlaTR4Mmg3MlRDa0dLeWI3YTRwUEY0U1owQk1yMjAzTTV1Y2FlNTJhVk5Jcko5RG9idTRuWGVieWtaWVFuc05DUENKbkdMQlNzaVk5czFPRzhGR2hhN1k3YXE5WkhqTFVLYllHQQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Ministry of Tourism holds Stakeholder Consultation on MICE and Wedding Tourism",
-     "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPd3hIRUlMbkd3bnRYVm1yOEwwTHhOQTRial9LcW5rS05FbnhzTW82MFJnSUZUT3FMTlJVY0NtUE9YQWRyOVYtd2Z2SHUyRGphYlFMbzJsSjBfLWxpdlRIRkhpZy0zMTNVUTE3Vm53am92WS02SHEwYUhGOEZmQ0RFUU5aXy1HY280UEFWNGE0Z3ZUNzFKOUo4SFVadGtVaFNjcWo2eWx2bERhNUVkbTRFSnNfeTdGVDJIUkVIYXRZQlVQcWZMQWR1cmI1eVBzdHFZeTNUX0Y5bElGMnNqYk9xTmNSMnBkY24wN3BSQzNzQV9scVJTdlAtYWx0a0ZXR1prc2N1Y1hzMEJVbUYxOG1tczZwNUpKaXNCcVNBTWtHUWk1VFlNenpTdjhXUHlWNU10UmRCQUNISTUwOHRZa3hkWFpiVnlLT2ZYTnloOFp4cUhIazMxeUh0RlF4dnR0dVVGV01pR1hkZ2VsYTdDTmdrWEF4SFJOeDM5MVpzaA?oc=5",
+     "title": "Ministry of Culture Convenes \"Creative India: Collective Possibilities\" at Bharat Mandapam, New Delhi; Invites Partners to Build India's Creative Economy Together",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY292TEExQjl4aFVfbkh4elREVUpfd0xzX3dhbFpaa3EzQjA5ZmM0bVptZVJXcVIteTZsSDMyaTdDNFdGdi14NEh4R0NqRlpEWDVBUDN4V2l4NUNuMlY0dU5VWWJYZ1FLUlpUT29HZ3pOMDVod2NZMDY1RkFFNlhVNg?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage landscape",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MVWVMWlI4X1ItMThFU2FycTh3THAwRUJ0Y1FtNUhrdkZkY1ZfU211T3NhM0ZvS0hoNUVHN0FDOHUwOG5SQ283eFJCNVd0RnJlc0N5MUJpOEJyQkJqSUtCeDVGdV9OcTRNaHBpX2pvZGVaRFpZM21KU3BwT0E?oc=5",
+     "title": "IWAI and Jammu & Kashmir Government Review Progress of River Cruise Tourism and Srinagar Water Metro Project",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NdmRlVmxEdzI4cXF3RHNnZmMtWjFOMFlJVEpYTl81NE1rYTMtd0xmR0ZYZjlMTzRDQ3BRZnhGdFNyeHAtZUQxMUp1Y1QzclI0WHpSSjFnVzJ6djE5a1F4cTM1WHZtYWN3?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
-     "title": "National Policy for Heritage Public-Private Partnerships",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QQXM0QzlVZDI0OHV1dFJNb3ZoOGx5ZXFSUTFBd2ljWC10OHd2V2h1T2JSRFg2NGhuLTNYSFUyNWtTdHJsckM3djJHNGlwci0wOE9MUWxYb0hIUGc0dFo0ckxJYXc0ZGhDc0x0el92TWY3Z3hEbWZ0SE9XYzk?oc=5",
+     "title": "Chhattisgarh’s 10 Digital Creators Visit ‘Bharat Parv 2026’ at Ekta Nagar, Explore Statue of Unity and Rain Forest",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHazI0U2tPS0RmZkJQa3JMUkNyZFhOeW9lekFYN1ZQUTh6ZlFUaVVXYjMwcTA4bXp5dnI2VF9rTWVUTndPczFWUGs1OTdWcmpMV25GdS1GZ0NMNVoxTnJZay1Rc2d3TXN2RlBz?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ]
   },
@@ -8070,40 +8070,16 @@
    ],
    "news": [
     {
-     "title": "‘India first, national interest above all’: Shivraj Singh Chouhan hails PM Modi’s 4-nation visit, trade deals",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVV5NXZfTW0wLWI0LTRHTVJ3YTdRUkFyYW9pOVB3dUlPWTZzVHRpTEJTdGRiZFFsZ2M0R0NjbXlIaHhFM0tqY2ZmdnhEZ2JLVDBRMWIxN2E2V3FPMmY3emRFT28xa3BCckxINzROVkVLX2dtbDg1RzducVRDYUdCZG84dnMzUnhrbWFvSVc3UXlyX3QzNThaLXFVMTFJUmhtYURwUlBoOWtDVnVtUGFSY3ZHWWVGVjYtWTBDNURMNXNEdUYwOFVYUA?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
+     "title": "Shivraj Singh Chouhan welcomes India-US interim trade agreement, says farmers’ interests protected",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON29zNE1aUm9KZXpCblNFeEpNRUpkSkxNdUlGTFNXR2JoTFFFM0QwLWw4dkpBWWhZQUl2V2RRUktkVnVucDAzeWIzZzdjY2oxTzhiNzlKQVBnUmpPRjA3SkZCWHZ0VXdzZmFlTkhFbUlPQUUxajNIUTUxWmt0UVMzTlh4Qzd4a19lTXRmQzBRc1RDTHZYQS1VMWtWV0wzeUpqSHBRb2xPSktQQ0ZyeGpYM3c2OG5aLUU2ZUhSeGw0NA?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
     },
     {
-     "title": "Cabinet approves MSP hike for all Rabi crops for 2027-28 marketing season",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM010Q1plSVMwbHFvX0VleklEV2Z2Znk5RVZzVzlrUW43N09SUlNIWVVlTnlQMXktYkdrUXF0Ynhva0d0X3lDNXBnRVNYY05HaWFJSUZHbmRKSVVHU2FPNHRPLXdfUFNuZ3pTU2hjS1hZM29rWXVFQzZubm9pWDJYaGttYXNaeWt0M1k0eVBCS1FUT3U2bzdvb01RcWMtQW11?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "India to host ICAR-CGIAR Science and Partnership Week in April 2027",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFRJNmx4SHNjZzNfMTN4eWJidnV4eDlGZmtaMi1oWHd2SHRoSGVqYldUaEVZTHE3S0NCZXB4aER6blZNUlhjcUtTS0tRT0E3UXNpNi1GeXVfVlg3SUNBSFp0dUFucEs4SWZaa0gyRkZXb1dSamNobDh6MUFKUGFfX3A2MGx5d1RrUkk2dVdVYnNQX0R0RW9JZA?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Mizoram woman farmer to receive FAO award",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWdiMFhTOTg3ZW42Ym5rRU5xSzVjOHhTSFQtVHpsRmE5OWtNaGpKUW55RTNPRU9VNTgtdjIwWHF6d3pRYnNXeG1zWUVVa2l6RmtBVG9VWWRDS1VwVE5BTUZuLTlmMjN0SVN1MXNTTkp6bDViQUE?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "V-P Radhakrishnan launches India’s first non-GMO high-expansion popcorn maize hybrid seed in Andhra Pradesh",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2hfZ2xpRUZ0WFNneVN1LS1TdEgxV3FqRTVfenF4MDJIaFhVMDlrOGJQenZLOGxCY1pSUEVuY3kzY1FKeVJDbUhpOU5zVVozRkZPY0ZKbDZMdG1yVTVZWHRyNGl6M2xxTU5KR0FqQk8yX2tZaWdMZUlSTDNsdXNmdEFwU3dNc1Z0WUtwemJ2M29EbmtjNjZUSEltSkEwMDBFNzFPMXh3WC0xa09PdG1MMkR4eFVhSEI2WGRhaE1zUE51Um1oSlBJOXhyY0s?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Fertilizer imports rise to meet demand; government ensures adequate supply across country",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFBfZVhhck94c0ZnT2x0MG03RG81N0FsTW9rVkJFd3BNV0FNQ2xNWHFKbmVibG56eExKQTBla09kYkRkUmFNem9qelJXaVBRVFg2dEk3VEVEa2VyR05WRXRwblZoWlpmeWlubmJjbWY5NkE0NXBHVmowRnozZGRGWkY2T1V3QTlpTnhWeUlwNW1rNmxPb3Q3UWZycUQxaTJZbjViZEFZeEhCV0dEdzVfUnoyZ2U?oc=5",
-     "source": "DD News",
-     "date": "2026-12-18"
+     "title": "BJP accuses Congress leader Rahul Gandhi of spreading misinformation about India-US trade agreement",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDhKZ2hUSW5ERWxqVFhwaXd5WVhjOFZzTndya1g4YjZXdy1kc1J2NnNUOGhMNXpoYV9RRndRMGxzd3ByWlVpT1BmdjItMDF6YXZpYXhwN3dJTlZVUXFJbTRMWnROb2FONUtzZkM0VmRhVk5OUjJ3ejRlUnU2WFluZ0JYblVqRl9uSUpLeHhtWG9saWlYRlVkXy1LNlpqOWxISVBGV1pWSEdkTFQ3TzFtb3psUi00elZ4YnBiaEUtc2dITTQ?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-19"
     },
     {
      "title": "India, US conclude interim trade deal talks; aim to raise bilateral trade to $500 billion by 2030 | Akashvani News",
@@ -8112,40 +8088,82 @@
      "date": "2026-12-18"
     },
     {
-     "title": "Centre approves 29,976 houses for Tripura under PMAY-G for 2026 | Akashvani News",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeF9semJaVzd3MHhYMWdDUWhkZnBVb2NZbVhuVW9xdHVjeGN4aUJnY2hQcFBFbllFUXdmTFI2QjVHUGoyQnJzM1NCRnV6SjFYd1Y2M2VGNHROZU1kOVVfSGNJODE4YVR2bGdhbFpZUklZSUNCNl9EdEFYS1lvdU1EUXVaZFdqSVpCY2J5cGpmOGoySXAxb0E?oc=5",
+     "title": "Union Minister Amit Shah sets target to make Bharatiya Beej Sahakari Samiti country’s largest seed producer",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObi12Rll5RmktcjZxYlNDY0lXN0dvSmRhQnBWcmgwbXJQSlpiNlVxWkt4U25FbkYwbU5NTVZzQ0R5cFhKeGxVSk9rYllCaG9VN1VmUzZYSjVDSk5Pdi1YRFRxVFVCVjdleWpQV1E5ZnRBcTgwYXEwSU5FNExjWkNJM1VybV9GQm9yV1k1UVZLNi1wX0NkU05Jajc4aVdSZnQyVjB2T0tRWmZTempzdS00b3phMHVuQmtEaGlmZ2hBaGNWNTBDaGd1dWRacXg?oc=5",
      "source": "News On AIR",
      "date": "2026-12-18"
     },
     {
-     "title": "India, EU sign landmark FTA in Brussels in presence of PM Modi and EU leaders",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcDlZQ281QVJaVk8yeVJQTUFQc1dxN2txcER5N082N05BcWJBaVl6eks1ckYyaUcxYVBjaVFrWFp4Rml2NHR6U3B5X0szOWlhV3pJbnIyR28yWmlfOXppVlVKRU9PT2hyTUR1MnFtZTRXZDNnMTBqTHQ2ZUEzeXozVFZKRnExeUlDbHRJeXNwLUtxRmZIM2NQSmNidUh6MEExd1VmMg?oc=5",
+     "title": "PM Modi welcomes conclusion of India | Akashvani News",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbFl6NGlkUnlHd1d4dEZhQ1pOVXBmdThoRkduRFE5ZUUzYWZnTEVkalpueXFSckRCc1NhN29rb094VUJFcldZbkl5REhZQkMxSlJjbmF1TC1UdHRZSUt4Tzh1WkROM1lVMFN2WHVKNjdZcnV5LWJxOVE2c1lsSGNvNVpkM1IwYktpazg5M01vZlpObWVyM3F4TGwxcGdUTmtTWDFTQXVOUG5IckRRZWlxU0c2RXFtM2hSd2k1SWNRTzRzSWE1TTNfS3ZYRHhBd0pCNWk1V2hBdUEzZGlqNkRGS1JfdHVvbnRLaVBDNg?oc=5",
      "source": "News On AIR",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Asansol coal mine blast: Death toll rises to 42, rescue operations underway",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ05xRm5sR0hHRFdIMUF4Vnc3S0t5UmVmNzZpek1CT1BFOG5jSzJOaXhpbWZxRXFRQkpYbWNDMncxNkRIMFBENUtVaGYzQ3ZYZXlKaUMtUEJibmRmazI4TWM5TDRaNFhUa3hwMVVUTGktVE4ySUEwQUVic3NGUmVSc3dkQXpJaVBFaEJXZk9DbTViYXRsT2tlbHFIOXZwWGEx?oc=5",
+     "source": "News On AIR",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Inviting Ideas and Suggestions for Union Budget 2027 - 2028",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORFd4V2h5b1VreG5DMGVhQlpYc0pkZkRfVWlmYk9jZzBWMHRRMHpuN0FwTDJqcll3YkVEZkl2bmNMMFlvSGtmcVhvT2xnWmdmb2VEWjBXTjJLMGlJVlV1U2VLWWNpZ1NpYVNZZXUtNUI0WC0yNWZvVUZKWldzaFVTUnNwbG1SakRRUDFMSWxZSQ?oc=5",
+     "source": "mygov.in",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Ideas in Action - Building a Better Goa",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uNzF5MGRaZ0FkRWRRb1ZkRGoyQnpPTmtXektkV3oxa095dGV5Q2xSUVFmWkp6R1ppUEt3Y0tfSWUtVUwyYlRSVUNxamVWNEhES3ZWVF81UTIyVWlBQU04ZXhuMEdFSTdUa2c?oc=5",
+     "source": "MyGov Goa",
      "date": "2026-12-17"
     },
     {
-     "title": "News On AIR | December 15, 2026 10:05 AM",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2dzcnBheTVSU0JJQkFGSWhfNUFGLXJYdjVFZFllM3VyNHVJcmhUbC0xSEdiQTZ1eWptRjlLZDFCMm1jVjFhYkNvUmZabDk2b1Jfdnk2NUdvSFQxTEdNRkoxWTlkMmY0T2kybHczRG5GaksyTXBXMktuQkdGU0JOc0xnTzZsT05xZlpRRjB3M0h4YkNhRm5QMXBpVU03S3pfd3pIUzFoNlpjMFlSMm5veFZSU1dJZFVGdUdWUFl0M0tYLTJIODVyLXVmVQ?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
+     "title": "Task | MyGov : The citizen engagement platform of Government of India",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14MzhrcG5DT3JqckhBRGhpWkUtaFQ5MWdHY2tFRTNMRXAyR25FTkFWUlZTRFR3MnZYOWI2VnV3c3l0QjNaZFJQR295d2NuY09raVRBLUlyT0tZRS1fUmF6clhWdDMySGVXaUtIMWEtX1FKZjA?oc=5",
+     "source": "mygov.in",
+     "date": "2026-12-16"
     },
     {
-     "title": "News On AIR | December 15, 2026 9:45 PM",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWFd4Rml6WFd5UjZxdEtGRGhlM08zdkU3RmZucTFMbi1aWHlOVFJ2UUtMcUpERllBTG5RVEZjMlY2N0RuWUw0UU9BWlhRYWd2Q0h4Wjk1M3VfRnVfYkdEbXQtVWNueVRQcE53bmo3TEhxWExGd2l5OHlpQXZ1WEdtQzNmR3pLc3Rpbnd0V3p5czg1cjkxYTRfVWx4SzVQWU9rdTFoQTRlXzJsZGVVWnVqU1Zhd3NfUVU?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
+     "title": "Chhattisgarh State Creator & Influencer Awards 2026",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm5sTXpvTkxlRllnMnkxV0hiQUpaVWdNbWo5ZHExWGtEWjBDRmlfTWdSa3VBbEl2UE5BaWZHWXgtQjhZR1hHX3JUaFJGSG9kXzQ2aDhhYXpwSHE2SE96SWZTci0yQmVpckkwajdfWl9KLVNIUjdqdjgwanh0OHNIYXBpaUJKTlA5dG9GTURhREc?oc=5",
+     "source": "Hamar Chhattisgarh",
+     "date": "2026-11-12"
     },
     {
-     "title": "Govt to launch 1,000 soil health entrepreneurs to expand soil testing access",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOHM1YlVXeEZXWjkxZG9UZ0QzbkRKcTk0NTM1TzI3NGpPS05EYmtCakItT2Ewd09pSjhLTGxza2s0ZnhOUzFlWTdRQTJoOXF5ejlTcmk4eGhYS3BDZHBSWk5iMkhZd1c5cVg4cjJ1WElzLUpsdXVleWNZa2ZGYnY4eVdZMS1lblJtc3VSMTJPaUlpMXJ2alpJUl9kMC1ndkNqV1YzRk5QWHlSbEdMT3g3TVMwVXp3SE1ENk90STFGRndOdGROOGpWM1ppYWdqUzNjY3YtTW0wazdfZE11S05vbFNwcEc2Nzcza0VjTUFRM2piU00zSFl6Sl93Q055UGRta2FB?oc=5",
-     "source": "News On AIR",
-     "date": "2026-12-17"
+     "title": "Winner Announcement for Stories of Legal Adoption- Every Child Deserves a Family Reel Contest",
+     "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5oSWVvdk5haFA4V09JWmMzUnA0N1VsdzNENDZiaUV2U0pUVUNVenplLU5WX3B6eHBXS3c?oc=5",
+     "source": "MyGov Blogs",
+     "date": "2015-02-27"
     }
    ],
    "pib": [
     {
+     "title": "ICAR- achieves another Genomic Milestone",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aNEhVZzRMMnF2VW9XMVdRNVRrei1yV2dQa2E0TFJJLWZleC1xYWlZbzFMbXRrZzNnVkdwYlpYZXQwY1FwaWNoTG5mVEt6b0ZuWWotSWV0OERoRWliVUEyY0VYeldzVUtk?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yRldmaUYxMHRxcmxLMkk5ZTdpUzQ1cVpjd25PRGtJLW9ZcWphTjlOaXJJQXpqMlYwZHFvRmt5OFFUMnlJbUFrbXJJZG5KR3RaaHg1UEVFb20wY3NpLTJudW5oU0FyX2FSVmszZkdnVHVqbWw0Umd1X1NQN2ZQZw?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
      "title": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zSmctbWNzeFJwZVZ1UWc5T1ZxWXRuQ0Ixd2dLVmU3VUt0UVZOai1EUXJkUmJSWUdJUmREV2QwOGxCaUZyYnd2QXVkV1FqV0syb3pwTkM0aE1uWWEzT2piX3owY2NvYXdLRG1yaUVaejVzSmN4d2VSZ3lGMA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12cWxGRC1xY3RNYlNKY21aV3prVjRuaFNRd2N3bFN0bmxWVHhyNzVzY2xSS25tMGhoMnM0ZC1oUVBCT1l3THM3NjItN0hta0RNd2R2OXgyNnBvRzZyUGRrZk9saHhuNGst?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yRnhyai1wbWtFUTNTeE1Xa1ZXU0ZsUm1JMnVjYnBTQXVvRGVBN1hpYjRSMWlGLWR4Mjd6MTVJeVlFWkpVaC15RnlWSG03QWpPeDBlN0FnLTJRbFBrS1g3VlROaFBIRDRYa0YtVG5PZWZMVzE1R2RKSkgwOVA?oc=5",
+     "source": "Press Information Bureau",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Khet Bachao Abhiyan: Farmers Trained in Soil Health Conservation and Sustainable Agriculture",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xc1RpbmVjYlRJcjRPTGR3YUdVcmdRSm1fMUFlN3phejZ1cnZtdS0zTURLNmJPaTgyc18zNEZNMkE1ZjJ1M1V0WFZ4LTRUUF9ESGZ2ZklkR3NKTVY1c2RRWk9VVHowTnJuOGc0?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
     },
@@ -8156,40 +8174,16 @@
      "date": "2026-12-18"
     },
     {
-     "title": "Food Security and Consumer Protection Play a Key Role in India's Poverty Reduction: Shri Pralhad Joshi",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHdrMHJLY2l3SVhtX0hsdi0zVV9SYnJfbUNWdmh5UmxMODI0a3U0YUlwWXNYTDB4N3ktTC1KRlY3QUZGellsbjNSaWNCOUhxX1pjTDhvcnJPQjBaTTVNbU1WTGhVOEZnZ1ZfdHJ1MGhFeXdkdmtuVUhfaUt1Tjh0WA?oc=5",
+     "title": "State Tuber Crops Day 2026 celebrated at ICAR-CTCRI, highlighting Kerala’s rich tuber crop heritage",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EOUxsZnZ2SGVKQnpITEJ2VS1DVElnRkt0QU0zZnZreEI0Rm83TGExOHVJSFA3U2ZBUjZjRGdraFBEWFAtYjNQS1NfYm5kZHBXeEdYWUJhU3hQVkN3MkZYZVBtclY2X1hfbnJ6UVpxU2FfTExzWm0xa2FCM0Y2Zw?oc=5",
      "source": "Press Information Bureau",
      "date": "2026-12-18"
     },
     {
-     "title": "INDIA’S CLIMATE FINANCE TAXONOMY FRAMEWORK",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGo1RnpWZmdTUWpFVzNQdGJJN0F6Umg3Y1M1UWR0YjRRTVFhUjVDVWhVS3hOQ1llNVBwQXdvcmoyS3JlRklxWWxCdkNvbllCMk9oVVZ5LU5kVndhRXNOOVZNQnFMV2pla25HQ290aG5Gc055ZkR5aXF4eF9TaXROUnV3Q1ltQjN3NVZaODdsMFB2UkJSNU1ZMkVxMEVNd0xBS1dMTUxn?oc=5",
+     "title": "ICAR Organises Farmers’ Awareness Programme under Khet Bachao Abhiyan–Rabi 2026 in Bemetara",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQcHMwcnE0enBBUmlBaGZHMWZLMkcyWHo1YmFfYmRBOU5HVk54QVRzSGpDd1Q0bDdQdGM5aE9VOG1vOFUwT1VJZE1kdEZRQVRlNVJ2clQ4amVfbF9ZWHotTEctanBGUHZ6cWJaWHhOT3ROVFRlRzQ2QnNraXBlUQ?oc=5",
      "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Minister of State for Agriculture & Farmers Welfare Shri Bhagirath Choudhary attends Bharat Food & Agro @ 2047 Conclave",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6anROY2h6WWIzSXJvOFdmSW5MZU4zMFh4bFU2X3NQYkZVbkp1WW5xVnhGejlOMENRTkFDOXNBVGJkY25RV0NnalNsRndBa1NSdnZMZDBqUlJRcDBDcjRBbnJKSG9mbmgtNG5SY1VjMjZsZUsxQUVsSGlvbTU1dw?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Union Health Secretary Calls for Strengthening State-Level Regulatory Capacity to Ensure Safer Food and Quality Medicines",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90Q3h5bnUtSS1mUTIxMHhCdS14ZFAzVFNiX1pCQnVaSEduUUl1VXlWVTBTcUpjQVdVOFlxb2dzS1MyTm5uWVJNTnNmaXk3R2h1VEpQd2h3RV9NY2JJYzJiZFl6MlpzVUF3VDJTWkVLeGNHdEFVYzVGZ05rWldOZw?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Union Minister of State For Agriculture and Farmers' Welfare Shri Ram Nath Thakur participates in Khet Bachao Abhiyan in North 24 Parganas",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWctUV9HOEM0M1JsUndoalVlR2x5NERkdWpGbHRwcFhKdDZ0TTY0ZXNJR3EzYldrb0hnNXE4X1FXdERyQXBGOERXM05YSy16R2RZdUhkWmhXeWxSdFl5b0J2WGZ4ejNmTVMya19Vbm05Vkd2TjQ2blNuc2hodWw0RA?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "Farmers Trained in Sustainable and Climate-Resilient Agriculture in Bemetara",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTHdKTzBaVGdkQmhQSTBId19senktU2N6OC0wcUI0TXNsX1daVTRXS1pxUkZvbi0wR2pqeTQ5eUk2ZXpGX2VNQ1BGbzIzNEhzb0ZsTUdrdU5qbzB5a2ZwZ1dHZHg1WGdIblFB?oc=5",
-     "source": "Press Information Bureau",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     }
    ]
   }
@@ -8264,5 +8258,5 @@
    6.8
   ]
  ],
- "updated": "18 Dec 2026, 13:35 IST"
+ "updated": "19 Dec 2026, 06:16 IST"
 }
