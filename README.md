@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 25 Dec 2026, 07:00 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 25 Dec 2026, 14:25 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,8 +68,8 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-24 · [Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Mode…](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMbERBMk1RbGVwVmtYZHMxeFpBRE9Jc0VMc0M0LWZybkY4TllWMHdHaVJ5MV9BUGpFMktUaF9iLWFkaWVLZFczUGZJLV9zdXQxMVVjbkQwMk10ay1GSk1sLVM5Y1FpaWlGcno0?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana …](https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRmkwVU84ejFEUnI3dmw5QVphVnByT0lqS0QxQ3dGT0hLLVFLQTF6UndOcmxneFk2ZEhJanNrWjZ0Z2NHai1hWnRDNXNWdjhLUWZtVDJCdXNXWVJfNVdFekplRVFnSC0tUm1kQldpMUhZMFJJdEgxVHVSQk4?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Various schemes implemented by the Ministry of Women & Child Development for nutrition, safety and welfare of women and…](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wSjB0a0tQZHZ3a0FvV0I3RWhjMGRoMGpfb0JtNlhDOUJYVVRfZUlkUUFLSDRMZ0djTEhQdkNkNzk2YlFSaXEyNzd0Q0ljMlI2TlM0Y3BxcEpHLWZEZkFlZTlRcXYteEJNcUhpM1JRVHNNaHdLMzZ3QW9wYw?oc=5) — _Press Information Bureau_
 - 2026-12-25 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
 - 2026-12-25 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
+- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
 - 2026-12-24 · [CSIR-NIIST Ranks Second Among India's R&D Laboratories in NITI Aayog–FAST India Institutional Research Translation Scor…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OSk16LVZsMHdIVTlCck9HQmZWSTAtbEoyWVd4WWdEVHJHalhublI4eEwzVjNOTTF4Q1RvWDRtb2VGSDh6X0RZNHlEZTRMWGtpRmVlUjNPU0IxWHB5bWRicmJ2dTk3ellh?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana](https://news.google.com/rss/articles/CBMifEFVX3lxTE52djZEQ0duYnlPcGRCeE9BcHRuNlhnd0RJcEpNZ2lGM2FoYmJzRi13UUktRmpOdkRTNGdMME9ZOThJNC1aTUVzVnFxV2MxM1ZqRHByeVFzS0FPNW9PQTd0MnppTkFDYkltbmJLVkQyU0F3ZkctdWpLQS05QzU?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) — _DD News_
-- 2026-12-25 · [Piyush Goyal to visit US for G20 Trade Ministers’ meeting, hold talks with American industry and investors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVp3SjRxVXVtTGU1a2VLTmVXVmhiaDUtd244YXpWZGtfbGhHdTNKcThCTUtqdlJzMU1nUHh3QklOWXdwRUtkMXdEZ2Y4WEQ2NXlvMzJ5S0x5VEpUYkZNSURCaHVSdGhMNmtkQ042dVE1dHlpdHpxS1lub1BEeGpoMGo3am1qUVFCcDBIbGZhbG9pZXdVTnM4dFlvek9FUkpaY01tcVRqdkZWTG1mQjYtMHBoZ1p1UTJEdGMzSWJMMXA1RE9DVVpiMnR3?oc=5) — _DD News_
+- 2026-12-25 · [Bharat Mobility Global Expo 2027 set to become world’s second-largest mobility exhibition: Piyush Goyal](https://news.google.com/rss/articles/CBMixgFBVV95cUxPREVCLXVfSmw4NldGU1ZMdkZTM2Q1VHhTTUhnM1hDNU1zRjFXSHhxSXpld2hjN1FTUzJmVHJ1RVF4NzRNVjZ3ZXVka3JKaUxRY1NCTFN5RDJ2WEI2ZVMyVFVndC00QkRhNWEwb0x2M2JCRERjcjloVlF6VWtDbC1YLVMxSHpWanZsbjVmZ1F0RFpCUkdwNFNLR1RLMzIzdEg2REczc20xZTVyQV83MWdieHZtbDVuYU1ZMTItTVBHQ2xiRXVkVGc?oc=5) — _DD News_
+- 2026-12-25 · [Piyush Goyal chairs meet with exporters after India–NZ FTA, pushes for $2 trillion export target by 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3BTcXdNcG9vTG1CSzhFMWx1Q2dRWmtPcmtwUElraXFFc2JDNmJVZEoxbnJqOEMzRHprNXdXbGcweFJPQld5dnJTdVplRGFzaHN5eGM5WFZzREIxSENkS19mbnVhUFJ3bzU1ZTB6dVhwRFRHb0JaWW5pdlh4SERJWjNXV1RVTlBZWU4tZnRqS3pGdkdjY0FueHBlRDIzcHdqR3BQTUU3N1VPYXFvYTQ3VTlIRU5rYTNqQWZ5a1lvN2lUTG5lazlB?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,8 +90,8 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-24 · [PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana](https://news.google.com/rss/articles/CBMifEFVX3lxTE52djZEQ0duYnlPcGRCeE9BcHRuNlhnd0RJcEpNZ2lGM2FoYmJzRi13UUktRmpOdkRTNGdMME9ZOThJNC1aTUVzVnFxV2MxM1ZqRHByeVFzS0FPNW9PQTd0MnppTkFDYkltbmJLVkQyU0F3ZkctdWpLQS05QzU?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana …](https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRmkwVU84ejFEUnI3dmw5QVphVnByT0lqS0QxQ3dGT0hLLVFLQTF6UndOcmxneFk2ZEhJanNrWjZ0Z2NHai1hWnRDNXNWdjhLUWZtVDJCdXNXWVJfNVdFekplRVFnSC0tUm1kQldpMUhZMFJJdEgxVHVSQk4?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [YEAR END REVIEW 2026 – Ministry of Environment, Forest and Climate Change](https://news.google.com/rss/articles/CBMifEFVX3lxTFBGQWRldUU4VmJnNVd0SHZoNVVQTkVvdUpVQnBRMDlCTkJGdGFjYi1TQXpOV3h1UW9TbHg4cVdNMWZhSjRfUlZ5d1ZUNTNXN1d6MVpCd2xnXzM0VUx5bVFXYUhZWWtXY3c0Wlh2YzZFSnZ1dGp1QXduV0lHa04?oc=5) — _Press Information Bureau_
 - 2026-12-25 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
 - 2026-12-25 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
 
@@ -101,8 +101,8 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-24 · [Year-End Review 2026 - Department of Higher Education, Union Ministry of Education](https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFE5N2JSN1kwc182OWxDN2tQa2hGWjU5NHdHbXZRcFktaUlnSXpkaVJRcEhacHNiLUEydG95cUxCUllPWkNrVGZyXzlFejVrRmlMRW9sbnhXSEloVWp4Mlk5MFFfeUJCVnhYLWIxSS10ajlzNGo0TzBfS2o0bXdJMQ?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana](https://news.google.com/rss/articles/CBMifEFVX3lxTE52djZEQ0duYnlPcGRCeE9BcHRuNlhnd0RJcEpNZ2lGM2FoYmJzRi13UUktRmpOdkRTNGdMME9ZOThJNC1aTUVzVnFxV2MxM1ZqRHByeVFzS0FPNW9PQTd0MnppTkFDYkltbmJLVkQyU0F3ZkctdWpLQS05QzU?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Online Registrations for Yuva Sangam Phase VII Commence from 4 August 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LTnFHRXU3bGVRVm5MRG1xU004Q2ZWLWtfMm1QYTBWeU92bElHVGpiakRhSTVHbmVySDZPV2ZORkpCcFhJLTRPTVZqVXRVcEZoM2JqTGI2WmFZNHJtZXQ5MmtZWEJsdmY5Q0wtb3VFUGV2ZDdoLXpSYW0wQlladw?oc=5) — _Press Information Bureau_
 - 2026-12-25 · [UP CM Yogi Adityanath launches CM Kamal Yojana portal, applications to begin December 15](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcElMVlMzaWduNkJOTEZWMW5fQmZQOFphU2dhU211aW9hYjliNHRkcFZPYnJkOTdjYk9XcGhFZUYwdERYc3V6R2FGYjBSbkhTb0tGYkFCNTFUaFlIU3lOR1JGbEdMbkdIZ2VGdjh6aGxTOHNVcUdISURUUUhPTXlEY1dsUklYUXc4VjNwUFlnSFc0RWZIVWo2SnAzTGNjZlJsaW5pNE9aQVZmc19Sa2NN?oc=5) — _DD News_
 - 2026-12-25 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-24 · [Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Mode…](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMbERBMk1RbGVwVmtYZHMxeFpBRE9Jc0VMc0M0LWZybkY4TllWMHdHaVJ5MV9BUGpFMktUaF9iLWFkaWVLZFczUGZJLV9zdXQxMVVjbkQwMk10ay1GSk1sLVM5Y1FpaWlGcno0?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana …](https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRmkwVU84ejFEUnI3dmw5QVphVnByT0lqS0QxQ3dGT0hLLVFLQTF6UndOcmxneFk2ZEhJanNrWjZ0Z2NHai1hWnRDNXNWdjhLUWZtVDJCdXNXWVJfNVdFekplRVFnSC0tUm1kQldpMUhZMFJJdEgxVHVSQk4?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Ministry of Tourism participates in China International Travel Mart (CITM) 2026 at Haikou, China](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SYU1MNnNrdWlobWZFN3pPM0lUNWhMU0kzTVU0bElBZ1pEaEEzQktPamlLM2lIaENTTVZWMTFNYUtOTE9HTXI1dTRrTGNfYm9pamcyemNkSEJvd1dlMGZSZnJYVWpQckc1RnNIb2JUZzVTSEJRWjNYRC1oekRqZw?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Turning the Wheel of Heritage](https://news.google.com/rss/articles/CBMia0FVX3lxTE9hVnItdkgxRmpxUW8zX0VPMUx6OFRvZlNwbnB5WUktNWNhZmdVZlc2ZC1PUHhOdGNFNS0yU0hsZ0g1cnhlVXlxcDN4OFltc0FVVzFvMWNacEVRUUdWenVNdzlHZzNlT1dvOEJz?oc=5) — _Press Information Bureau_
 - 2026-12-25 · [Timely snowfall boosts tourism in JK’s Bhaderwah; Guldanda witnesses tourist rush](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE1iQkxRWU1xLW1oejdkXzhSV0NEbm15NThHOVBoR2dGZWlTVDV3TEU3Ykd0cTI5elcwOU02a2F4dEEyVEJaRTBvLTdQaW0yRWJ6b0psUnlGRDAxcXNGOXFwRlZoSzBwYVptZEc1d0VXM1BadkFscEx5dXNGMlhCUWFNSi1mM01HSDFLZjFNOERISkMxYTRhRmFBbGktYW9LYUVWWmdhcTA?oc=5) — _DD News_
-- 2026-12-25 · [Andaman tourism festival to showcase cultural heritage, artistic traditions, archipelago’s identity](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXdsdEhObjdmM2RaVHIxaHdLaS02S3ZMWUk4UEdiVU4xZ0E5VEZxekRWc1FWZWthVGVCR2VnNjZ5TnBXVG1FZnhERXRrcTh4M3haOGVWRElfdDFXd29jUjFVU3FaNEtxYTVoMmlXZVAxRHE1TndRbWJfYzF1SXpPUkIzSGt4SEp0SVlWWlplMlctQVFsS1ZyZFZqanFJaS1XTTE5TlpEbjFlWjFpVGVDc2hNMnFqT0o1MEJkaXl1Yw?oc=5) — _DD News_
+- 2026-12-25 · [India, Canada to celebrate 2027 as Year of Culture](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjQ3QzQxTmlpeDZ3dV9EMG9MRC1Cb050dGJ0Y1hZenlIU20wRjF4SWJYY1diSlluejdTc0ZEZHQ0eXlQWmxrV1lFak1TbzdPWTVXZGlTS3JsdXB5bUhic2JBeDBjVl9hNDN1RngzOV94Q2ZQSWUwdEFiSjNQUFdsRg?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-24 · [PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana](https://news.google.com/rss/articles/CBMifEFVX3lxTE52djZEQ0duYnlPcGRCeE9BcHRuNlhnd0RJcEpNZ2lGM2FoYmJzRi13UUktRmpOdkRTNGdMME9ZOThJNC1aTUVzVnFxV2MxM1ZqRHByeVFzS0FPNW9PQTd0MnppTkFDYkltbmJLVkQyU0F3ZkctdWpLQS05QzU?oc=5) — _Press Information Bureau_
-- 2026-12-24 · [Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana …](https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRmkwVU84ejFEUnI3dmw5QVphVnByT0lqS0QxQ3dGT0hLLVFLQTF6UndOcmxneFk2ZEhJanNrWjZ0Z2NHai1hWnRDNXNWdjhLUWZtVDJCdXNXWVJfNVdFekplRVFnSC0tUm1kQldpMUhZMFJJdEgxVHVSQk4?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [Arunachal prioritising agriculture, allied sectors since 2019: CM Pema Khandu](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1FIM3B0UHJPSWJmcjY3bkotU0xVQTRaODR2cF9UeXRDTUkxOXZnU1M5aGJFVWZMQzFWQmx3bEhzZ1gydG0xazRydVdqR2x2RjhNbDE3Vk9WVTltX203Rm1HTmhDN29KQzIxdDZ3TXNkcGdqMnhFWVJRc29FWTF0bzFnLWZVMG83VjV3X2pkcmFURnVQeU5mR2ZKV0pIMTFHVFNN?oc=5) — _DD News_
-- 2026-12-25 · [Shivraj Singh Chouhan launches National Scholarship Portal; over 6,000 receive Rs 21.35 crore through NSP-DBT](https://news.google.com/rss/articles/CBMizgFBVV95cUxOa25FLVVjS1F5U0lzVFlRLWdfc1ZEaUpYTlZ3aXRnUmhELXNaN0F4MmpIOEpXOEc3SzRFelhPSHNnSnoyUjNwX01SZXJtamlKZFpYaGd6VC0xSGhmNWpQZ0YzdE9VWHRuNmtWcWs5WmdNSUpUT0EzYzRoblZsbkFqbGtjcGIxTHZwS0tOMkR4aEM1WW5iaWdZeUVpLTdVZlJVZnhTMU1LY3BkejZnTjhLQkxkSi1EazRENnFuRktscXNmbFdUdTZpSXNwR21iQQ?oc=5) — _DD News_
+- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [Various schemes implemented by the Ministry of Women & Child Development for nutrition, safety and welfare of women and…](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wSjB0a0tQZHZ3a0FvV0I3RWhjMGRoMGpfb0JtNlhDOUJYVVRfZUlkUUFLSDRMZ0djTEhQdkNkNzk2YlFSaXEyNzd0Q0ljMlI2TlM0Y3BxcEpHLWZEZkFlZTlRcXYteEJNcUhpM1JRVHNNaHdLMzZ3QW9wYw?oc=5) — _Press Information Bureau_
+- 2026-12-25 · [AgriStack: India’s Digital Push to Transform Agricultural Service Delivery](https://news.google.com/rss/articles/CBMinwFBVV95cUxPV1BqUktQRmszcUhJOS1Iajh4bVp0MzJxUkpJMlU5V0stUmVKd1dFdTdLbkI3NjhxUGhnSXBERlJoQzZ1Q21CZHVVMkhUcWlPNXUzSFo4SkdwbV9tVXpGSnhOTFJIV2w4Tzh3Xzc3bXl6cTFHNzk4RVVVVDRIc2hTdm9fd1BEZUdTMGRET2ZCbnFiVDMxdTMwZDM2ckNTcHc?oc=5) — _DD News_
+- 2026-12-25 · [Kharif sowing reaches 787.37 lakh hectares](https://news.google.com/rss/articles/CBMid0FVX3lxTE1yZGZEeDVTVmhEaG51dDk0TDBFQnpXMmxUYmNaUHdFYTNsSlItTFNxZWZqQkFvaEJzRE8zaDJ4SkRXdDFLXzBFOWNyMkM3X2g5Wm9hVWlHTTkzNEgwUWlVN3J2aTFDY3ZlMTh1TDBXS2FkaHZxUDNF?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
