@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-26%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-27%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 26 Dec 2026, 14:03 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 27 Dec 2026, 06:28 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-26 · [Capital Goods: Powering India’s Industrial Growth](https://news.google.com/rss/articles/CBMimAFBVV95cUxONWVFSDQ2MVRObmlmVm9qWXV4c3NIdFBER2FjMHNvS0QtM0ppQUxXUDJzZjIxN0VLQWNLazBmQWRVTXNpVU1IMENXS3dsWE51QXdvZ3Y4VFJrYlNmY2lSVEFic0lpVG0xaG0wNXlsQ2FldGpPTjg5YXQtQXJXU2FmN2dPaW9SSTJjWndYaHFobWpQanhaQ3Nkdw?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [PRESIDENT OF INDIA GRACES BALI JATRA FESTIVAL 2026 AT KATAKA](https://news.google.com/rss/articles/CBMiekFVX3lxTE9GQUQ3VjRMU0I4MDZJSVJHQWEyc19obXlsajBXZy0xdVFfSGEya1dHUHFFZUZKdHJKcV95MXBSSTg0ZElDeDVsVnFYaUxSTlJ2ODNMTjd3emdiZk5XeW1UcDc0Y1VwMFhTT0xaZ2h1cTdhV0gtalBpa05B?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [India, Qatar bring agreement on transfer of sentenced persons into force](https://news.google.com/rss/articles/CBMingFBVV95cUxOU2toaVpBV3hzUWtnR3RCVFBxQkpYYlRpTndNZHBjdktEUXNDczNCMEdkUS1HdVM5WUEzY0F2X3Qxb3hHYlk5YnJ6RWFYX0pIdXFxdGtKWFRMWFFTby0zZmljcTZuWndZckkxLUo1OTV4ZktoNV91dWczOEJmb20ybVJSdy1WTU1PNElUOWpPUEt2RGtOVGJSZ25uYWQzZw?oc=5) — _DD News_
-- 2026-12-26 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
+- 2026-12-27 · [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [India's Defence Strength Powering National Security through Self-Reliance](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [ICAR scientists explore ways to boost agricultural production & rural development in Ladakh](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYm5NVlZZRUxNYlBnRmRmOVRhdUFZUExCNFQxajAyZmVLeDk5RTJESDVGQnBiTnRNRW40Ykg3YS1WQVJDQURhdG5PcEVSRFprWTFkUlhtSEVsc2g5Ym1WMU5WMkpQRDVWbUFVVTFhNUJNa3dxWlBfVk1lZ05YVTVpMzgtc3Zmcm9EQUVhYkNGcWFNdk9lWE9kdWo4U0wxZ1hjV1ZkZUJSM193eU91NXZyV3JXRnpqUQ?oc=5) — _News On AIR_
+- 2026-12-27 · [Global leaders praise BRICS Summit under India’s chairmanship](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5) — _News On AIR_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-26 · [Capital Goods: Powering India’s Industrial Growth](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QclVKNmFTaVNDd2lmVHBsOGVUc2pjS1ExTVpvTjUxWTg3bUlLYlBtUzczYnI1Y0dHLUdiUUdzTWxTV2FqaGZtQU9Hdk1jZVFRbl80NkVXenVUZXU0aE5mWERVUTl5YlNEaXFtdFRob0kzN2YxXzhzNkxxNEo?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle](https://news.google.com/rss/articles/CBMie0FVX3lxTFBhbVpOQVpKdXJ4YXdNMEM3XzZZSFZjcHhPcTlyc3lEaVA3d25MbEl2M3dWUlgtcXpndHE4ZUFBNm0teGZERmVzMjFCczJHUnFkYjgwMWdlc2F1YUFsNThINnVBM2thMzBJNWl6eDl3VUljSUlPVzFiNEhLYw?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [India’s seafood exports hit record Rs 73,890 crore in FY26; fish production rises to 215.56 lakh tonnes](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQW1GY2ZOTVdLejJkNEVJNTVFRkt3MU1BR0FDN2ozdHl6cE9UODVlZElCTUZldXgtMi1GX3JvOF9IU29NcGxQSFdiMFJnMnU2TnZJTHJmblBHNmJ1LXdSb1JuWUF6T05teFlJUXBMNV9GVE8yVHRQN0g5QTJqY3hMU2tKMVlTRkVUaTctMkZiQXVTTnhCTVNfcFRDZWNZaE1ySl9RVjNGZXBadU9TYnhxYVg4THFYekFoekhtS2VWREtkUndq?oc=5) — _DD News_
-- 2026-12-26 · [HM Amit Shah to Attend Bhoomipujan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on December 24](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXdQbzd4RGpSaV9MSjU3bllfU0poQ2ZTYkp4VW0tbVZwcmZ3Y3A3WjJYbUp5emZXQmQ3ZUVjN3ZFOUxmalhuZVlIb0ZjZ09JajBBR0RCWkxNYS0xdnZZLThMS3pDekVMQXJZSExFYmVJZUI3MVJ2cmtxSGNMUDlzd19PUFNnU25Cbmxxb1l4ZXl4YlQtbGp1NUpXVWxJRFlFdEQtM01QSWk2UUcwTkVrMXBIOTFzS01nZHJDZTRNdThSa19mUndobWdIY0tDamxNcTZB?oc=5) — _DD News_
+- 2026-12-27 · [Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore R…](https://news.google.com/rss/articles/CBMigwFBVV95cUxQLTRJOUZDUEZnUy1KTVI0dHZPVFlFSEJFUXltZDJ2N3U3VzJSODhkWEpnLTRaNHZVNjNfZ2Q4d3dqVlY1aE9aOHpEc2FobVN3dEFzYnowaFZmZ3JFczFqTW1FX3VRb1JHclk1akxOVnF2clVJWWNscy00VjA2LUwyb3NhTQ?oc=5) — _Press Information Bureau_
+- 2026-12-26 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [Winter Session begins amid opposition uproar; key bills, including GST amendment bills, introduced in Lok Sabha](https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmRlQlA0RExDTnFSWHhzUEVvSVpMZDktWmVHTkQ0ZzhDZGJIUDVVLTFIcW5MM0c1Uk81RTBSSWhIbG8zSHN6SHgwU3AtaXdyVi1KZTVaVXl6SWJTQ19GTmQ1dmxrYkpZUDZsVDhndmRtc3hMRXd2cnVhYTM1RnBKMWhqbC1iZU54QUxnUGd1WmJQcVhUdDkxWTR0UGh0LXlJYTYwZnFKelJQdHV6TXFMQmEwTGM1RDVMZ0hDdEVVTnNsRm9STV9LcTFtRGxsaTQ?oc=5) — _News On AIR_
+- 2026-12-27 · [India’s 1st Telecom Manufacturing Zone will be established in Gwalior, Madhya Pradesh: Jyotiraditya Scindia](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGlhRGNxS3AtOERsamNjWjdUNllNLXVpVjVDZ29hbXl2TFBWTkV5RTBUUmZ2SDd3elRhaEZ4eE5XU05QLUt0UFRFLTU4bDR5OFUtbk9zTlAzR28wUEhWa3RJdVc3clBaanl4cFBpbUxWaUhDODQxeEJpcUJVNE80TWlpS3E1UUo2RlBYRjdaTHlGNUxvc2dPb1hGY0Q0RTNWYjZVYTZ3cWhCMGk4SmU2M0VNcFNVa2hIQmVBMi1UaXZUOG1MUlNHbkRB?oc=5) — _News On AIR_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-25 · [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nM0RZMjJtWjAza3ZMMmN4WlUtcG05R1drcDVLbXNYLU1sajAwZk9iM3JwcXZhTXhiZDF4eG9YWm9ZSFIzWWx2WXN3UHIxRUpWOV9Hby1iclVqUGFvdWNhbXNCaW9jUWFH?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle](https://news.google.com/rss/articles/CBMifkFVX3lxTE1FLTNxRXlXQk1SMEl6aHhGVEVKNWUyazBRNzhabXNyQjBod2VHOElZUGJaWDVkRGxtX1MwUVRLSXlXWnJLZXAwTFhiTS03Z2paOHRjSl9FTmpRalFyU21nWWpPT0xaUlVnQWVnbHFLU09YVFJQVkNOUW1YRURTUQ?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [India, Qatar bring agreement on transfer of sentenced persons into force](https://news.google.com/rss/articles/CBMingFBVV95cUxOU2toaVpBV3hzUWtnR3RCVFBxQkpYYlRpTndNZHBjdktEUXNDczNCMEdkUS1HdVM5WUEzY0F2X3Qxb3hHYlk5YnJ6RWFYX0pIdXFxdGtKWFRMWFFTby0zZmljcTZuWndZckkxLUo1OTV4ZktoNV91dWczOEJmb20ybVJSdy1WTU1PNElUOWpPUEt2RGtOVGJSZ25uYWQzZw?oc=5) — _DD News_
-- 2026-12-26 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
+- 2026-12-27 · [At the Climate Summit, India Makes the Case for a Sunday Bike Ride](https://news.google.com/rss/articles/CBMi_AJBVV95cUxPYkctVHRONnhNajd5VXUwa1hSY0E0R2VJclZxZUZTQXJtUU03YUpnOTN5aEQ4NTZ2Rk5sU0NFTDhocjBOMl80TnpTZklkdkdFeWxzbENVUHNRTEFfbC16RzJKV2RMUzQtdTNrc0VpYnhKN0dkR1huc1VwcHV5MG9oZnJVc1dvQ2wwR0VmZUZ0TmZxVGptVG9ic2hVTGxOLTZtVFhlQk9CRVMtc19ZZVJrcXFVSUkydnYwbXRmRFA4X3BvTjRNOHBCRUZldFdyTE5VOHN2QUxaeEdNdzV3RmhvZy02SlYwT3JRTUxUVXAtZWFZYlFpSWJ3MVFNSUxjM3ZoTzAwUTZOVkdJdW9mdkxvazdURVF2c2JpWWxaTUtKRFpSWFFaUjk1Zl9qVngzeldwOVJTNWh6Tm5kdUJIb2t5NGlaS0pzeEIxZDdTM0xvdmd5bWJPUHBEYm5LQUZNcGJNN2tEVlo5cVY2WUVTa2lNaGtRb2lDU01oR1JHQg?oc=5) — _Press Information Bureau_
+- 2026-12-26 · [PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR](https://news.google.com/rss/articles/CBMifkFVX3lxTE14YkowWDdVbmxKRXZST212MTlPa0hRX2VreTdqd09TMHlHTEY0a2NBd096TVQ4cnFic0VKaHpKTmdhWGNBQ2RidkdfRDIyWXJqOXpZc3M2RnFScFhPSHNTNnF3TktPdWdlLVlOeElsNmdxaHFFV0pfMDVFZ21uQQ?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [PM Surya Ghar yojana achieves milestone of 75 lakh rooftop solar installations in just 2.5 years: Pralhad Joshi](https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3M4Ry1QTXFHeGcwemtoeHFnMk50UUpGUmxnQy1ZMVVnN2JwUTFfRk9aZU45UzhDU0lBOUV2SnBzZ01QQmxjM0VOb2NtRlpGZkJFTjJzRzQwa2ViZHVrTWRCclh4UGx2alE4NHRESnJiTFJDR2xNWGVTMmtrVUFoclpDalAxd183cmdBeEUxTGJYWXRweEdua3JOWVFNeTNqNGRYWGdR?oc=5) — _News On AIR_
+- 2026-12-27 · [Protected areas in Jammu and Kashmir revised through Immigration and Foreigners (Second Amendment) Order, 2026.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTdmc3NaUkZKdUsxcXhvbGhKOVhrY0lIcjFMTV9YZUxQRGNqWUwtdmxSTEl3eUVuSXYyOGVxcUhpZ0FFWHZCWjB0V3g4SzktVHZucHFlZ0JlVmhnWmx2NXlxTE5NcmdHbjJLanhEUjlNcE1JN3l0X05VSTJCby1wM212ZzV6bWUzenRyQVAxRWtkem5pMXNBZGZpMlUwWFd6Z1R1ZXBCaWVOMTVjSkZDWUI0dzZTbUxZUHJsb0VlaWhYSXpaN0VqVDk2YXdsQQ?oc=5) — _News On AIR_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-26 · [DoSJE introduces Key Reforms and Digital Initiatives to Simplify Scholarship Access](https://news.google.com/rss/articles/CBMifkFVX3lxTE5PTEFQdXpXaXY0Q0RBUi1pRVc2WVZwZ1N3VkJUUXRUQkpNV2pIZGVRbFFVcGthclBTS2wwQTlXYm5PZWE4UHczWC1UMlpYWW1Ld2NCbEZ5MkdTOGhOckpBaXctRDdMdS1JUktQZGZyWWJXVEdvUVkyZjlVV2ZfQQ?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle](https://news.google.com/rss/articles/CBMifkFVX3lxTE1FLTNxRXlXQk1SMEl6aHhGVEVKNWUyazBRNzhabXNyQjBod2VHOElZUGJaWDVkRGxtX1MwUVRLSXlXWnJLZXAwTFhiTS03Z2paOHRjSl9FTmpRalFyU21nWWpPT0xaUlVnQWVnbHFLU09YVFJQVkNOUW1YRURTUQ?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [India, Qatar bring agreement on transfer of sentenced persons into force](https://news.google.com/rss/articles/CBMingFBVV95cUxOU2toaVpBV3hzUWtnR3RCVFBxQkpYYlRpTndNZHBjdktEUXNDczNCMEdkUS1HdVM5WUEzY0F2X3Qxb3hHYlk5YnJ6RWFYX0pIdXFxdGtKWFRMWFFTby0zZmljcTZuWndZckkxLUo1OTV4ZktoNV91dWczOEJmb20ybVJSdy1WTU1PNElUOWpPUEt2RGtOVGJSZ25uYWQzZw?oc=5) — _DD News_
-- 2026-12-26 · [FM Sitharaman introduces 3 GST amendment bills in Lok Sabha](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZKZG9DY1NZVlR6MTRERVFLUUQ1LWJtRHBjdllNTm4xR0Z0dWRSVWFOV2NTNUh6WnRCV2VwSUs4UTlydGVYU3VyVFdidHJzOV8yMmt2dTMxSHk1eHhvdFNuVXg1dUwwT2tGTUtfeUx0ejgyMG83UnZTV0VRSkhJdWxkamc0XzQ1Zy11a0VB?oc=5) — _DD News_
+- 2026-12-27 · [Prime Minister Shri Narendra Modi announces that IIM Bangalore will establish its campus in Indonesia; Says the campus …](https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMVo2UGdMdmhWSnlhQUZiUXVSRHNIamlmZ3JiMjNNaXd2bDBvSTVCUkxuUFpQbG9PR0RZMHduWktmMFBlSnhFS1Q2dVpRWXpnZ2twSmRHU3c4b2NyRF9IdDMzOXJVRW9Ud1NQNGIxMGhWMzFaU2sySThOTQ?oc=5) — _Press Information Bureau_
+- 2026-12-26 · [PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR](https://news.google.com/rss/articles/CBMifkFVX3lxTE14YkowWDdVbmxKRXZST212MTlPa0hRX2VreTdqd09TMHlHTEY0a2NBd096TVQ4cnFic0VKaHpKTmdhWGNBQ2RidkdfRDIyWXJqOXpZc3M2RnFScFhPSHNTNnF3TktPdWdlLVlOeElsNmdxaHFFV0pfMDVFZ21uQQ?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [Education Minister launches three digital initiatives to modernise Kendriya Vidyalayas](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHNLeHRSU0RkRE5NRVFidEtDTXh4RGdveFBQYWNrVXRwbXdBQW1IbzFXckpzeG53WG1MMnBMVlRDUU1iNUU0Y21IV2lXOEFId3g2eDNqZE5yOVUyTlBBc05INGJJMXRWX0oxZDVRcWtSWGx2dU5FU1A3RzJjbE5ObHpPOXNhYVFkRzJsRkU4VUJYaWxEWFBxY1lLN096MFVJNkxSbE9JbTc3blFOQlVIQ3ZR?oc=5) — _DD News_
+- 2026-12-27 · [West Bengal Education Dept directs all schools to organise various programmes on Dec26 to mark ‘Veer Bal Diwas’](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWGxTcmZMaWFtM2RvTzlNVXlQdy1lMlp0YS11M1N3TGRMQTdNSjlkaUFBa0xNSXZPRjdaaUZubVpSMkc3cTFtLTRHUFpqYTlJU0JTZVcwUkFzY3pRaURSWE1sMjdiY2E5ZERYSjRRdHZkbTJkYmVKM212QV9CcENoNmhULXloT01UZHVsZGZ1c0JNbzEtWkhlMHNXeTIzQ2pkSExmSUZtZWpnLVdXU1JHSm5aSzBmd01TRkRRZm11M3VpREFOYlRDZ0pteTVRMjd0?oc=5) — _News On AIR_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-26 · [PRESIDENT OF INDIA PRESENTS LALIT KALA AKADEMI AWARDS TO SELECTED ARTISTS OF THE 65TH NATIONAL EXHIBITION OF ART](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QSlJjNVB3Vy14VnBvSzZRUm43SmppQWlnZFlwLS1wNUFLcGVLY2hoN3JsNjhkaU0wZVYxQXZPNkVvelJmb2RNQVJhcFBpTHB1RjRUejJlcW9BNUE3azIzaFlwTlA5WGxCRTN1YXFTLUxLdmhNd0l4OUVaOWM?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle](https://news.google.com/rss/articles/CBMifkFVX3lxTE1FLTNxRXlXQk1SMEl6aHhGVEVKNWUyazBRNzhabXNyQjBod2VHOElZUGJaWDVkRGxtX1MwUVRLSXlXWnJLZXAwTFhiTS03Z2paOHRjSl9FTmpRalFyU21nWWpPT0xaUlVnQWVnbHFLU09YVFJQVkNOUW1YRURTUQ?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [Dancing Girl, Nizam’s jewels among prized objects to move to Yuge Yugeen, National Museum to stay](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWYyaGZ2aFhjQ2lIS2pqd2M0dV9udldjcUI0UUo4Y0NvOHNiQ3l4cDZzSENjY2ZXSktBaDdxTW02WkhMWlBzcXE3YzQzdW05LWNETHFGTTVLRzNnekdUeEw0QnRhREliblcxOU14aXJOeFRqY1c4RjVwclpTaVlCUjE0ZUlGeGwzZEIxanhOaFRLdUpneVZOcEpabXpEd2ZyRGNHUmR5d09wclZ0Y09IeTlhdUJ1X28zT3o2eg?oc=5) — _DD News_
-- 2026-12-26 · [Dense fog conditions in north India impact train and flight operations; Very dense fog to continue in east Uttar Pradesh](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUFgwNmRBdjB5cDJnemxjSmZ5eEhEQzJ6VUJ5TkdKSE1Hd2tsS25pbF9kU1k0aUtwN0h2Mkp4ZE5kbS1vc0ljTjZCbEV4MThuLWhGY3Z0cXNGS0piYVROWWpfUllNVE0tOHNZMEl2cFUxeDBPT3lINTZETDY1QXViYWNGb1NvUkRBVl9RTFdSMldLMzlfRlRhZVdhcXY0TE5MSUItN2lDN3JqOGFOOHlDSFFHcFJiN21RbVVzOUtyMEp2YmpMcFNQU2g3a1FxVzBWOUhOc3MxbzAxbTFKVUE?oc=5) — _News On AIR_
+- 2026-12-27 · [PRESIDENT OF INDIA PRESENTS LALIT KALA AKADEMI AWARDS TO SELECTED ARTISTS OF THE 65TH NATIONAL EXHIBITION OF ART](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jR3Fkc3dwWTNkNzdPTVF4Z3lneFplTXgxSzJqRGRxdWIzb3c3UGJIZFd1LWpjdFZ1VFJxcUJabGpiTmFGTnhWZnlXdHZucEtoZ1RHSFg3b3FKdnFuRjNsWWRxYm0xYklpeFgtNXpnb2FLUHkyY3ltMVdn?oc=5) — _Press Information Bureau_
+- 2026-12-26 · [List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees](https://news.google.com/rss/articles/CBMiaEFVX3lxTE83SUFhZGI2V0NCemc4emxTclI3U00zQTRYSTJhVG84dERLWmw5RFpuVHc5Ym9xMmlzR05CbTlubllMX09HVXdzaHIxUTlsSUNVSnlsNWo2YlJ2LTZxeEpzZ0o3elduZ2Ut?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [President Murmu inaugurates 73rd Annual Arts Festival, marks 90 years of Kalakshetra Foundation](https://news.google.com/rss/articles/CBMivAFBVV95cUxObXdSSV9EanF3dUFsQjlLdnFpb193dktyYkVrUGNBOFE1dVZkOGNYQmhSWVNDSHVnSEQ5TVR6V0otWTNWVUFHVktUVndVY3Y0RXFNdnU3WmQ3bjBTTzVoUTFBZ2Zfa2k2U1gyd3M1TU1iZWlKc3ZKWkRkQk1vaFJYT3ktUGVsRVZsUU1pejVzYmdhUDQxOVRTT3h1N3BsSUlSUUNkOUd3bURtSzBKX1k4Zy13OUtwSVZVbl9PSA?oc=5) — _DD News_
+- 2026-12-27 · [21,948 Gurmukhi manuscripts reported under Gyan Bharatam Mission: Gajendra Singh Shekhawat in RS](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2taM0VJQnhsLXFfbUlrb3loLWNBRzVTVVI4eDFBRDhyZ08tSEU0eUV2NTNMdmhMTjcxUXV3QzkxbDdQMUtuUmJFSFlNRC0xWC05b05hQjZJQjFwaEhULUxZLVdVeE85TEZMVFhrNERVUTNtRWMxLTlCX2V4eHpweklHSEtXZm9nblRrRExQcGs1eFhjcW5SN3VEMG85djlRancyTW1hSzlmYUNkSmpRelI0WUNKN2ZCRElfYg?oc=5) — _News On AIR_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-25 · [DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle](https://news.google.com/rss/articles/CBMifkFVX3lxTE1FLTNxRXlXQk1SMEl6aHhGVEVKNWUyazBRNzhabXNyQjBod2VHOElZUGJaWDVkRGxtX1MwUVRLSXlXWnJLZXAwTFhiTS03Z2paOHRjSl9FTmpRalFyU21nWWpPT0xaUlVnQWVnbHFLU09YVFJQVkNOUW1YRURTUQ?oc=5) — _Press Information Bureau_
-- 2026-12-25 · [BIS Introduces Indian Standard IS 20326:2026 for Children’s Plastic Feeding and Drinking Products](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjWUZxYnc2U2prRDU4R2hucU91Wl9idVZVdmxfdEFXSkQ1a0ZCLTVnbnU1QW1rZUZNakRTeEJleUtXZDZpLVVNQS04N1VTc2taX1hWRlVSbkJEaWswWU5PWXlhNkc1QW5mOGptaDN2cVo1eWJOTEVtaUpB?oc=5) — _Press Information Bureau_
-- 2026-12-26 · [BARC develops seven new crop varieties, taking its total contribution to 79](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmdOOVpOLWMwSnp2OEZCWE9GbnBWaTZoeE15TW1CbElJQXppNDhvWDR1VEZKcUlWM1pnVDFuU2Vvcm5SVWVwVHFRUWlvYmV2RUM4WWJNNWVsbnVCaHNBYkdLcDM1YV9OUGNaZlU5d2NINUZZY1RVVWRJX1Bfc0Y3SlVqMER4WEQxMUxFeFRfSUpQRVg0RnZISDF6Rm1zTElaR2c?oc=5) — _DD News_
-- 2026-12-26 · [Nano-fertilizer adoption rises sharply; govt pushes drone-led agriculture transformation](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHZnZlFBbk9RUXZjblNzcDNJcGdZRmQ4UDZEX2p0azNQcDBNbk5pN01uZ0lMU3RkNlYwX1kyUmdSUThCVktHMWNua1o5U0cxM0h3MkNUV243Ql9qbEJvTTZVX1RaQW51bjdVWmhubEFHT2FBdDdERmFJM0hydjZBVGk2di1rcFZXUk81Und3dDVSTEc4R1BidTVVTlkxUlJOTGt0cmgxWFlCQ0picl95STBPMA?oc=5) — _DD News_
+- 2026-12-27 · [India ranks as World's Second-largest Fish Producer ICAR-CIFRI celebrates National Fish Farmers Day, reaffirming Its Co…](https://news.google.com/rss/articles/CBMie0FVX3lxTE8yT0ZnRHhhVG5ra2ZGTnhfU0hLVlZMZzB0dkhlYk0wbUJVWmZ2TWdoZzJTdy1XM2dCNGUyelF6SGx1SklQYnJjdjNydkhsWDRHdXV5LTFhWnpOdGUtVzExU2pPRFRNZjU4eEE1aXB5SkZJVWlCSm9zZ2Z4QQ?oc=5) — _Press Information Bureau_
+- 2026-12-26 · [PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR](https://news.google.com/rss/articles/CBMifkFVX3lxTE14YkowWDdVbmxKRXZST212MTlPa0hRX2VreTdqd09TMHlHTEY0a2NBd096TVQ4cnFic0VKaHpKTmdhWGNBQ2RidkdfRDIyWXJqOXpZc3M2RnFScFhPSHNTNnF3TktPdWdlLVlOeElsNmdxaHFFV0pfMDVFZ21uQQ?oc=5) — _Press Information Bureau_
+- 2026-12-27 · [Agriculture Minister Shivraj Singh Chouhan calls upon people to resolve to make India world’s food basket](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGhMR1IwN2tSaDhET3BUMlVUU2NpLURzZ0VaUnVCTDQyMENqREc0Z1JuZEN5LTZMS0tlVEhiTjFWWDMtcU5CZ0lKY01ra3RCVGJpUjBUejRMVHg3TnE1VkNQUU5xQ3J6Q2kxU1Z5dFVZV0F1T1I2WXpNVjFJSXg4cmFEWnR6eDBNNUktOTM1Y0dWaXFaRHpLdmxqT3NGVUo4REhyMFNudUw5T2dTQVdUUUdrblFGbEt4cHMwdUFzMEg5MWFCTV9XSW5R?oc=5) — _News On AIR_
+- 2026-12-27 · [All cases filed in various protests by farmers, teachers from 2021-2026 will be withdrawn: Tamil Nadu CM](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkZFOEZIVUtPNEs3NTRGOTJGV3k3bi0tdE1IUVRTNGw1a245LTlKRnVtNWRvWDdqUlBkRXdxZmdvQWkyTHE3azJRaXI0OURhakh4amNELU0zMVNqRzd5S0hjTkhtcWtUakdKbHEtdWN2VVp5QlZYMUhuVVYwb1hMRUNxZHloQklUOVlwNF96RmUwQXZ4MFV6MzdMTmRIc25nbjBheDRUNjVJQXAyZHdMZXBBeEF0aENpTlBsVGZ0TTBrYWJkZzlwbnkya0k?oc=5) — _News On AIR_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
