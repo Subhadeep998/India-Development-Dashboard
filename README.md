@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2027)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 01 Jan 2027, 07:28 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 01 Jan 2027, 15:09 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-31 · [Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman releases My Stamp to mark five decades of Indi…](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnSWJkRmlkYmJVck5nYUdhRVJUTVZLSWl0OERnZ01ZYUpGdk9WNG9neWdic1dCQWt2cHlkaERxNEVzVktrWjFfSy1SaTAxZ25PamFvR0loSm9GOGpfNUJnczBxV3hhSktnVDRpLW5zb2dITU9yNVRiUkY5Ul9wUQ?oc=5) — _pib.gov.in_
-- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Winter Session of Parliament Adjourns Sine-Die](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOGU3XzB4VnkxOGVrenRadmcxekdEV2dLb1FYbVhiN3p3eXc4X0dUbU8zXy0tZkRZWG5KcnkwaTB5NHQzbmlkWjJvUEZCaG1jTGxmek1BUEgyd1dHRVJmU2ZCTDFEdFB1QURR?oc=5) — _www.pib.gov.in_
 - 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
-- 2027-01-01 · [India-EU trade pact will liberalise over 99% of Indian exports to the European Union](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1JEWWZ1emw3TkdHd1BuVnZTVjIySnFGRjNKS1NoQl9VVk51bDF2dmxtZ0Y3WWpGVUN6LUNIMzhKMG5kcWNHWVVPR1Vyc0pHa2d5TDY1VEJZOWJkbEVMZF9MV3NCQmZYNWN3YUNIMC1kcnNnSEVyalFyX3ZqTGNibkVvVE5KUmd5S2d6c08td1JOTEdReWMzREk5RHQzVEJTTk1wN3lqMmJZeVAxZ2c?oc=5) — _News On AIR_
+- 2027-01-01 · [India welcomes 2027: Celebrations across nation as India celebrates New Year](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUp0aFlDWDhFVXBmUGltTjVQSll6aXVPUTE1WmU0TnZWQVM5U0lCMDQtMFFYVms4RmhCc256SFd6TUdXaW1hLTlMSWVQclBCYkFDbDU3ck52aVo1U0hnTERpWGlhS3RmVVpHMUtmdlBDbUExaldRRERXMmVJNER0SUxNeGV5YW95UVB2Zk9FSVhlTlFESUNBTXVSbnNtZlRnYVV3?oc=5) — _DD News_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
-- 2026-12-31 · [PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade](https://news.google.com/rss/articles/CBMifkFVX3lxTE81cVFKWXY4SGFTb0JaZUhDdWExUm9iRFNCRDE3TFVnYTRWWkZ3Mm9GczZaNVlNRDk3OWhYejRFYk1IeUxsRTRzb0YtQ1lEenRXUi01WlgyM2gzTVRzdjJEaFBnZmFleFBDSUJqQXNBRS12N0pfMk1IcDF2NjFXZw?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Winter Session of Parliament Adjourns Sine-Die](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOGU3XzB4VnkxOGVrenRadmcxekdEV2dLb1FYbVhiN3p3eXc4X0dUbU8zXy0tZkRZWG5KcnkwaTB5NHQzbmlkWjJvUEZCaG1jTGxmek1BUEgyd1dHRVJmU2ZCTDFEdFB1QURR?oc=5) — _www.pib.gov.in_
 - 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
-- 2027-01-01 · [India’s defence production hits record Rs 1.78 lakh crore in FY26, Rajnath Singh hails milestone](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaXhxMkM0LUpvNE9FYWVWVmFEVENNejV3dXdTLXJaY1ZPdk9KcnJXREVpcGNvMzdKb0Zsalg1V0UxQU5YMlg5aFZuc2RiNzc1Q21qWTlFWExzbTFDUTVpQnZibWNsUUhFY01lb2s5RE5lSGoxS1ZVeU1Lbll6LTNDUEs2N0VjTFZPUk1hMGUzMXB4RG9hVzBlbnRCYWpjOFVJM203STdCTXpYcnZxUzh6a1lDM2ZlVFVqdlkwTg?oc=5) — _DD News_
+- 2027-01-01 · [India welcomes 2027: Celebrations across nation as India celebrates New Year](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUp0aFlDWDhFVXBmUGltTjVQSll6aXVPUTE1WmU0TnZWQVM5U0lCMDQtMFFYVms4RmhCc256SFd6TUdXaW1hLTlMSWVQclBCYkFDbDU3ck52aVo1U0hnTERpWGlhS3RmVVpHMUtmdlBDbUExaldRRERXMmVJNER0SUxNeGV5YW95UVB2Zk9FSVhlTlFESUNBTXVSbnNtZlRnYVV3?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-31 · [Self-Regulation is One of the Foundational Principles of Online Safety: Shri Ashwini Vaishnaw](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9acndPX21ZSE1XVG5kYW1Vem45WERYbzBYTjJaWkFILW03cFgxWi1BLXZwcTFKMFpfYm5tS2VSeHR2dVlrOEpsbGk0cFZMOVQzUzZsLVg2dm5XZG5XY0ZyOUlkZVRhTnIt?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welcomes everyone to 2027](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOGV0QjZETlpyUV9YWEZWZlpHTkg4RjlnZ2UydWYxN1piVFNHbUtIYTczNVpieDB5MEtvSVdwcGJ6QVFmZzRtUHlnNFNpUlhnQ2N4Z3NsZ3B4QnhaSC14MHdrbEVjcGxR?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
+- 2027-01-01 · [India releases Four Key Publications on Biodiversity Conservation, Biosafety and Access and Benefit Sharing at CBD COP-…](https://news.google.com/rss/articles/CBMi_AJBVV95cUxOdGxBMW1XcWpZMFhVeGV3Q1BzcTI5emNNd1V2bXc1T2xuV01zNkxqOWRhQXdkVzNINUgybnU0Y0VSNWdDWkt3Wl9jMms5d2daVUJYSDVFeE9pOVZxMElvSVloejM3UDVfc3hZWkUyYkstcmtNa3dHQ1pxNXlJZmx5TERSc1NSQVZuWTBaOEhnbnFGS1dPX2E1NHE2V3NYN1k5dll6S0c4R2hVcG9sSlF1MXdRMjNSSzdxOFZEVllzekc1d3N5RkF4RmV5b2lyV0VRN2VYUkNmV2xvdVdYMVVSaHRoMWtUMm0wazRoRFFtWFAtZGJWSVJQanphbUlKeFA1ZEVLRFNvYlpxX3RsLWdXSU9HWjljVVcwMDlQSUwweGt4blVYZDZ4N3pnTTlrMmxwLVNFbVdrNGxUSDhsVmZWakpUTWNJdk5SeTRfRWwyWHVJVWNfUWZNbWxuSzVfRGxGN1c3d1pxRklKN1VHUEltQjVkX0VLbm5pZEgwSw?oc=5) — _pib.gov.in_
 - 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
-- 2027-01-01 · [Bhupender Yadav chairs 93rd meeting](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hRy1nQlpJaXZmckNVbVZTcEhYM1pVRThMM2pTTWNOWWp6VzhicGw0Mkdnamg2azROUWVlSzVzY1VtcjR2NWdidkthSmVCbGJsbGY1a3ZhbThBU05ZUUdxSmV5VUZvV0tzcFI0QWplbUNGbkU?oc=5) — _DD News_
+- 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
-- 2026-12-31 · [Union Health Minister Shri J.P. Nadda Reviews Progress under Vision Document on Narcotics Control 2026–29 During Visit …](https://news.google.com/rss/articles/CBMie0FVX3lxTE9oSWZLNnkxbjRERXBVUlNNTEhBRzZwcVRuNWlidTltakljUGlWeHZnNElCOTJrNEJoLURuYXZyUl9tTzllbURZbkNFd0NhaDRSdHVCU0sxZWhaNENpV051NzlhSkJxSTNFbGhNRlVmRmQ5SDdyTDBBMFY0MA?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [Winter Session of Parliament Adjourns Sine-Die](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOGU3XzB4VnkxOGVrenRadmcxekdEV2dLb1FYbVhiN3p3eXc4X0dUbU8zXy0tZkRZWG5KcnkwaTB5NHQzbmlkWjJvUEZCaG1jTGxmek1BUEgyd1dHRVJmU2ZCTDFEdFB1QURR?oc=5) — _www.pib.gov.in_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
 - 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
-- 2027-01-01 · [Parliament passes Railways (Amendment) Bill, 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FejZMZzRneFdWTTJ1Z2NzdFptdFZhejEtNWJXeUtJTU5Uc2M4QXdBcHVFcmJ3X2dybl9WX05YVFBwakEtSE95VXNoTXh4UTg5LVVWV3JISWlqQVl2bFE0VGFxNVFjeDRDTV8zX2lMSU5IZlM0VFJUMFNuUV8?oc=5) — _News On AIR_
+- 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-31 · [Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism](https://news.google.com/rss/articles/CBMifkFVX3lxTFBSc2Jqbm9GbkdwX29RQi1jYUdMMU9jREFJLUpZcUEyWU5fVWhDS092akI3cVJFWGNJWGVsZHhaR2tzT1U4b1ZOQkZ4cTRxRjNVNl9qUTFYSEtYZXRaSmI3dFdJVWJ5U1NQc1laZTdZem14VnRuVFNXNVFudGZyUQ?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [Ministry of Tourism participates in China International Travel Mart (CITM) 2026 at Haikou, China](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0h1UDFsQVYtTGZoQU04VWxOMDNXRklZYzBBR3ZEd05XdlhYX29TOHB6VklPUGhqNnVXRmRIYUtESVJvcmFDQUJQc3RFbWFXcWFEOUZoMFAxbnd6RUJIYTIxOXBPWWF6Q3ZRNWNlZzBTVldTbU1RbHI1RFhnUVlhVQ?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Vice-President inaugurates Iconic Tower at Sri Sri University in Cuttack, says it symbolises the confluence of India’s …](https://news.google.com/rss/articles/CBMicEFVX3lxTE1sWTItUEMzRHFfV3JuMHVadGdtdm9hZW9GRFdwbXJpMlNxM29kR1k4aVNndnR2V1FWc01Lc3F3YU4zbHhjbUZIRDliZFlOa0lnVmtkYlNuYkViRUhkMy12VjdUWmN0UzNvaUZQc3o3OG0?oc=5) — _www.pib.gov.in_
 - 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
-- 2027-01-01 · [J&K: Jitendra Singh takes up proposal for railway connectivity to Bilawar-Basoli-Bani-Bhaderwah belt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVNyekItV1FfbFYtT0xYZ053cGdrODF6OGgzTTVGcktTTVdaWUZUM2xoalBJRGZGdDZKOGRCaTlQMEZzbDBuU2hfUzJSOFU5MXBwbGdGR09Wc3E3ZGhnOGlfSGQ1TGlPTUdUMWlMS3V3U1BfVGVzdk5HQzVsVkNoWTBUeHU5WV95NjE1YzlYR0NQWDdzWUhNVUVCTmFCT2dsX3YxTUp0dmw1MmZCUnVraHNaYlhPY3BkSkNTMmIwdGw1QQ?oc=5) — _News On AIR_
+- 2027-01-01 · [India welcomes 2027: Celebrations across nation as India celebrates New Year](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUp0aFlDWDhFVXBmUGltTjVQSll6aXVPUTE1WmU0TnZWQVM5U0lCMDQtMFFYVms4RmhCc256SFd6TUdXaW1hLTlMSWVQclBCYkFDbDU3ck52aVo1U0hnTERpWGlhS3RmVVpHMUtmdlBDbUExaldRRERXMmVJNER0SUxNeGV5YW95UVB2Zk9FSVhlTlFESUNBTXVSbnNtZlRnYVV3?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
-- 2026-12-31 · [Department of Food & Public Distribution: YEAR END REVIEW - 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeGJCV3lZRnVWcHBraGtSSV82a29pZlpvcHFrUzY5SVk4NXpoWW8wS1R5TS1xM1FENF9CQXhlbk9ycUJLUzRaTHBGYVNoQ1FuN2ZUSHpRVzhPay1ZLUNuTDMwaHlDYlZF?oc=5) — _Press Information Bureau_
-- 2027-01-01 · [K’taka BJP thanks PM Modi for Rs 3,957.83 crore drought relief](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVF3RGFSWjRmZkxOMW9uWTljalNrQVFleE5vY3dsdVBYQ3QtOFlLcWtwYlV4cUktY3kzVm9hemtMNHNGNjRtNThGdEdOVExhQmthcHdBR0wybVNfX2k5cTFXcm9EdHFMSHhuOHJEX2xCeVFvaGw2NEJQQXNSaEZ5dDlnLW42U3pjZENMRlV3NA?oc=5) — _DD News_
-- 2027-01-01 · [Explainer: What is regenerative agriculture and why does India need it?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5) — _DD News_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iT1NENk5mVmh3ME16bEV3MW8tbmlldWV6Nm5OU3VfTTNlUk9iZ0ZiUWdJbndxRlczTXU5bUdvbF8xVFg4T0ZoQXpzeU5MRmtPY3pGSno1Y2labDhqMkhTVGJ3dGtlVTBNa2RTLThxaTBVN2NPUXM1NHFaTkU?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Winter Session of Parliament Adjourns Sine-Die](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOGU3XzB4VnkxOGVrenRadmcxekdEV2dLb1FYbVhiN3p3eXc4X0dUbU8zXy0tZkRZWG5KcnkwaTB5NHQzbmlkWjJvUEZCaG1jTGxmek1BUEgyd1dHRVJmU2ZCTDFEdFB1QURR?oc=5) — _www.pib.gov.in_
+- 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
+- 2027-01-01 · [Shivraj Singh Chouhan reviews plan to strengthen KVKs through greater state participation](https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUNSYksxalNEdjRyT3hUSlRxZmNERGdUY0VpclhOUm1oS242UFNvQ1NJQTFGYmptdW45Y2MteXJiUWlBREFWVW9oZVIyUkJreDFUVWY5THhUN0pzZDl6ZmVjbUQwbTRkR2FxdWxmS0JVSEYtVUFIc1UwbzZpT0c3QXVpVVdtTklEMEdiQ28zS1R0YldvMk9pcVFTZlFKempiWUJPVFhhMHlUNEwwOGZUanBLRWJhUQ?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
