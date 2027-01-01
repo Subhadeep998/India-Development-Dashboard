@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/India-Development-Dashboard/daily.yml?style=flat-square&label=daily%20update&labelColor=0D0F12" alt="Daily update"></a>
-  <img src="https://img.shields.io/badge/updated-31%20Dec%202026-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-01%20Jan%202027-4CC38A?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <img src="https://img.shields.io/badge/data-World%20Bank%20%C2%B7%20IMF%20%C2%B7%20PIB-00CCBB?style=flat-square&labelColor=0D0F12" alt="Data sources">
   <a href="https://github.com/Subhadeep998/India-Development-Dashboard/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/India-Development-Dashboard?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
@@ -31,9 +31,9 @@
 
 | 💰 GDP | 📈 Real growth | 👤 GNI per capita | 🔮 IMF growth forecast |
 |:--:|:--:|:--:|:--:|
-| **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2026)**<br><sub>IMF WEO</sub> |
+| **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2027)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 31 Dec 2026, 14:48 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 01 Jan 2027, 07:28 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -68,10 +68,10 @@
 
 <sub>GDP, national income, growth, inflation and investment.</sub>
 
-- 2026-12-31 · [Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman releases My Stamp to mark five decades of Indi…](https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUHIxTWx1SEUyTnZVVXc3dzRfeEtJRGFvS2RMQThKY2stRGNTc1lvdjRuUkF6eXJpM284Q1pSVEZ6SDI4WkdsZF94Uk80Q2JEM0FKRnFfakY5RlpVNm1XQW9uc2xFMXJuX2Fr?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44](https://news.google.com/rss/articles/CBMifkFVX3lxTE52TzRvV2pvQmx1X180YmtpZkwwQ3hrd1R2Mkh3Tm5mT3lXcEtuUWI2Um4zU24zVGZXellpZ2R0RkU1S0xtSHdMdUc1bXJJTGpsOG81MHhtT2FJX1g2MEsyUTEzZUEyMFNtWG5xZ3BubDNXVm5EUEg1OGNxMXlKdw?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [Bengal CM in Varanasi today to campaign for UP Assembly polls](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWFmc05GUEVsaEJGamZqYU9EdzdVXzN6cVQ5TjRKcEhVVWpTZjViUGdpTGkxVkVTUVRtQ0IzZ0NQNkpTMDRLQWZ5dWNRQUZoVUlEcWc2NTVGaEFabVVXTzVyQnlOQ2xCNk1icW1PLU00aV9VcElTMEliTmdYbnlwLVp6YldLaUNxYmZSajR5UTE?oc=5) — _DD News_
-- 2026-12-31 · [Union Minister Virendra Kumar to distribute PPE kits, Ayushman cards to sanitation workers in Ludhiana on January 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnYwcldOWWcxYkZFa3kwakZSdXE4ZzIxUERiSUxmTmFvQmlOY0JLcHZzVGV1M2FSaGMxV1ktUFg1eGRQZnc4eVJkY2NCbVE3Mzkxb3l3X3R3a1h5dUNHeTdhd2xjaUhkTXphMXpnZkxfVXlYbEFVOHczaTFWcC1DM0tOVE9ud3Z0bVFrYVhBM3MwWXBQZGxKVmhHVDYxQU5RME92YXE5YTBBOENERkZHOC1HZEtpVXhkUHNDSXY1T24xbGFCNHdxbGgzV1VnbFBtN1JEWEtZQQ?oc=5) — _DD News_
+- 2026-12-31 · [Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman releases My Stamp to mark five decades of Indi…](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnSWJkRmlkYmJVck5nYUdhRVJUTVZLSWl0OERnZ01ZYUpGdk9WNG9neWdic1dCQWt2cHlkaERxNEVzVktrWjFfSy1SaTAxZ25PamFvR0loSm9GOGpfNUJnczBxV3hhSktnVDRpLW5zb2dITU9yNVRiUkY5Ul9wUQ?oc=5) — _pib.gov.in_
+- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
+- 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
+- 2027-01-01 · [India-EU trade pact will liberalise over 99% of Indian exports to the European Union](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1JEWWZ1emw3TkdHd1BuVnZTVjIySnFGRjNKS1NoQl9VVk51bDF2dmxtZ0Y3WWpGVUN6LUNIMzhKMG5kcWNHWVVPR1Vyc0pHa2d5TDY1VEJZOWJkbEVMZF9MV3NCQmZYNWN3YUNIMC1kcnNnSEVyalFyX3ZqTGNibkVvVE5KUmd5S2d6c08td1JOTEdReWMzREk5RHQzVEJTTk1wN3lqMmJZeVAxZ2c?oc=5) — _News On AIR_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2026-12-30 · [India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26](https://news.google.com/rss/articles/CBMifEFVX3lxTE1IdzZfVUdKaFdQSFdRRk9Pa2FkRzd6SjZsVmNlY2F2TGxXcVBkTVF4QW1Cd0tXU1FkWl9UYUlpT003UmExcHluX19aZTlmbmNxd2lja3BNc0pqQ19rQXBsYVVvdXloZzR5cXZVX0VMZThib09xY3NtVGtiTGo?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education](https://news.google.com/rss/articles/CBMia0FVX3lxTE0yOFd3Q0s2S0ZvS28xSjJjaWNMVkg2c2J4Y3daWVdWRWM2VXVHUVJsQlZnaUhaS1J5eHhjR2xhUWVkVnp5Y3FOYTNXZTA3d0lWV1ZWOVZLUTQzbzc4d1Vac1JDcmM0ZjA2SzVF?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [India’s industrial production growth surges to 13.2% in October 2026, manufacturing expands 14.3%](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ1RGX3djZWZuYzJ5bjNvSm1zb0FpZEdjdlhCSmlJTzhUZDdFZ29tVUUxX3pfNlNVMGhqdEgxSGdScFQzU3dRbFpCSGZFdjk0SERCQ3NXZ3FncUdFUDlfMWNrdmV6OVd5dWpnRm1WdDdDRnpFTHBJYVBqd3NrVXhObnlLQy1OaTBBMDFjUDduMldzalJPUVQtbG5TWllKWDluemtrWktvQm8wNmk3U1RKRkduazlCbjA0a2tV?oc=5) — _DD News_
-- 2026-12-31 · [Piyush Goyal urges industry to leverage FTAs with quality focus, highlights CSR push and Viksit Bharat vision](https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXNIeWlTczZmak1kUHJzWHlTbDcyUXhEWlFTNkFYdmxUenM3ZGY4SmR0enNNdzRFMDJ4X1V6dVRlUFpUVzAwWFF2V3pyczZmc2c2R2NLRnBZaERnSkFRRTY4akRJb0ZCQ21NWnIyOVhXMExRcDdhT0NZWm9zOGpXa19pcFJRcUo3T294a1dqNXQwdWRjZXdZUWdDNmxoeWlGMklHX0s5WHRyTVo5QUxHMkhiUUZGaHQyRmdhdjNwQnNVZV9xVktyNk13SXByTmc?oc=5) — _DD News_
+- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
+- 2026-12-31 · [PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade](https://news.google.com/rss/articles/CBMifkFVX3lxTE81cVFKWXY4SGFTb0JaZUhDdWExUm9iRFNCRDE3TFVnYTRWWkZ3Mm9GczZaNVlNRDk3OWhYejRFYk1IeUxsRTRzb0YtQ1lEenRXUi01WlgyM2gzTVRzdjJEaFBnZmFleFBDSUJqQXNBRS12N0pfMk1IcDF2NjFXZw?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
+- 2027-01-01 · [India’s defence production hits record Rs 1.78 lakh crore in FY26, Rajnath Singh hails milestone](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaXhxMkM0LUpvNE9FYWVWVmFEVENNejV3dXdTLXJaY1ZPdk9KcnJXREVpcGNvMzdKb0Zsalg1V0UxQU5YMlg5aFZuc2RiNzc1Q21qWTlFWExzbTFDUTVpQnZibWNsUUhFY01lb2s5RE5lSGoxS1ZVeU1Lbll6LTNDUEs2N0VjTFZPUk1hMGUzMXB4RG9hVzBlbnRCYWpjOFVJM203STdCTXpYcnZxUzh6a1lDM2ZlVFVqdlkwTg?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
-- 2026-12-30 · [NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44](https://news.google.com/rss/articles/CBMifkFVX3lxTE52TzRvV2pvQmx1X180YmtpZkwwQ3hrd1R2Mkh3Tm5mT3lXcEtuUWI2Um4zU24zVGZXellpZ2R0RkU1S0xtSHdMdUc1bXJJTGpsOG81MHhtT2FJX1g2MEsyUTEzZUEyMFNtWG5xZ3BubDNXVm5EUEg1OGNxMXlKdw?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [PARLIAMENT QUESTION: COMMUNITY-LED TREE PLANTATION DRIVES](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EWTlvU043QUI4elV1LXVXSjJhMGhDWlRSNkdGZ0kzVXc2ZjU1WVhlSW9nTmVTNWk4S3VPaUZJOUt2REtpYUZUTGpxeC1YRXdGd0NXUnZhTXVHWFBMTS1NTkNpT0tKNXpZM1lZYk5kR1E?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [Panchayati Raj Ministry expands digital governance, participatory planning and rural development initiatives in 2026](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2Y1VnFXbFFrd2RyNHVkZ2ZyczU2REJPREczdkgwaWItZVhEMmNJNTg0UlhWZW9ONHI3aHZsTUNLMUpneGdqSFBJbmpOUHhHYzNtUDRlRGpKbHhLNlR4VXFjNndMRzBpRmZSc2hFZGNMQ0M2Vmw3aGhxUlJhbUR5dERBT2lmQ2phRjl4U2g4QnRpdGsta0F6ZU90anlGZjVpaVJrbGFHQ3V3V1BZc2djSS1waWpybGJaeDBqS1VtZDA5ZGd5cW1aOXZVYXhIR1JjV0p0R2Jwd3g?oc=5) — _DD News_
-- 2026-12-31 · [Bengal CM in Varanasi today to campaign for UP Assembly polls](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWFmc05GUEVsaEJGamZqYU9EdzdVXzN6cVQ5TjRKcEhVVWpTZjViUGdpTGkxVkVTUVRtQ0IzZ0NQNkpTMDRLQWZ5dWNRQUZoVUlEcWc2NTVGaEFabVVXTzVyQnlOQ2xCNk1icW1PLU00aV9VcElTMEliTmdYbnlwLVp6YldLaUNxYmZSajR5UTE?oc=5) — _DD News_
+- 2026-12-31 · [Self-Regulation is One of the Foundational Principles of Online Safety: Shri Ashwini Vaishnaw](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9acndPX21ZSE1XVG5kYW1Vem45WERYbzBYTjJaWkFILW03cFgxWi1BLXZwcTFKMFpfYm5tS2VSeHR2dVlrOEpsbGk0cFZMOVQzUzZsLVg2dm5XZG5XY0ZyOUlkZVRhTnIt?oc=5) — _Press Information Bureau_
+- 2026-12-31 · [National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welcomes everyone to 2027](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOGV0QjZETlpyUV9YWEZWZlpHTkg4RjlnZ2UydWYxN1piVFNHbUtIYTczNVpieDB5MEtvSVdwcGJ6QVFmZzRtUHlnNFNpUlhnQ2N4Z3NsZ3B4QnhaSC14MHdrbEVjcGxR?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
+- 2027-01-01 · [Bhupender Yadav chairs 93rd meeting](https://news.google.com/rss/articles/CBMic0FVX3lxTE9hRy1nQlpJaXZmckNVbVZTcEhYM1pVRThMM2pTTWNOWWp6VzhicGw0Mkdnamg2azROUWVlSzVzY1VtcjR2NWdidkthSmVCbGJsbGY1a3ZhbThBU05ZUUdxSmV5VUZvV0tzcFI0QWplbUNGbkU?oc=5) — _DD News_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -101,10 +101,10 @@
 
 <sub>Education spending, enrolment, literacy — and where to apply for scholarships.</sub>
 
-- 2026-12-30 · [NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWlkUFZicGQ5NlA1SEVlNy1KV3ptakhEbVNHemFJSm9idWc3VmJGZFVnM2hhZHBQeHBiQUhJQVlqazJMb1JEcWtad3dJelZTUmo2cHZhTC1PN2p3YjVFVnZrY1RCYTczWFFZUktPVGVheGo2R2JTNURySkNZNmNCag?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [Year-End Review for 2026 - Department of School Education & Literacy, Union Ministry of Education](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FRThQRXBLeVY5R0pXUUJ4N0ZEalRZYzIwODRVcnBHa05iM05GcHFqQ25DS1pIR0NWc2ZTZXpnc0I3a0E2RjZzOEFpb0h5VDlmcU9zT1N2QWZUZXFwbzZ2SzlSandGenFJdlBLQS1INHRGdHVELTJ0YkNYOGE?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [Bengal CM in Varanasi today to campaign for UP Assembly polls](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWFmc05GUEVsaEJGamZqYU9EdzdVXzN6cVQ5TjRKcEhVVWpTZjViUGdpTGkxVkVTUVRtQ0IzZ0NQNkpTMDRLQWZ5dWNRQUZoVUlEcWc2NTVGaEFabVVXTzVyQnlOQ2xCNk1icW1PLU00aV9VcElTMEliTmdYbnlwLVp6YldLaUNxYmZSajR5UTE?oc=5) — _DD News_
-- 2026-12-31 · [Panchayati Raj Ministry expands digital governance, participatory planning and rural development initiatives in 2026](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2Y1VnFXbFFrd2RyNHVkZ2ZyczU2REJPREczdkgwaWItZVhEMmNJNTg0UlhWZW9ONHI3aHZsTUNLMUpneGdqSFBJbmpOUHhHYzNtUDRlRGpKbHhLNlR4VXFjNndMRzBpRmZSc2hFZGNMQ0M2Vmw3aGhxUlJhbUR5dERBT2lmQ2phRjl4U2g4QnRpdGsta0F6ZU90anlGZjVpaVJrbGFHQ3V3V1BZc2djSS1waWpybGJaeDBqS1VtZDA5ZGd5cW1aOXZVYXhIR1JjV0p0R2Jwd3g?oc=5) — _DD News_
+- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
+- 2026-12-31 · [Union Health Minister Shri J.P. Nadda Reviews Progress under Vision Document on Narcotics Control 2026–29 During Visit …](https://news.google.com/rss/articles/CBMie0FVX3lxTE9oSWZLNnkxbjRERXBVUlNNTEhBRzZwcVRuNWlidTltakljUGlWeHZnNElCOTJrNEJoLURuYXZyUl9tTzllbURZbkNFd0NhaDRSdHVCU0sxZWhaNENpV051NzlhSkJxSTNFbGhNRlVmRmQ5SDdyTDBBMFY0MA?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
+- 2027-01-01 · [Parliament passes Railways (Amendment) Bill, 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FejZMZzRneFdWTTJ1Z2NzdFptdFZhejEtNWJXeUtJTU5Uc2M4QXdBcHVFcmJ3X2dybl9WX05YVFBwakEtSE95VXNoTXh4UTg5LVVWV3JISWlqQVl2bFE0VGFxNVFjeDRDTV8zX2lMSU5IZlM0VFJUMFNuUV8?oc=5) — _News On AIR_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -112,10 +112,10 @@
 
 <sub>Heritage, the arts, cultural scholarships and tourism.</sub>
 
-- 2026-12-30 · [NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44](https://news.google.com/rss/articles/CBMifkFVX3lxTE52TzRvV2pvQmx1X180YmtpZkwwQ3hrd1R2Mkh3Tm5mT3lXcEtuUWI2Um4zU24zVGZXellpZ2R0RkU1S0xtSHdMdUc1bXJJTGpsOG81MHhtT2FJX1g2MEsyUTEzZUEyMFNtWG5xZ3BubDNXVm5EUEg1OGNxMXlKdw?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [Development of Kachargadh tribal pilgrimage site in Gondia district](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Zckl1YU4tTXk1eXI5bzhDeDQ3ZEVHUzBuSWZaLWN6V0o1aHdBU1JLaVV6dndDVnlDVl9vOXhHTTBZbVkyUWRvNHZwWHNPdkpyM1NzUlkyV0RrNlRTS1ZoeEI5dlYxcnM1bElQTFZLbEJFNG5aemNUbTBn?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [Panchayati Raj Ministry expands digital governance, participatory planning and rural development initiatives in 2026](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2Y1VnFXbFFrd2RyNHVkZ2ZyczU2REJPREczdkgwaWItZVhEMmNJNTg0UlhWZW9ONHI3aHZsTUNLMUpneGdqSFBJbmpOUHhHYzNtUDRlRGpKbHhLNlR4VXFjNndMRzBpRmZSc2hFZGNMQ0M2Vmw3aGhxUlJhbUR5dERBT2lmQ2phRjl4U2g4QnRpdGsta0F6ZU90anlGZjVpaVJrbGFHQ3V3V1BZc2djSS1waWpybGJaeDBqS1VtZDA5ZGd5cW1aOXZVYXhIR1JjV0p0R2Jwd3g?oc=5) — _DD News_
-- 2026-12-31 · [Union Minister Virendra Kumar to distribute PPE kits, Ayushman cards to sanitation workers in Ludhiana on January 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnYwcldOWWcxYkZFa3kwakZSdXE4ZzIxUERiSUxmTmFvQmlOY0JLcHZzVGV1M2FSaGMxV1ktUFg1eGRQZnc4eVJkY2NCbVE3Mzkxb3l3X3R3a1h5dUNHeTdhd2xjaUhkTXphMXpnZkxfVXlYbEFVOHczaTFWcC1DM0tOVE9ud3Z0bVFrYVhBM3MwWXBQZGxKVmhHVDYxQU5RME92YXE5YTBBOENERkZHOC1HZEtpVXhkUHNDSXY1T24xbGFCNHdxbGgzV1VnbFBtN1JEWEtZQQ?oc=5) — _DD News_
+- 2026-12-31 · [Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism](https://news.google.com/rss/articles/CBMifkFVX3lxTFBSc2Jqbm9GbkdwX29RQi1jYUdMMU9jREFJLUpZcUEyWU5fVWhDS092akI3cVJFWGNJWGVsZHhaR2tzT1U4b1ZOQkZ4cTRxRjNVNl9qUTFYSEtYZXRaSmI3dFdJVWJ5U1NQc1laZTdZem14VnRuVFNXNVFudGZyUQ?oc=5) — _Press Information Bureau_
+- 2026-12-31 · [Ministry of Tourism participates in China International Travel Mart (CITM) 2026 at Haikou, China](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0h1UDFsQVYtTGZoQU04VWxOMDNXRklZYzBBR3ZEd05XdlhYX29TOHB6VklPUGhqNnVXRmRIYUtESVJvcmFDQUJQc3RFbWFXcWFEOUZoMFAxbnd6RUJIYTIxOXBPWWF6Q3ZRNWNlZzBTVldTbU1RbHI1RFhnUVlhVQ?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [PM Modi Meets Economist Shamika Ravi, Receives Book on Women’s Reservation](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEp3NkxGQWlxU25WUXhRNHJtb0M0RjZyNHNjM0RrSHdxRGdnZmxJaWV6azJsYmJMUkhEalpNMVZjWC04WEZLcDN5RHhJTzJ3dHRyZGpwVVN2cVl2QXJCcV90TG5tV2lRRUFCTkh1Wm5NWkYyeURBVFhfVGNiNTY5dnlncVBzdjEwaDlRcEllNGVHVXJHWVZlcW5EUXBsbUk?oc=5) — _DD News_
+- 2027-01-01 · [J&K: Jitendra Singh takes up proposal for railway connectivity to Bilawar-Basoli-Bani-Bhaderwah belt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVNyekItV1FfbFYtT0xYZ053cGdrODF6OGgzTTVGcktTTVdaWUZUM2xoalBJRGZGdDZKOGRCaTlQMEZzbDBuU2hfUzJSOFU5MXBwbGdGR09Wc3E3ZGhnOGlfSGQ1TGlPTUdUMWlMS3V3U1BfVGVzdk5HQzVsVkNoWTBUeHU5WV95NjE1YzlYR0NQWDdzWUhNVUVCTmFCT2dsX3YxTUp0dmw1MmZCUnVraHNaYlhPY3BkSkNTMmIwdGw1QQ?oc=5) — _News On AIR_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
-- 2026-12-30 · [BIS Introduces IS 20328:2026 to Strengthen Farm-to-Fork Traceability in Milk and Milk Products](https://news.google.com/rss/articles/CBMie0FVX3lxTE9mQ1IydklRWFhlZnhXV1RmOVVvbnFrTUtteU10MnFSbENSRmlqdDRDNHR2TWduaWNNdVhUU21teXlUOGpZM0dZMkphN204MnlPRlFlUHFWa04zMkEwSmxaMHBHZ1FCd3FCd1FKMU1pWktmX0NkNkxteGZ2NA?oc=5) — _Press Information Bureau_
-- 2026-12-30 · [NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44](https://news.google.com/rss/articles/CBMifkFVX3lxTE52TzRvV2pvQmx1X180YmtpZkwwQ3hrd1R2Mkh3Tm5mT3lXcEtuUWI2Um4zU24zVGZXellpZ2R0RkU1S0xtSHdMdUc1bXJJTGpsOG81MHhtT2FJX1g2MEsyUTEzZUEyMFNtWG5xZ3BubDNXVm5EUEg1OGNxMXlKdw?oc=5) — _Press Information Bureau_
-- 2026-12-31 · [FSSAI Proposes Revised Pesticide Residue Limits for Tea to Strengthen Food Safety Standards](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFdxaU1Rb3dER3ZIRjZXOGdrVmV5b2x6X0xIYjR4VVpxTTU2NnlfSVRCLWJ6eWFxVC12ZktZRGlobnpQZGQ0Zlh4R2ROSE9QWlJLX0plUXBJSDhBcVpDUFRWZFRqdzZndFI1cWFfSFBfUTBmVGdPQjQ2UklVR0FRNnplam9QS2ZIZkFEeHlDRksyVkQ4X251Y2FWbzRodXBnSXpuVXBtcGxCbnlHczBpVF82ZlhITVEx?oc=5) — _DD News_
-- 2026-12-31 · [India’s foodgrain output projected at record levels in second advance estimates for 2025-26](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3Jqcnp0Uzd6eUFJWUROQmR1Zm12V2Z1bDlYQUNXdllWNklHZU1GUFZWbThVTE9WZTdjTkhRQ0U3SjlPYlVBaGE4TC1HMF9VYi11dVYwNnIzMmhNUXk1SjhRTWdPSDcxTG5qTGI0ei1pcDNOanZUZTE1R2RtcTZwSG9xZldWSlhNSWM5Uzd2WUxhcVhITGw1VVZUVUQxQ2Y3UTliUHdjdlZ3c2pCbkgxSDdDZnZGUW8?oc=5) — _DD News_
+- 2026-12-31 · [UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5) — _www.pib.gov.in_
+- 2026-12-31 · [Department of Food & Public Distribution: YEAR END REVIEW - 2026](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeGJCV3lZRnVWcHBraGtSSV82a29pZlpvcHFrUzY5SVk4NXpoWW8wS1R5TS1xM1FENF9CQXhlbk9ycUJLUzRaTHBGYVNoQ1FuN2ZUSHpRVzhPay1ZLUNuTDMwaHlDYlZF?oc=5) — _Press Information Bureau_
+- 2027-01-01 · [K’taka BJP thanks PM Modi for Rs 3,957.83 crore drought relief](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVF3RGFSWjRmZkxOMW9uWTljalNrQVFleE5vY3dsdVBYQ3QtOFlLcWtwYlV4cUktY3kzVm9hemtMNHNGNjRtNThGdEdOVExhQmthcHdBR0wybVNfX2k5cTFXcm9EdHFMSHhuOHJEX2xCeVFvaGw2NEJQQXNSaEZ5dDlnLW42U3pjZENMRlV3NA?oc=5) — _DD News_
+- 2027-01-01 · [Explainer: What is regenerative agriculture and why does India need it?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
