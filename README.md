@@ -33,7 +33,7 @@
 |:--:|:--:|:--:|:--:|
 | **US$ 3.91 tn**<br><sub>2025</sub> | **7.8%**<br><sub>2025</sub> | **US$ 2,750**<br><sub>2025</sub> | **7.0% (2027)**<br><sub>IMF WEO</sub> |
 
-<sub>Last refreshed: 02 Jan 2027, 07:35 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
+<sub>Last refreshed: 02 Jan 2027, 14:31 IST · Annual figures in current US$ from the World Bank; the forecast is the IMF World Economic Outlook.</sub>
 
 ---
 
@@ -70,8 +70,8 @@
 
 - 2027-01-02 · [Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23](https://news.google.com/rss/articles/CBMie0FVX3lxTFBmZzRLNEFOenBnaWtfN2JhbUszb01HdlRVSjc5ZF9Pb1NaZjRaV1F0WjAwQXotdU1SVVE5cGY2NnpDbDFBUnk4c3pmQTJwYUwwaDVYRDRCR19tMDQ0T09yV3Nfd1FIZzJTZ0M3R0JpS3RBX0E4b0Z2cHk1QQ?oc=5) — _www.pib.gov.in_
 - 2027-01-01 · [Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Fina…](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Z1poWVZOSHBQSDIwWUxucGtKMlVJUnQ4TmxEYzNwNnM5eTdTOVAyTWVqdXk0WV9rMVRBREp1X3UwckpTRnNodnhWMkFibGdrbnl5eF9sTUlnZENNZHQ0ZVhZV2JmcG05?oc=5) — _www.pib.gov.in_
+- 2027-01-02 · [PM Modi to distribute over 71,000 appointment letters at 21st Rozgar Mela today](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDdHUkE4bjVlcHYyMzIxMW9CSHQzZUhMRG1xRThKNlp6Mjg2OHVJbXZROVpfUExqb2ZIRUR2bGktZHAtbURSVE1JYzlfSWNYV0lnb1d2WjBtLVJoMk9TZktBcjNYbl9XU3o5MGRBb0FvUjFfSC00VDNoV01wa18wVlNKaXV5aU1rdWZ2ZWJXYThPa09obDFDZXI5VkhuOXlXYzRMRGV1TQ?oc=5) — _DD News_
 - 2027-01-02 · [India’s export surge reflects Modi’s vision of a globally competitive economy](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcXEwY2ZweE9iUGtENW9tU1Vqb3FsaGtsNmFJcnZVNDlCZDQ5LS1lelVFdjIwLUxSZ2pVMS1xTWhzMGFTV3p3cjNkNGwtN3VUTXlqTlFXQWw3NEdUYy1PbktyV2NkUm5ra09QNGZTaDdFTXg3SzM2aWFscmd0OGRralplNVctYl9kODhxQ2EwZFlsOHlSeDR1MjlaYi1iV2t1T0JJ?oc=5) — _DD News_
-- 2027-01-02 · [Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat \| Akashvani News](https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2Jxci1XYXFSQ214N2o3V2dmc0JIeUtDTGwteGczX2JNaHByRkxwdGM3VjBjWGdyRncyQ3Q2MW9xaUNaS204bzZxZzVrZUJYNU0yclZpdTJraVVxVXlBeTlGNGp2SXhNajlKSmpDLWRITGl5T0llclN0UVl1OWVZaVh0N0RSY1pjbXlCNGFZLTg4bko5RG9hanlwV1hkeWtJanc5U3RfNXYtMVJIYlE4NG53T2xibllmam5HNFdfSC11NTdlRGRkbWZrY0lUeUNXZHdvSmU1cG5nSHZpN0JvWGtoZ3dWTUQ4WXRkcXQ2MXNQQWhEZ2hHdjhJUVFPQUZvamdFMzgzUE5LVGY3X1dsbUZn?oc=5) — _News On AIR_
 
 [Open the Economy tab →](https://subhadeep998.github.io/India-Development-Dashboard/#economy)
 
@@ -79,10 +79,10 @@
 
 <sub>Manufacturing, industrial output, structure of the economy and infrastructure.</sub>
 
-- 2027-01-01 · [SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline](https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY2JpTmtsaWJhMXk3bFhMM3NVeGljNTJFcmYxdkFoRXZSTURsWk04YUR6MVpPOGUyUVJGMk5xTXdzTk04Y1JBbmdkVGQzWkRPS2dsLVlWU0Q5NFpfb09reVZrUm5sM1AtTUZB?oc=5) — _pib.gov.in_
-- 2027-01-01 · [Registrations open for the tenth edition of Pariksha Pe Charcha 2027](https://news.google.com/rss/articles/CBMifkFVX3lxTE80am1DMmRFWHJWc09nYlZtUHlEMVJZcEE3cWNnRDlyZ09ZUzA0WVpYcnNBMmxfanJ2QjB1d0lPVEhCUzZQWnBkMjhiYWZwd0RTWTEtSjRUWnMtUnd5RnZYaXp3VDNRT0VhUzJUZV9Qb1ZpUlo5YXN0QThlNURZUQ?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFdQOHZ3bHZxZFhTOWhSdDhlLTBPS2IyaVRkUk1XeUQzX3FDMjN5YzNFTXVYdEZKdFNrSUl4cTBwalVyNXJLaFRlY00tNUlYelFia0tlc212TnlzVlJNTlZBMGxHYnI4V3RyRlJkZ2NXLWhUTjJRdkRPTTFKdw?oc=5) — _pib.gov.in_
+- 2027-01-01 · [Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January](https://news.google.com/rss/articles/CBMifEFVX3lxTE1pdGY0djVtX0JYZFRPd3Fqc3BFVHdrX0hjblpVZndMdDB4LUcybS01aEpXd1J1R3J2NDlOSlZTekxYbjB6T0Y3d3hGbHRuLXl2elMzSkt0MXdIYzdEV3ZNTTAyUTd4dGswMmUzQWFWRFhVMGRNRDlRZnVvZkk?oc=5) — _Press Information Bureau_
+- 2027-01-02 · [Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVXBPT1A3ZEJsalZDcHExaUJ6YTJLUlA4XzFzdjZwY1ZOWG53dUtGblhHajlCLWRIcFJxYzI4OUlVU2dkWG4xbUx1dG9zVlNLd0FuLVdLNjhWbFdFRUxpOVh4eVlQLU80T2pMZGlQUGctMjhEbGIyRHNZM3JvejBGWTZOeFRuNVN4Vl91WTJSR1Jvc3NpTWFqY2NRNlF0YXgtU1pDR1FqVXF1QQ?oc=5) — _DD News_
 - 2027-01-02 · [India’s export surge reflects Modi’s vision of a globally competitive economy](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcXEwY2ZweE9iUGtENW9tU1Vqb3FsaGtsNmFJcnZVNDlCZDQ5LS1lelVFdjIwLUxSZ2pVMS1xTWhzMGFTV3p3cjNkNGwtN3VUTXlqTlFXQWw3NEdUYy1PbktyV2NkUm5ra09QNGZTaDdFTXg3SzM2aWFscmd0OGRralplNVctYl9kODhxQ2EwZFlsOHlSeDR1MjlaYi1iV2t1T0JJ?oc=5) — _DD News_
-- 2027-01-02 · [Chamber of Trade and Industry](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jLVQtR21lSWlFQXUtc1dJaXQyaUE1VjJfOERoTDlWYXlmclYtWUMyWFlOTzdaODF5SEtmRUxLdjZ3MG1FOURqVmtOa2pDS25fX3E3REdoMDhMVGdSN0t1VTd5dWhWZXlEWEl3?oc=5) — _DD News_
 
 [Open the Industry tab →](https://subhadeep998.github.io/India-Development-Dashboard/#industry)
 
@@ -90,10 +90,10 @@
 
 <sub>Emissions, forests, clean energy and air quality.</sub>
 
+- 2027-01-02 · [Union Environment Minister acknowledges contributions of Ministry officials and Stakeholders in India's achievement of …](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DMWxyeWJVeFA4YmFjcGpPRW85b0QyMi1vaDg0bWp0eVNsV1pWOURMRUNrVlFDVEFYZFNGT0pEZjdORGo4MHlyN0Y2dktYQmNhUVFzQ05xaWcxZWNHYnJjdlktR2FBOEFKUXktVlBuMXRNaUZtMnhfVF9LcDl2Zw?oc=5) — _www.pib.gov.in_
 - 2027-01-01 · [Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Indus…](https://news.google.com/rss/articles/CBMifEFVX3lxTE95TTZwVnFEclRhUXAwUG1SWHZUYmpmaER4MUNuZTVlOWdfY1BjUEhlUjR6eE85TU5QWnBBUUlzeXlxTk1GV1U0QjRuTEtpdU9sNjkybEJHNmlWZllCcGE5WFM1SlVEN2JIdmI2SHBkSzZSZlBrY3Y4T1ZiMkE?oc=5) — _pib.gov.in_
-- 2027-01-01 · [Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68](https://news.google.com/rss/articles/CBMifEFVX3lxTE15eXJCN2k0d2o4RFVlbmJlSmdnbXRYTmxIX3c4U1dHdm1MQUlXSHNCelJsSTNxUHd3WkRwQnR3YXZsYTUxZ3dob202cU1Zc241U2NSQnBGMlJzREJSM0EzTVpnSm1TWmJseEpNa0FIODJNSzY2SE50MGxpRUg?oc=5) — _pib.gov.in_
-- 2027-01-01 · [UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDdvbUlwalh3OVR5cXR6T2pQV1FvRDBrU2ZKLVNCc1drNjhhQmhyXzNlS0NZVXh5YmtJRmc4VHRCUndKTUVpcUxVQS1fTGZzRUxTdFQzcHFVVldyVnVwWEtxcERBOUpySkQzMEhqMUlWLWNXNTlsZWlzaWhoS00wSHlKTFowSHdibDR1S283QkZRNlY2QkYyWHVFZ1h5cm9WS3d5emh3?oc=5) — _DD News_
-- 2027-01-01 · [Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTY2WUJEcnJQcUU5a09VTE1xNDU3QW9NSlV6MkNTQjZlWnBZR0ZGUU9sOHhjaXIybnl2TU9ETmNNMG8xTUozeGdDU2xyR1ptcGJDUFE3NHZ1d1A4VV9TZ1U4ckFUbW1HWkF6clBIV19qQ0lIZmMya3BKeWxJSHIxOW5MMjlXRDFSc1lkR3dBckl5Ums2RnVHTHlTMlRUdjdZNHg2QUxuajUzSGZMd3hJ?oc=5) — _DD News_
+- 2027-01-02 · [RBI to introduce structured customer service mechanism for foreign exchange-related queries from Jan 1](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNm5ENHdLRWZBbmFHODVlTEo3czlubmtwODA2MXRhbEtRQ3JuT1FteHpDNnY0R1BqS2dIZFNJc1JoRGRtZWxzOHdxUm13U0xpei1BYlRFMEFMRmM5Z01zZVpaUU5CaFAxYmlsY2hKMWotbDhHWlNLVDRuZVFnb190LUh1elFOZ1QtWVNKaWRDa1hqNzRmOFF5MjBOUk9oY3hFSjRaa0VB?oc=5) — _News On AIR_
+- 2027-01-02 · [International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUxSRk9ZbEJpYmxmODhlRXpoVFBkdzdfZ0FVaUhXb2EzMnRxZEJncVlUY1FRMU1VbF82ZmNJTUYwVURaTjBySHRLU2lVWEptN0ludlZUQjg2bFRGbThmdHZqVlFodl9JN1VmN1NPc2JRSlpaLTY4ZVNKVW9xOE5kWnpaZW9UVi1jYmVjcXVPRnhVWVQwV0t3M0JqVFNvU0JKWjhvSnVCRG50dlZZeDFqd0RWNl80VHBydDFscXpaTUdUSzBPaGlBUw?oc=5) — _News On AIR_
 
 [Open the Environment tab →](https://subhadeep998.github.io/India-Development-Dashboard/#environment)
 
@@ -103,8 +103,8 @@
 
 - 2027-01-01 · [Registrations open for the tenth edition of Pariksha Pe Charcha 2027](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kS09qdmZlTE5LVU0ySjZtZmtxemh4R3FsSUVGX3JTbjZiM08yS200UVlDRFVlbDh2X1F2Y0hFVVpORnNieU95cHhheWVReU5uUFlkYUt3d2JNX0FHZmt5U1hVbFBJNk5SeFFQTFlhaE10aEtLWGlwYjJHY1k?oc=5) — _pib.gov.in_
 - 2027-01-01 · [SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline](https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY2JpTmtsaWJhMXk3bFhMM3NVeGljNTJFcmYxdkFoRXZSTURsWk04YUR6MVpPOGUyUVJGMk5xTXdzTk04Y1JBbmdkVGQzWkRPS2dsLVlWU0Q5NFpfb09reVZrUm5sM1AtTUZB?oc=5) — _pib.gov.in_
-- 2027-01-02 · [President Droupadi Murmu calls upon tribal youth to strive for excellence in sports & education](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU9kd2RCQTlMTnprQktDaGtmSUR3THNLWWY4anRQMHZoS29LTWc4bzZYelI1Z3docV8yeER4LVBSMmRCdHFDYk1XNm5HeVhBUE9oRWZ5MVpsc1VVRllXb1UyTTdLdUhMQ3VtNGZVaVdrNXN1YnMydXdQYVBkX1hFUkUySUVONEtJMlZkd21LMmtnbEFZYmp4T285MnN5TkJZYVJ1c2hVbllTcjR6RDc3MFdKNEpaQXJmWEYzQzZvSVJUSkpU?oc=5) — _News On AIR_
-- 2027-01-02 · [Logo design competition announced to mark 55 years of India-UAE diplomatic ties](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTZCVWNJRlYzQjlzTVdDUDlRcUZ2OGZ6SEtRSlFBdVZqUXdBbjBLRENyQlIxeEdBN3BqS1Y2Y0xPVzB4M0ZPOHNiZjdUY3BOM0J1X1o5M180bmtsRC1JYXl1X09aRjY1X2dVRkZZUUFzMUpHdTFqdlVrNndRSHBBTzZmMEhfY21iMW1kUmpMZGRlOGpraUV1YlkxS3VSNVBseTFvVEhYaU4?oc=5) — _News On AIR_
+- 2027-01-02 · [PM Modi to distribute over 71,000 appointment letters at 21st Rozgar Mela today](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDdHUkE4bjVlcHYyMzIxMW9CSHQzZUhMRG1xRThKNlp6Mjg2OHVJbXZROVpfUExqb2ZIRUR2bGktZHAtbURSVE1JYzlfSWNYV0lnb1d2WjBtLVJoMk9TZktBcjNYbl9XU3o5MGRBb0FvUjFfSC00VDNoV01wa18wVlNKaXV5aU1rdWZ2ZWJXYThPa09obDFDZXI5VkhuOXlXYzRMRGV1TQ?oc=5) — _DD News_
+- 2027-01-02 · [Inoperative Accounts/ Unclaimed Deposits in Banks - Revised Instructions (Amendment) 2025](https://news.google.com/rss/articles/CBMid0FVX3lxTFBLNjBwUWpWS1pjNWNOR3M3aU5wZGFuZjNoNTB1N05yenlnZjZxWEZ3X3ZpV05hdE9FZDJwcy1sa29KSl9qazZDM3k4b1kyc2pQZWh1bFBJRkIzT0Vmd01ybEUyV3hrbUg5b182R3RLYW82R0hoaVFJ?oc=5) — _Reserve Bank of India_
 
 [Open the Education & Scholarships tab →](https://subhadeep998.github.io/India-Development-Dashboard/#education)
 
@@ -114,8 +114,8 @@
 
 - 2027-01-02 · [National Policy for Heritage Public-Private Partnerships](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wVzRkVEtuT0dBWVlVQXNXWGQ1aV9KUTdJM1NfV3Q2NGNxYnVMYWdLcXNEQ0Z4VFFvd3NHSDdndnJBbHVlSHdQeFRQcHR2THQwdEZSOG5kbTFESWxGODhBUG9lSjc?oc=5) — _pib.gov.in_
 - 2027-01-01 · [SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline](https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY2JpTmtsaWJhMXk3bFhMM3NVeGljNTJFcmYxdkFoRXZSTURsWk04YUR6MVpPOGUyUVJGMk5xTXdzTk04Y1JBbmdkVGQzWkRPS2dsLVlWU0Q5NFpfb09reVZrUm5sM1AtTUZB?oc=5) — _pib.gov.in_
-- 2027-01-02 · [Folk Tales exhibition in Dubai showcases India’s diverse traditional art forms](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVF84WXZOd2VzeUUzVnBYRnhaVG5DTzAxdkRvS2pNZmtsYVk0bzBPUzNvTnZNdWwyMUpBakxyNGlyU2drT2JDVDcxSi00eUlVYldFd2VxZlJmS2FHaUI5TkNiNUotUDFORVVNdzJaOHVRSDBGY25RNzhORjR5LVcwTXFFN0NocW9sVTVfanM4M2RnYmZQX3FqdDFITWRYOEotMGhuWkVB?oc=5) — _News On AIR_
-- 2027-01-02 · [Government of India Calendar 2027 launched \| Akashvani News](https://news.google.com/rss/articles/CBMingFBVV95cUxOZDZYbkRkQ05vaUdTa2VmSm82OTJPZE80SW83NEozc284eUhQdGhFa2NqRFJwOGxiQ242aG9wbFNRZU5WV3MzbWFBWkJZSmR0dUxab2hweE95QlVualpvYjl2X0YySVlQSXJhYnR6T1pxQVBtVFpzazdXb0hSV2JuZjFKbHhXMllPZzdpTVFqSHh0Y1dVV0YwejVOUXNhdw?oc=5) — _News On AIR_
+- 2027-01-02 · [PM Modi to distribute over 71,000 appointment letters at 21st Rozgar Mela today](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDdHUkE4bjVlcHYyMzIxMW9CSHQzZUhMRG1xRThKNlp6Mjg2OHVJbXZROVpfUExqb2ZIRUR2bGktZHAtbURSVE1JYzlfSWNYV0lnb1d2WjBtLVJoMk9TZktBcjNYbl9XU3o5MGRBb0FvUjFfSC00VDNoV01wa18wVlNKaXV5aU1rdWZ2ZWJXYThPa09obDFDZXI5VkhuOXlXYzRMRGV1TQ?oc=5) — _DD News_
+- 2027-01-02 · [PM Modi inaugurates India Biennale 2026, calls it a reflection of India’s growing global role in art and culture](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY3I0Y2lsNGV2UHBEZ2F2Z0h4NTA4ZDB6Z3NyU2xxR3dRRWtEaHR2d21vUnF3NDU4aHZlaC1FSk50MF9ZU1ItMWltdlNnVTJLSlpmTzg2djQ4SFJmRmM0ei0tVnVFaGI2MnZjSGxCeWZuejYweHgwTkJJN2dON083eXpVNlJLMVJTTnZaSU1GVUJ2NWZZVWVtdUFfS1d4Mkt4ZjI1VV9kVG1SeU9aaVN5em1kazB6Sm40ek9QQ2ZZQTBlSk9lZkdkMzI4c0JIM1lpUWc?oc=5) — _DD News_
 
 [Open the Arts & Culture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#culture)
 
@@ -123,10 +123,10 @@
 
 <sub>Food security, farm output, nutrition and farmer support.</sub>
 
+- 2027-01-02 · [Progress and Impact of the Pradhan Mantri Micro Food Processing Enterprises (PMFME) Scheme](https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVWFqTkJFZDQ3TlljMFdjXzd1SGxSMHM0Rm9CX3JLYXJRdkNPRFZURlJSam9KTndMME9zbHVoanZERmJJdlctaDNPdzlMLTczNlV4ZU1IQkN1akJiRnZIa3VjcFMzSUNoNmtPLTFobkU?oc=5) — _www.pib.gov.in_
 - 2027-01-02 · [Steps Taken for the Care, Nutrition and Welfare of Pregnant Women](https://news.google.com/rss/articles/CBMifEFVX3lxTE9iMjRBRldvcU9kd0NxcEJiLXN3VkdTNG13dERkQVJqYXlnTVJCbDlqZ2lIRnA5b2lpaFNsWF9lLU5kdzFtNkxKOGtUd05LeFZfRXd3bHk0c1hzanRNOXdIUktsa3dQRXQtbVJ4LVl3WXU3TEtwWElVNUpSd2s?oc=5) — _www.pib.gov.in_
-- 2027-01-01 · [SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline](https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY2JpTmtsaWJhMXk3bFhMM3NVeGljNTJFcmYxdkFoRXZSTURsWk04YUR6MVpPOGUyUVJGMk5xTXdzTk04Y1JBbmdkVGQzWkRPS2dsLVlWU0Q5NFpfb09reVZrUm5sM1AtTUZB?oc=5) — _pib.gov.in_
-- 2027-01-02 · [Government of India Calendar 2027 launched \| Akashvani News](https://news.google.com/rss/articles/CBMingFBVV95cUxOZDZYbkRkQ05vaUdTa2VmSm82OTJPZE80SW83NEozc284eUhQdGhFa2NqRFJwOGxiQ242aG9wbFNRZU5WV3MzbWFBWkJZSmR0dUxab2hweE95QlVualpvYjl2X0YySVlQSXJhYnR6T1pxQVBtVFpzazdXb0hSV2JuZjFKbHhXMllPZzdpTVFqSHh0Y1dVV0YwejVOUXNhdw?oc=5) — _News On AIR_
-- 2027-01-02 · [Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat \| Akashvani News](https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2Jxci1XYXFSQ214N2o3V2dmc0JIeUtDTGwteGczX2JNaHByRkxwdGM3VjBjWGdyRncyQ3Q2MW9xaUNaS204bzZxZzVrZUJYNU0yclZpdTJraVVxVXlBeTlGNGp2SXhNajlKSmpDLWRITGl5T0llclN0UVl1OWVZaVh0N0RSY1pjbXlCNGFZLTg4bko5RG9hanlwV1hkeWtJanc5U3RfNXYtMVJIYlE4NG53T2xibllmam5HNFdfSC11NTdlRGRkbWZrY0lUeUNXZHdvSmU1cG5nSHZpN0JvWGtoZ3dWTUQ4WXRkcXQ2MXNQQWhEZ2hHdjhJUVFPQUZvamdFMzgzUE5LVGY3X1dsbUZn?oc=5) — _News On AIR_
+- 2027-01-02 · [PM Modi to address farmers](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4RWhnVERQcGpmZjJady1VanNtSnBNcUVTSGFzRGJVbkNYeWh1VTlXS0VVeEZaN2wyeG5XSUhzYXpBRXlhcHZOXzM3dXd0X3FsMWx1S1Q5bUdBeFhtYlFhdHdmTWhmMEE?oc=5) — _DD News_
+- 2027-01-02 · [‘India first, national interest above all’: Shivraj Singh Chouhan hails PM Modi’s 4-nation visit, trade deals](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVV5NXZfTW0wLWI0LTRHTVJ3YTdRUkFyYW9pOVB3dUlPWTZzVHRpTEJTdGRiZFFsZ2M0R0NjbXlIaHhFM0tqY2ZmdnhEZ2JLVDBRMWIxN2E2V3FPMmY3emRFT28xa3BCckxINzROVkVLX2dtbDg1RzducVRDYUdCZG84dnMzUnhrbWFvSVc3UXlyX3QzNThaLXFVMTFJUmhtYURwUlBoOWtDVnVtUGFSY3ZHWWVGVjYtWTBDNURMNXNEdUYwOFVYUA?oc=5) — _DD News_
 
 [Open the Food & Agriculture tab →](https://subhadeep998.github.io/India-Development-Dashboard/#food)
 
